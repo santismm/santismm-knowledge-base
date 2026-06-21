@@ -801,12 +801,26 @@ The **system owner** is the single accountable human for each agent—no system 
 | ISO/IEC 42001 | AI management system; leadership, planning, support, operation (PDCA) | The operating model and committee structure instantiate an AIMS |
 | NIST AI RMF | GOVERN function (and links into MAP/MEASURE/MANAGE) | Principles, roles, and policies realize GOVERN; see GOV-004 |
 
+## Production Evidence
+> **Evidence level:** theoretical · **Confidence:** medium · **Source:** industry_observation
+>
+> _Illustrative, representative scenario — not a verified single deployment. Synthesised from common patterns in enterprise AI governance programs._
+
+- **Context:** A regulated enterprise standing up its first portfolio of production agents across customer service, operations, and internal knowledge.
+- **Scenario:** Agents were being built by independent teams with no common intake, no risk tiering, and inconsistent oversight — creating regulatory exposure and duplicated control effort.
+- **Technology:** A central AI register, a tier-based intake gate, the eight control families realised as GOV-005 controls, and lifecycle entry/exit gates wired into the delivery pipeline.
+- **Load:** A growing portfolio of agentic use cases spanning multiple risk tiers and business units.
+- **Results:** Representative outcomes show that a single risk-based operating model — comply once, reuse everywhere — concentrates heavyweight control on the minority of high-risk systems while letting low-risk use cases move fast, and that a named accountable owner per system is the control most strongly associated with incidents being caught and answered. The binding constraint is enforcement: a gate that can actually block a non-compliant deployment matters far more than the elegance of the policy.
+
 ## Observed Failure Modes
 - **No accountable owner:** systems ship with diffuse ownership; when they fail, no one is answerable.
 - **Governance as paperwork:** policies exist but no gate blocks a non-compliant deployment.
 - **Uniform controls:** every system gets the same heavyweight process, so teams route around governance.
 - **Shadow AI:** agents are built and deployed outside the register, invisible to risk.
 - **Static tiering:** a use case's risk is set once and never re-evaluated as autonomy or scope grows.
+
+### Lessons Learned
+Make governance a gate, not a document: the single highest-leverage move is an intake and pre-production checkpoint that can actually stop a non-compliant agent, because un-enforced policy is routed around within a quarter. Tier ruthlessly so control intensity is proportional to risk — uniform heavyweight process is what drives teams into shadow AI. Assign one named accountable owner per system and treat re-tiering as a recurring event, since an agent's risk grows silently as its autonomy and tool scope expand. Finally, map external obligations to internal controls exactly once: harmonising the EU AI Act, ISO/IEC 42001, and the NIST AI RMF into one operating model is what makes "comply once, reuse everywhere" real rather than aspirational.
 
 ## KPIs
 | Metric | Target | Notes |
