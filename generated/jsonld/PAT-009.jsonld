@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/patterns/PAT-009-self-evaluation",
+  "headline": "Self Evaluation",
+  "name": "Self Evaluation",
+  "description": "A reliability pattern in which an agent scores its own output against an explicit rubric or criteria set, emitting a quality signal that gates acceptance, triggers revision, or routes to a human.",
+  "url": "https://santismm.com/patterns/PAT-009-self-evaluation",
+  "identifier": "PAT-009",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "reliability",
+    "self-evaluation",
+    "rubric",
+    "scoring",
+    "quality-gate"
+  ],
+  "about": "Patterns",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}

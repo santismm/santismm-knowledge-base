@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/patterns/PAT-004-long-term-memory",
+  "headline": "Long-Term Memory",
+  "name": "Long-Term Memory",
+  "description": "A memory pattern that gives agents durable, cross-session recall by writing salient facts to external storage and retrieving relevant ones back into context on demand.",
+  "url": "https://santismm.com/patterns/PAT-004-long-term-memory",
+  "identifier": "PAT-004",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "memory",
+    "retrieval",
+    "persistence",
+    "personalization",
+    "rag"
+  ],
+  "about": "Patterns",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}

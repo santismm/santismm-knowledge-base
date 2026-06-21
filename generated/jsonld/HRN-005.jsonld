@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/harness/HRN-005-memory-in-agentic-systems",
+  "headline": "Memory in Agentic Systems",
+  "name": "Memory in Agentic Systems",
+  "description": "How the harness governs what the model sees and remembers — working, short-term, and long-term memory; the context window as a budget; retrieval, compression, and deliberate forgetting.",
+  "url": "https://santismm.com/harness/HRN-005-memory-in-agentic-systems",
+  "identifier": "HRN-005",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "memory",
+    "context-window",
+    "retrieval",
+    "compression",
+    "agentic-systems"
+  ],
+  "about": "Harness",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}

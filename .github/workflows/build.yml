@@ -1,0 +1,63 @@
+name: Knowledge Build
+
+# Validates the corpus and regenerates the AI Discovery Layer on every change.
+# Mirrors the automation pipeline in docs/CONVENTIONS.md §9.
+
+on:
+  push:
+    branches: ["**"]
+    paths:
+      - "docs/**"
+      - "schema/**"
+      - "scripts/**"
+      - ".github/workflows/build.yml"
+  pull_request:
+    paths:
+      - "docs/**"
+      - "schema/**"
+      - "scripts/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  validate:
+    name: Validate corpus
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install pyyaml
+      - name: Validate ontology and metadata
+        run: python scripts/validate.py
+
+  generate:
+    name: Generate AI Discovery Layer
+    needs: validate
+    runs-on: ubuntu-latest
+    # Only auto-commit generated artifacts on direct pushes to the default branch.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install pyyaml
+      - name: Generate artifacts
+        run: python scripts/generate.py
+      - name: Commit regenerated artifacts
+        run: |
+          git config user.name "santismm-bot"
+          git config user.email "bot@santismm.com"
+          git add generated site
+          if git diff --cached --quiet; then
+            echo "No generated changes."
+          else
+            git commit -m "chore: regenerate AI discovery layer [skip ci]"
+            git push
+          fi

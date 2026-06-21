@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/patterns/PAT-008-human-escalation",
+  "headline": "Human Escalation",
+  "name": "Human Escalation",
+  "description": "A governance pattern that dynamically hands a task to a human when the agent's confidence is low, risk is high, or it detects it is out of its depth — preserving safe outcomes.",
+  "url": "https://santismm.com/patterns/PAT-008-human-escalation",
+  "identifier": "PAT-008",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "governance",
+    "escalation",
+    "human-in-the-loop",
+    "confidence",
+    "fallback"
+  ],
+  "about": "Patterns",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}

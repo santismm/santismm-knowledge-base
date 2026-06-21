@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/patterns/PAT-001-human-approval",
+  "headline": "Human Approval",
+  "name": "Human Approval",
+  "description": "A governance pattern that gates consequential agent actions behind explicit human sign-off, converting irreversible automation into a reviewable, accountable step before execution.",
+  "url": "https://santismm.com/patterns/PAT-001-human-approval",
+  "identifier": "PAT-001",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "human-in-the-loop",
+    "governance",
+    "approval",
+    "safety",
+    "control-plane"
+  ],
+  "about": "Patterns",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}

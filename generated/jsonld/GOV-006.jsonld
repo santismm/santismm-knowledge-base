@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/governance/GOV-006-audit-framework-for-agentic-systems",
+  "headline": "Audit Framework for Agentic Systems",
+  "name": "Audit Framework for Agentic Systems",
+  "description": "A framework for auditing agentic AI systems—what evidence to collect, the trace and log requirements, sampling strategies, and attestations—so an independent reviewer can verify that an agent behaved within its governed bounds.",
+  "url": "https://santismm.com/governance/GOV-006-audit-framework-for-agentic-systems",
+  "identifier": "GOV-006",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "governance",
+    "audit",
+    "assurance",
+    "traceability",
+    "attestation"
+  ],
+  "about": "Governance",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}

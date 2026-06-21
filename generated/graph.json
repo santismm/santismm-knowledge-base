@@ -1,0 +1,625 @@
+{
+  "generated_at": "2026-06-21T06:00:01.049564+00:00",
+  "nodes": [
+    {
+      "id": "ARCH-001",
+      "title": "Customer Service Agent",
+      "domain": "Architectures",
+      "url": "/architectures/ARCH-001-customer-service-agent"
+    },
+    {
+      "id": "ARCH-002",
+      "title": "Enterprise Knowledge Assistant",
+      "domain": "Architectures",
+      "url": "/architectures/ARCH-002-enterprise-knowledge-assistant"
+    },
+    {
+      "id": "ARCH-003",
+      "title": "Sales Copilot",
+      "domain": "Architectures",
+      "url": "/architectures/ARCH-003-sales-copilot"
+    },
+    {
+      "id": "ARCH-004",
+      "title": "AI Workforce",
+      "domain": "Architectures",
+      "url": "/architectures/ARCH-004-ai-workforce"
+    },
+    {
+      "id": "ARCH-005",
+      "title": "Operations Center",
+      "domain": "Architectures",
+      "url": "/architectures/ARCH-005-operations-center"
+    },
+    {
+      "id": "GOV-001",
+      "title": "Enterprise AI Governance Framework",
+      "domain": "Governance",
+      "url": "/governance/GOV-001-enterprise-ai-governance-framework"
+    },
+    {
+      "id": "GOV-002",
+      "title": "EU AI Act — Practitioner's Guide",
+      "domain": "Governance",
+      "url": "/governance/GOV-002-eu-ai-act-practitioners-guide"
+    },
+    {
+      "id": "GOV-003",
+      "title": "ISO/IEC 42001 Implementation Guide",
+      "domain": "Governance",
+      "url": "/governance/GOV-003-iso-iec-42001-implementation-guide"
+    },
+    {
+      "id": "GOV-004",
+      "title": "NIST AI RMF Mapping",
+      "domain": "Governance",
+      "url": "/governance/GOV-004-nist-ai-rmf-mapping"
+    },
+    {
+      "id": "GOV-005",
+      "title": "Agent Governance Controls Checklist",
+      "domain": "Governance",
+      "url": "/governance/GOV-005-agent-governance-controls-checklist"
+    },
+    {
+      "id": "GOV-006",
+      "title": "Audit Framework for Agentic Systems",
+      "domain": "Governance",
+      "url": "/governance/GOV-006-audit-framework-for-agentic-systems"
+    },
+    {
+      "id": "GOV-007",
+      "title": "Human Oversight and Accountability Policy",
+      "domain": "Governance",
+      "url": "/governance/GOV-007-human-oversight-and-accountability-policy"
+    },
+    {
+      "id": "HRN-001",
+      "title": "Harness Engineering: Definition and Overview",
+      "domain": "Harness",
+      "url": "/harness/HRN-001-definition-and-overview"
+    },
+    {
+      "id": "HRN-002",
+      "title": "A Brief History of Harness Engineering",
+      "domain": "Harness",
+      "url": "/harness/HRN-002-a-brief-history-of-harness-engineering"
+    },
+    {
+      "id": "HRN-003",
+      "title": "The Harness Taxonomy",
+      "domain": "Harness",
+      "url": "/harness/HRN-003-the-harness-taxonomy"
+    },
+    {
+      "id": "HRN-004",
+      "title": "Harness Engineering Principles",
+      "domain": "Harness",
+      "url": "/harness/HRN-004-harness-engineering-principles"
+    },
+    {
+      "id": "HRN-005",
+      "title": "Memory in Agentic Systems",
+      "domain": "Harness",
+      "url": "/harness/HRN-005-memory-in-agentic-systems"
+    },
+    {
+      "id": "HRN-006",
+      "title": "Observability for Agentic Systems",
+      "domain": "Harness",
+      "url": "/harness/HRN-006-observability-for-agentic-systems"
+    },
+    {
+      "id": "HRN-007",
+      "title": "Evaluation of Agentic Systems",
+      "domain": "Harness",
+      "url": "/harness/HRN-007-evaluation-of-agentic-systems"
+    },
+    {
+      "id": "HRN-008",
+      "title": "Governance within the Harness",
+      "domain": "Harness",
+      "url": "/harness/HRN-008-governance-within-the-harness"
+    },
+    {
+      "id": "HRN-009",
+      "title": "Planning and Goal Management",
+      "domain": "Harness",
+      "url": "/harness/HRN-009-planning-and-goal-management"
+    },
+    {
+      "id": "HRN-010",
+      "title": "Orchestration",
+      "domain": "Harness",
+      "url": "/harness/HRN-010-orchestration"
+    },
+    {
+      "id": "HRN-011",
+      "title": "Security for Agentic Systems",
+      "domain": "Harness",
+      "url": "/harness/HRN-011-security-for-agentic-systems"
+    },
+    {
+      "id": "HRN-012",
+      "title": "Case Studies in Harness Engineering",
+      "domain": "Harness",
+      "url": "/harness/HRN-012-case-studies-in-harness-engineering"
+    },
+    {
+      "id": "HRN-013",
+      "title": "Glossary",
+      "domain": "Harness",
+      "url": "/harness/HRN-013-glossary"
+    },
+    {
+      "id": "HRN-014",
+      "title": "Bibliography",
+      "domain": "Harness",
+      "url": "/harness/HRN-014-bibliography"
+    },
+    {
+      "id": "PAT-001",
+      "title": "Human Approval",
+      "domain": "Patterns",
+      "url": "/patterns/PAT-001-human-approval"
+    },
+    {
+      "id": "PAT-002",
+      "title": "Supervisor Agent",
+      "domain": "Patterns",
+      "url": "/patterns/PAT-002-supervisor-agent"
+    },
+    {
+      "id": "PAT-003",
+      "title": "Reflection Loop",
+      "domain": "Patterns",
+      "url": "/patterns/PAT-003-reflection-loop"
+    },
+    {
+      "id": "PAT-004",
+      "title": "Long-Term Memory",
+      "domain": "Patterns",
+      "url": "/patterns/PAT-004-long-term-memory"
+    },
+    {
+      "id": "PAT-005",
+      "title": "Multi-Agent Delegation",
+      "domain": "Patterns",
+      "url": "/patterns/PAT-005-multi-agent-delegation"
+    },
+    {
+      "id": "PAT-006",
+      "title": "Context Compression",
+      "domain": "Patterns",
+      "url": "/patterns/PAT-006-context-compression"
+    },
+    {
+      "id": "PAT-007",
+      "title": "Tool Arbitration",
+      "domain": "Patterns",
+      "url": "/patterns/PAT-007-tool-arbitration"
+    },
+    {
+      "id": "PAT-008",
+      "title": "Human Escalation",
+      "domain": "Patterns",
+      "url": "/patterns/PAT-008-human-escalation"
+    },
+    {
+      "id": "PAT-009",
+      "title": "Self Evaluation",
+      "domain": "Patterns",
+      "url": "/patterns/PAT-009-self-evaluation"
+    },
+    {
+      "id": "PAT-010",
+      "title": "Goal Decomposition",
+      "domain": "Patterns",
+      "url": "/patterns/PAT-010-goal-decomposition"
+    },
+    {
+      "id": "PAT-011",
+      "title": "Agent Registry",
+      "domain": "Patterns",
+      "url": "/patterns/PAT-011-agent-registry"
+    },
+    {
+      "id": "PAT-012",
+      "title": "Approval Chain",
+      "domain": "Patterns",
+      "url": "/patterns/PAT-012-approval-chain"
+    },
+    {
+      "id": "PAT-013",
+      "title": "Recovery Strategy",
+      "domain": "Patterns",
+      "url": "/patterns/PAT-013-recovery-strategy"
+    },
+    {
+      "id": "PAT-014",
+      "title": "Task Prioritization",
+      "domain": "Patterns",
+      "url": "/patterns/PAT-014-task-prioritization"
+    },
+    {
+      "id": "PAT-015",
+      "title": "Knowledge Validation",
+      "domain": "Patterns",
+      "url": "/patterns/PAT-015-knowledge-validation"
+    }
+  ],
+  "edges": [
+    {
+      "source": "ARCH-001",
+      "target": "ARCH-002"
+    },
+    {
+      "source": "ARCH-001",
+      "target": "GOV-005"
+    },
+    {
+      "source": "ARCH-001",
+      "target": "GOV-007"
+    },
+    {
+      "source": "ARCH-001",
+      "target": "HRN-012"
+    },
+    {
+      "source": "ARCH-001",
+      "target": "PAT-001"
+    },
+    {
+      "source": "ARCH-001",
+      "target": "PAT-004"
+    },
+    {
+      "source": "ARCH-001",
+      "target": "PAT-007"
+    },
+    {
+      "source": "ARCH-001",
+      "target": "PAT-008"
+    },
+    {
+      "source": "ARCH-002",
+      "target": "GOV-005"
+    },
+    {
+      "source": "ARCH-002",
+      "target": "HRN-005"
+    },
+    {
+      "source": "ARCH-002",
+      "target": "HRN-012"
+    },
+    {
+      "source": "ARCH-002",
+      "target": "PAT-004"
+    },
+    {
+      "source": "ARCH-002",
+      "target": "PAT-006"
+    },
+    {
+      "source": "ARCH-002",
+      "target": "PAT-015"
+    },
+    {
+      "source": "ARCH-003",
+      "target": "ARCH-004"
+    },
+    {
+      "source": "ARCH-003",
+      "target": "GOV-001"
+    },
+    {
+      "source": "ARCH-003",
+      "target": "PAT-007"
+    },
+    {
+      "source": "ARCH-003",
+      "target": "PAT-009"
+    },
+    {
+      "source": "ARCH-003",
+      "target": "PAT-014"
+    },
+    {
+      "source": "ARCH-004",
+      "target": "ARCH-005"
+    },
+    {
+      "source": "ARCH-004",
+      "target": "GOV-001"
+    },
+    {
+      "source": "ARCH-004",
+      "target": "GOV-007"
+    },
+    {
+      "source": "ARCH-004",
+      "target": "PAT-002"
+    },
+    {
+      "source": "ARCH-004",
+      "target": "PAT-005"
+    },
+    {
+      "source": "ARCH-004",
+      "target": "PAT-011"
+    },
+    {
+      "source": "ARCH-004",
+      "target": "PAT-013"
+    },
+    {
+      "source": "ARCH-005",
+      "target": "GOV-007"
+    },
+    {
+      "source": "ARCH-005",
+      "target": "HRN-006"
+    },
+    {
+      "source": "ARCH-005",
+      "target": "PAT-002"
+    },
+    {
+      "source": "ARCH-005",
+      "target": "PAT-013"
+    },
+    {
+      "source": "ARCH-005",
+      "target": "PAT-014"
+    },
+    {
+      "source": "GOV-001",
+      "target": "GOV-002"
+    },
+    {
+      "source": "GOV-001",
+      "target": "GOV-003"
+    },
+    {
+      "source": "GOV-001",
+      "target": "GOV-004"
+    },
+    {
+      "source": "GOV-001",
+      "target": "GOV-005"
+    },
+    {
+      "source": "GOV-001",
+      "target": "GOV-006"
+    },
+    {
+      "source": "GOV-001",
+      "target": "GOV-007"
+    },
+    {
+      "source": "GOV-001",
+      "target": "HRN-008"
+    },
+    {
+      "source": "GOV-001",
+      "target": "HRN-011"
+    },
+    {
+      "source": "GOV-001",
+      "target": "HRN-014"
+    },
+    {
+      "source": "GOV-001",
+      "target": "PAT-001"
+    },
+    {
+      "source": "GOV-001",
+      "target": "PAT-012"
+    },
+    {
+      "source": "GOV-001",
+      "target": "PAT-015"
+    },
+    {
+      "source": "GOV-002",
+      "target": "GOV-005"
+    },
+    {
+      "source": "GOV-003",
+      "target": "GOV-006"
+    },
+    {
+      "source": "GOV-004",
+      "target": "GOV-005"
+    },
+    {
+      "source": "GOV-005",
+      "target": "HRN-011"
+    },
+    {
+      "source": "GOV-005",
+      "target": "PAT-001"
+    },
+    {
+      "source": "GOV-006",
+      "target": "HRN-007"
+    },
+    {
+      "source": "GOV-007",
+      "target": "PAT-001"
+    },
+    {
+      "source": "GOV-007",
+      "target": "PAT-008"
+    },
+    {
+      "source": "HRN-001",
+      "target": "HRN-002"
+    },
+    {
+      "source": "HRN-001",
+      "target": "HRN-003"
+    },
+    {
+      "source": "HRN-001",
+      "target": "HRN-004"
+    },
+    {
+      "source": "HRN-001",
+      "target": "HRN-012"
+    },
+    {
+      "source": "HRN-001",
+      "target": "HRN-013"
+    },
+    {
+      "source": "HRN-001",
+      "target": "HRN-014"
+    },
+    {
+      "source": "HRN-002",
+      "target": "HRN-003"
+    },
+    {
+      "source": "HRN-003",
+      "target": "HRN-004"
+    },
+    {
+      "source": "HRN-003",
+      "target": "HRN-005"
+    },
+    {
+      "source": "HRN-003",
+      "target": "HRN-006"
+    },
+    {
+      "source": "HRN-003",
+      "target": "HRN-008"
+    },
+    {
+      "source": "HRN-003",
+      "target": "HRN-009"
+    },
+    {
+      "source": "HRN-003",
+      "target": "HRN-010"
+    },
+    {
+      "source": "HRN-003",
+      "target": "HRN-011"
+    },
+    {
+      "source": "HRN-005",
+      "target": "PAT-004"
+    },
+    {
+      "source": "HRN-005",
+      "target": "PAT-006"
+    },
+    {
+      "source": "HRN-006",
+      "target": "HRN-007"
+    },
+    {
+      "source": "HRN-007",
+      "target": "PAT-003"
+    },
+    {
+      "source": "HRN-007",
+      "target": "PAT-009"
+    },
+    {
+      "source": "HRN-007",
+      "target": "PAT-015"
+    },
+    {
+      "source": "HRN-008",
+      "target": "PAT-001"
+    },
+    {
+      "source": "HRN-009",
+      "target": "HRN-010"
+    },
+    {
+      "source": "HRN-009",
+      "target": "PAT-010"
+    },
+    {
+      "source": "HRN-010",
+      "target": "PAT-002"
+    },
+    {
+      "source": "HRN-010",
+      "target": "PAT-005"
+    },
+    {
+      "source": "HRN-010",
+      "target": "PAT-011"
+    },
+    {
+      "source": "HRN-010",
+      "target": "PAT-013"
+    },
+    {
+      "source": "HRN-011",
+      "target": "PAT-007"
+    },
+    {
+      "source": "PAT-001",
+      "target": "PAT-008"
+    },
+    {
+      "source": "PAT-001",
+      "target": "PAT-012"
+    },
+    {
+      "source": "PAT-002",
+      "target": "PAT-005"
+    },
+    {
+      "source": "PAT-002",
+      "target": "PAT-007"
+    },
+    {
+      "source": "PAT-002",
+      "target": "PAT-011"
+    },
+    {
+      "source": "PAT-002",
+      "target": "PAT-013"
+    },
+    {
+      "source": "PAT-003",
+      "target": "PAT-009"
+    },
+    {
+      "source": "PAT-004",
+      "target": "PAT-006"
+    },
+    {
+      "source": "PAT-005",
+      "target": "PAT-010"
+    },
+    {
+      "source": "PAT-005",
+      "target": "PAT-011"
+    },
+    {
+      "source": "PAT-005",
+      "target": "PAT-014"
+    },
+    {
+      "source": "PAT-008",
+      "target": "PAT-012"
+    },
+    {
+      "source": "PAT-009",
+      "target": "PAT-015"
+    },
+    {
+      "source": "PAT-010",
+      "target": "PAT-014"
+    }
+  ]
+}

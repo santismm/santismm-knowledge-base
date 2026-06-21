@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/governance/GOV-005-agent-governance-controls-checklist",
+  "headline": "Agent Governance Controls Checklist",
+  "name": "Agent Governance Controls Checklist",
+  "description": "A concrete, exhaustive controls checklist for deploying enterprise agents—covering identity, least privilege, approvals, logging, evaluation gates, human oversight, data handling, and incident response—with risk-tier guidance.",
+  "url": "https://santismm.com/governance/GOV-005-agent-governance-controls-checklist",
+  "identifier": "GOV-005",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "governance",
+    "control",
+    "checklist",
+    "least-privilege",
+    "incident-response"
+  ],
+  "about": "Governance",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}

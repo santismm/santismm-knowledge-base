@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/patterns/PAT-003-reflection-loop",
+  "headline": "Reflection Loop",
+  "name": "Reflection Loop",
+  "description": "A reliability pattern in which an agent critiques its own draft output against explicit criteria and revises it across one or more iterations before returning a result.",
+  "url": "https://santismm.com/patterns/PAT-003-reflection-loop",
+  "identifier": "PAT-003",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "reliability",
+    "reflection",
+    "self-critique",
+    "revision",
+    "quality"
+  ],
+  "about": "Patterns",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}
