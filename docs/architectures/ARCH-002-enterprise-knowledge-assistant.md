@@ -15,9 +15,9 @@ source_type:
   - personal_experience
 related:
   - ARCH-001
-  - PAT-004
-  - PAT-006
-  - PAT-015
+  - PAT-013
+  - PAT-014
+  - GOV-008
   - HRN-005
   - GOV-005
 tags:
@@ -95,9 +95,9 @@ flowchart TB
 
 **Control flow.** Permission filtering is non-bypassable: a document the user cannot open is never retrieved, never embedded into the prompt, and never cited. If validation finds a claim unsupported or contradicted by a higher-tier source, the orchestrator either revises the answer or returns a hedged "no authoritative answer found." Stale sources are flagged rather than silently trusted.
 
-**Patterns composed.** The architecture composes **PAT-006 Context Compression** (fitting more relevant evidence into the budget), **PAT-015 Knowledge Validation** (verifying claims against authoritative sources), and **PAT-004 Long-Term Memory** (durable knowledge and validated-answer memory). It is built on the **HRN-005 Memory** harness substrate, which provides the durable knowledge store and retrieval interfaces.
+**Patterns composed.** The architecture composes **PAT-014 Context Compression** (fitting more relevant evidence into the budget) and **PAT-013 Long-Term Memory** (durable knowledge and validated-answer memory). Knowledge validation is no longer a pattern: verifying claims against authoritative sources is the **GOV-008 Knowledge Validation** governance control. It is built on the **HRN-005 Memory** harness substrate, which provides the durable knowledge store and retrieval interfaces.
 
-**Governance controls.** **GOV-005 Agent Governance Controls Checklist** governs access-control enforcement, audit logging of every retrieval, DLP on outputs, and source-freshness tracking. Access decisions and citations are logged so any answer can be audited back to authorized sources and to the entitlements in force at query time.
+**Governance controls.** **GOV-008 Knowledge Validation** is the control that verifies generated claims against the authoritative source hierarchy before an answer is presented. **GOV-005 Agent Governance Controls Checklist** governs access-control enforcement, audit logging of every retrieval, DLP on outputs, and source-freshness tracking. Access decisions and citations are logged so any answer can be audited back to authorized sources and to the entitlements in force at query time.
 
 ## Production Evidence
 > **Evidence level:** theoretical · **Confidence:** medium · **Source:** industry_observation
@@ -140,15 +140,15 @@ Cost drivers are embedding and re-embedding of the corpus, per-query hybrid retr
 Queries are independent and the orchestrator scales horizontally. The shared bottlenecks are the vector index, the entitlement service (queried on every request), and the validation stage. Entitlement lookups must be fast and consistent, favoring a cached-with-short-TTL design backstopped by query-time re-checks for sensitive corpora. Knowledge memory (HRN-005) is the principal stateful component and is partitioned by source system and security domain.
 
 ## Related Content
-- Patterns: PAT-006 Context Compression, PAT-015 Knowledge Validation, PAT-004 Long-Term Memory.
+- Patterns: PAT-014 Context Compression, PAT-013 Long-Term Memory.
 - Harness: HRN-005 Memory.
-- Governance: GOV-005 Agent Governance Controls Checklist.
+- Governance: GOV-008 Knowledge Validation, GOV-005 Agent Governance Controls Checklist.
 - Related architecture: ARCH-001 Customer Service Agent (shares the RAG foundation, external vs. internal audience).
 
 ## References
-- Internal pattern library: PAT-004, PAT-006, PAT-015.
+- Internal pattern library: PAT-013, PAT-014.
 - Harness: HRN-005 Memory.
-- Governance: GOV-005.
+- Governance: GOV-005, GOV-008.
 - Industry practice on permission-aware enterprise RAG (industry observation).
 
 ## FAQs

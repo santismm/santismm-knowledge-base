@@ -38,7 +38,7 @@ The following references are grouped by theme. They are the primary sources the 
 - Yao, S. et al. **"ReAct: Synergizing Reasoning and Acting in Language Models."** ICLR. The reasoning-and-acting interleaving that underpins tool-using agents.
 - Wei, J. et al. **"Chain-of-Thought Prompting Elicits Reasoning in Large Language Models."** NeurIPS. Foundational to step-by-step reasoning.
 - Schick, T. et al. **"Toolformer: Language Models Can Teach Themselves to Use Tools."** NeurIPS.
-- Shinn, N. et al. **"Reflexion: Language Agents with Verbal Reinforcement Learning."** NeurIPS. The reflection/self-critique loop (cf. PAT-003).
+- Shinn, N. et al. **"Reflexion: Language Agents with Verbal Reinforcement Learning."** NeurIPS. The reflection/self-critique loop (cf. PAT-010).
 - Wang, L. et al. **"A Survey on Large Language Model based Autonomous Agents."** A broad survey of the agent design space.
 - Wang, X. et al. **"Plan-and-Solve Prompting."** ACL. Plan-then-execute decomposition.
 

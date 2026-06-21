@@ -30,9 +30,22 @@ repos) is generated from it.
 | Pillar | Directory | What's inside |
 |--------|-----------|---------------|
 | 🛠️ **Harness Engineering** | [`docs/harness/`](docs/harness/) | The canonical handbook: definition, taxonomy, principles, memory, observability, evaluation, planning, orchestration, security, governance, case studies, glossary, bibliography. |
-| 🧩 **Enterprise Agent Patterns** | [`docs/patterns/`](docs/patterns/) | 15 reusable, named patterns (PAT-001 … PAT-015). |
+| 🧩 **Enterprise Agent Patterns** | [`docs/patterns/`](docs/patterns/) | 15 reusable, named patterns (PAT-001 … PAT-015) in 5 categories — see catalog below. |
 | ⚖️ **Enterprise AI Governance** | [`docs/governance/`](docs/governance/) | Frameworks and controls: EU AI Act, ISO/IEC 42001, NIST AI RMF, checklists, audit. |
 | 🏗️ Reference Architectures | [`docs/architectures/`](docs/architectures/) | 5 end-to-end enterprise architectures (ARCH-001 … ARCH-005). |
+
+## Pattern catalog
+
+The 15 canonical patterns, grouped into 5 categories (canon aligned with
+santismm.com — see [`docs/adr/ADR-0001`](docs/adr/ADR-0001-pattern-canon-migration.md)):
+
+| Category | Patterns |
+|----------|----------|
+| **Orchestration** | PAT-001 Goal Decomposition · PAT-002 Orchestrator–Workers · PAT-003 Parallelization · PAT-004 Prompt Chaining · PAT-005 Routing · PAT-006 Supervisor Agent · PAT-007 Task Prioritization |
+| **Reliability** | PAT-008 Evaluator–Optimizer · PAT-009 Recovery Strategy · PAT-010 Reflection |
+| **Safety & oversight** | PAT-011 Human Approval Gate · PAT-012 Human Escalation |
+| **Retrieval & knowledge** | PAT-013 Long-Term Memory |
+| **Cost & performance** | PAT-014 Context Compression · PAT-015 Semantic Caching |
 
 ## Repository layout
 
@@ -82,8 +95,11 @@ make all          # both
 ```
 
 See **[`CONTRIBUTING.md`](CONTRIBUTING.md)** and the conventions contract in
-**[`docs/CONVENTIONS.md`](docs/CONVENTIONS.md)** before authoring. The roadmap
-is in **[`ROADMAP.md`](ROADMAP.md)**.
+**[`docs/CONVENTIONS.md`](docs/CONVENTIONS.md)** before authoring. The
+producer→consumer contract is in **[`docs/CONTRACT.md`](docs/CONTRACT.md)**,
+the roadmap in **[`ROADMAP.md`](ROADMAP.md)**, changes in
+**[`CHANGELOG.md`](CHANGELOG.md)**, and architecture decisions under
+**[`docs/adr/`](docs/adr/)**.
 
 ## A note on evidence
 

@@ -1,5 +1,5 @@
 ---
-id: PAT-002
+id: PAT-006
 title: Supervisor Agent
 domain: Patterns
 category: Orchestration
@@ -14,9 +14,9 @@ source_type:
   - personal_experience
   - industry_observation
 related:
-  - PAT-005
+  - PAT-002
   - HRN-010
-  - PAT-013
+  - PAT-009
 tags:
   - orchestration
   - supervisor
@@ -64,7 +64,9 @@ flowchart TD
 
 **Structure.** The supervisor runs a loop: *plan → route → monitor → aggregate*. It never does domain work itself; it reasons about the work. Workers are deliberately narrow — a researcher, a coder, a reviewer — each with a tight tool set and system prompt. The supervisor passes each worker only the context it needs, collects results, and decides the next step.
 
-**Participants.** The *supervisor* (control). *Workers* (execution). A *recovery strategy* (PAT-013) that the supervisor invokes when a worker fails or returns low-quality output. Optionally a *registry* (PAT-011) the supervisor consults to discover available workers.
+This pattern absorbs the legacy **multi-agent delegation** case: delegation across a persistent, supervised *team* of standing worker roles. Where the team itself is dynamic — workers spun up per-task from a fresh decomposition rather than a fixed roster — that variant lives in PAT-002 Orchestrator–Workers.
+
+**Participants.** The *supervisor* (control). *Workers* (execution). A *recovery strategy* (PAT-009) that the supervisor invokes when a worker fails or returns low-quality output. Optionally an *agent registry* (ARCH-004) the supervisor consults to discover available workers.
 
 **Trade-offs.** Centralising control makes behaviour legible and debuggable — there is one place to inspect. But the supervisor is a bottleneck and a single point of failure, and every hop adds latency and tokens. It also caps parallelism by the supervisor's reasoning throughput. Span of control matters: beyond roughly 5–9 active workers, a single supervisor's routing accuracy degrades; nest supervisors hierarchically instead.
 
@@ -82,7 +84,6 @@ flowchart TD
 - **Results:** Representative outcomes show end-to-end task completion rising materially versus a single-agent baseline, at the cost of roughly 1.5–2x tokens and added latency from coordination hops.
 
 ## Observed Failure Modes
-### Observed Failure Modes
 - **Supervisor as bottleneck:** All traffic funnels through one reasoning loop; throughput caps at the supervisor's rate.
 - **Routing errors:** The supervisor sends a sub-task to the wrong worker; quality drops silently if outputs aren't validated.
 - **Context loss at handoff:** Workers receive too little context and hallucinate the missing pieces.
@@ -108,8 +109,8 @@ Cost is dominated by the *fan-out*: every worker invocation is a full model call
 Vertically, a supervisor scales until span of control is exceeded (~5–9 active workers), after which routing degrades. Horizontally, scale by *nesting*: a top supervisor coordinates sub-supervisors, each owning a worker pool — a tree. Worker pools themselves scale independently and can be load-balanced. The supervisor's reasoning loop remains the serial bottleneck on any single goal.
 
 ## Related Content
-- **PAT-005 Multi-Agent Delegation** — the delegation mechanics a supervisor uses.
-- **PAT-013 Recovery Strategy** — how the supervisor handles worker failure.
+- **PAT-002 Orchestrator–Workers** — the dynamic decomposition-and-delegation variant a supervisor builds on.
+- **PAT-009 Recovery Strategy** — how the supervisor handles worker failure.
 - **HRN-010 Orchestration** — the harness layer that runs supervisors and workers.
 
 ## References

@@ -1,11 +1,11 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "@id": "https://santismm.com/patterns/PAT-010-goal-decomposition",
-  "headline": "Goal Decomposition",
-  "name": "Goal Decomposition",
-  "description": "An orchestration pattern in which an agent breaks a high-level goal into an ordered, dependency-aware set of executable subtasks before any of them is attempted.",
-  "url": "https://santismm.com/patterns/PAT-010-goal-decomposition",
+  "@id": "https://santismm.com/patterns/PAT-010-reflection",
+  "headline": "Reflection",
+  "name": "Reflection",
+  "description": "A reliability pattern in which an agent critiques its own draft output against explicit criteria and revises it across one or more iterations before returning a result.",
+  "url": "https://santismm.com/patterns/PAT-010-reflection",
   "identifier": "PAT-010",
   "author": {
     "@type": "Person",
@@ -18,11 +18,11 @@
   "dateCreated": "2026-06-21",
   "dateModified": "2026-06-21",
   "keywords": [
-    "orchestration",
-    "planning",
-    "decomposition",
-    "subtasks",
-    "dependencies"
+    "reliability",
+    "reflection",
+    "self-critique",
+    "revision",
+    "quality"
   ],
   "about": "Patterns",
   "inLanguage": "en",

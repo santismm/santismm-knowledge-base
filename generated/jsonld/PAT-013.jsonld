@@ -1,11 +1,11 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "@id": "https://santismm.com/patterns/PAT-013-recovery-strategy",
-  "headline": "Recovery Strategy",
-  "name": "Recovery Strategy",
-  "description": "A reliability pattern that detects when an agent step has failed and applies a graded response — retry, fallback, or compensation — to return the system to a consistent state instead of crashing or corrupting it.",
-  "url": "https://santismm.com/patterns/PAT-013-recovery-strategy",
+  "@id": "https://santismm.com/patterns/PAT-013-long-term-memory",
+  "headline": "Long-Term Memory",
+  "name": "Long-Term Memory",
+  "description": "A retrieval pattern that gives agents durable, cross-session recall by writing salient facts to external storage and retrieving relevant ones back into context on demand.",
+  "url": "https://santismm.com/patterns/PAT-013-long-term-memory",
   "identifier": "PAT-013",
   "author": {
     "@type": "Person",
@@ -18,11 +18,11 @@
   "dateCreated": "2026-06-21",
   "dateModified": "2026-06-21",
   "keywords": [
-    "reliability",
-    "recovery",
-    "retry",
-    "fallback",
-    "compensation"
+    "memory",
+    "retrieval",
+    "persistence",
+    "personalization",
+    "rag"
   ],
   "about": "Patterns",
   "inLanguage": "en",

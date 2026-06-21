@@ -1,11 +1,11 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "@id": "https://santismm.com/patterns/PAT-008-human-escalation",
-  "headline": "Human Escalation",
-  "name": "Human Escalation",
-  "description": "A governance pattern that dynamically hands a task to a human when the agent's confidence is low, risk is high, or it detects it is out of its depth — preserving safe outcomes.",
-  "url": "https://santismm.com/patterns/PAT-008-human-escalation",
+  "@id": "https://santismm.com/patterns/PAT-008-evaluator-optimizer",
+  "headline": "Evaluator–Optimizer",
+  "name": "Evaluator–Optimizer",
+  "description": "A reliability pattern in which a generator produces output and a separate evaluator scores it against criteria, driving iterative optimisation until a quality bar is met.",
+  "url": "https://santismm.com/patterns/PAT-008-evaluator-optimizer",
   "identifier": "PAT-008",
   "author": {
     "@type": "Person",
@@ -18,11 +18,11 @@
   "dateCreated": "2026-06-21",
   "dateModified": "2026-06-21",
   "keywords": [
-    "governance",
-    "escalation",
-    "human-in-the-loop",
-    "confidence",
-    "fallback"
+    "reliability",
+    "evaluator-optimizer",
+    "generator-critic",
+    "iterative-refinement",
+    "quality-gate"
   ],
   "about": "Patterns",
   "inLanguage": "en",

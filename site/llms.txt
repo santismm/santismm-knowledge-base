@@ -6,7 +6,7 @@ This file follows the llms.txt convention (https://llmstxt.org). It is a
 machine-readable index of the corpus. The full text is in llms-full.txt.
 
 Author: Santiago Santa María
-Documents: 41
+Documents: 42
 
 ## Architectures
 
@@ -25,6 +25,7 @@ Documents: 41
 - [GOV-005 — Agent Governance Controls Checklist](https://santismm.com/governance/GOV-005-agent-governance-controls-checklist): A concrete, exhaustive controls checklist for deploying enterprise agents—covering identity, least privilege, approvals, logging, evaluation gates, human oversight, data handling, and incident response—with risk-tier guidance.
 - [GOV-006 — Audit Framework for Agentic Systems](https://santismm.com/governance/GOV-006-audit-framework-for-agentic-systems): A framework for auditing agentic AI systems—what evidence to collect, the trace and log requirements, sampling strategies, and attestations—so an independent reviewer can verify that an agent behaved within its governed bounds.
 - [GOV-007 — Human Oversight and Accountability Policy](https://santismm.com/governance/GOV-007-human-oversight-and-accountability-policy): A policy defining meaningful human oversight and accountability for agentic AI—what real oversight means, who is accountable, how override works, and the escalation thresholds that route consequential decisions to humans.
+- [GOV-008 — Knowledge Validation](https://santismm.com/governance/GOV-008-knowledge-validation): A governance control that verifies factual claims and their sources against trusted ground truth before an agent acts on or emits them, gating unverifiable claims out of the agent's outputs and actions.
 
 ## Harness
 
@@ -45,18 +46,18 @@ Documents: 41
 
 ## Patterns
 
-- [PAT-001 — Human Approval](https://santismm.com/patterns/PAT-001-human-approval): A governance pattern that gates consequential agent actions behind explicit human sign-off, converting irreversible automation into a reviewable, accountable step before execution.
-- [PAT-002 — Supervisor Agent](https://santismm.com/patterns/PAT-002-supervisor-agent): An orchestration pattern in which a single supervising agent plans, routes, and monitors the work of specialised worker agents, owning the goal while delegating the doing.
-- [PAT-003 — Reflection Loop](https://santismm.com/patterns/PAT-003-reflection-loop): A reliability pattern in which an agent critiques its own draft output against explicit criteria and revises it across one or more iterations before returning a result.
-- [PAT-004 — Long-Term Memory](https://santismm.com/patterns/PAT-004-long-term-memory): A memory pattern that gives agents durable, cross-session recall by writing salient facts to external storage and retrieving relevant ones back into context on demand.
-- [PAT-005 — Multi-Agent Delegation](https://santismm.com/patterns/PAT-005-multi-agent-delegation): An orchestration pattern for decomposing a goal into scoped sub-tasks and delegating each to the most suitable agent, then composing the results into a unified outcome.
-- [PAT-006 — Context Compression](https://santismm.com/patterns/PAT-006-context-compression): A memory pattern that compacts conversation history and retrieved context into a smaller, information-dense form so an agent stays within its window without losing what matters.
-- [PAT-007 — Tool Arbitration](https://santismm.com/patterns/PAT-007-tool-arbitration): An orchestration pattern for safely selecting, ordering, and guarding tool calls when an agent has many tools, balancing capability against risk, cost, and correctness.
-- [PAT-008 — Human Escalation](https://santismm.com/patterns/PAT-008-human-escalation): A governance pattern that dynamically hands a task to a human when the agent's confidence is low, risk is high, or it detects it is out of its depth — preserving safe outcomes.
-- [PAT-009 — Self Evaluation](https://santismm.com/patterns/PAT-009-self-evaluation): A reliability pattern in which an agent scores its own output against an explicit rubric or criteria set, emitting a quality signal that gates acceptance, triggers revision, or routes to a human.
-- [PAT-010 — Goal Decomposition](https://santismm.com/patterns/PAT-010-goal-decomposition): An orchestration pattern in which an agent breaks a high-level goal into an ordered, dependency-aware set of executable subtasks before any of them is attempted.
-- [PAT-011 — Agent Registry](https://santismm.com/patterns/PAT-011-agent-registry): An orchestration pattern providing a discoverable, authoritative catalog of agents and their capabilities, so orchestrators can find and bind to the right agent at runtime instead of hardcoding references.
-- [PAT-012 — Approval Chain](https://santismm.com/patterns/PAT-012-approval-chain): A governance pattern in which an agent action requires sequential or parallel sign-off from multiple parties, each gating the next, before the action is allowed to execute.
-- [PAT-013 — Recovery Strategy](https://santismm.com/patterns/PAT-013-recovery-strategy): A reliability pattern that detects when an agent step has failed and applies a graded response — retry, fallback, or compensation — to return the system to a consistent state instead of crashing or corrupting it.
-- [PAT-014 — Task Prioritization](https://santismm.com/patterns/PAT-014-task-prioritization): An orchestration pattern that ranks and schedules competing tasks by a scoring policy over value, urgency, cost, and dependencies, so finite agent capacity is spent on the highest-leverage work first.
-- [PAT-015 — Knowledge Validation](https://santismm.com/patterns/PAT-015-knowledge-validation): A governance pattern that verifies facts and their sources against trusted ground truth before an agent acts on or emits them, gating unverifiable claims out of the agent's outputs and actions.
+- [PAT-001 — Goal Decomposition](https://santismm.com/patterns/PAT-001-goal-decomposition): An orchestration pattern in which an agent breaks a high-level goal into an ordered, dependency-aware set of executable subtasks before any of them is attempted.
+- [PAT-002 — Orchestrator–Workers](https://santismm.com/patterns/PAT-002-orchestrator-workers): An orchestration pattern in which a central orchestrator decomposes a task at runtime, delegates subtasks to worker agents or calls, and synthesises their outputs into one coherent result.
+- [PAT-003 — Parallelization](https://santismm.com/patterns/PAT-003-parallelization): An orchestration pattern that runs independent subtasks concurrently — sectioning splits distinct work, voting runs the same task N times for reliability — then aggregates the results.
+- [PAT-004 — Prompt Chaining](https://santismm.com/patterns/PAT-004-prompt-chaining): An orchestration pattern that decomposes a task into a fixed sequence of LLM steps, each step's output feeding the next, with programmatic gates and checks between steps.
+- [PAT-005 — Routing](https://santismm.com/patterns/PAT-005-routing): An orchestration pattern that classifies an input and dispatches it to the best-fit specialist prompt, model, or tool — including safe arbitration when many tools could apply.
+- [PAT-006 — Supervisor Agent](https://santismm.com/patterns/PAT-006-supervisor-agent): An orchestration pattern in which a single supervising agent plans, routes, and monitors the work of specialised worker agents, owning the goal while delegating the doing.
+- [PAT-007 — Task Prioritization](https://santismm.com/patterns/PAT-007-task-prioritization): An orchestration pattern that ranks and schedules competing tasks by a scoring policy over value, urgency, cost, and dependencies, so finite agent capacity is spent on the highest-leverage work first.
+- [PAT-008 — Evaluator–Optimizer](https://santismm.com/patterns/PAT-008-evaluator-optimizer): A reliability pattern in which a generator produces output and a separate evaluator scores it against criteria, driving iterative optimisation until a quality bar is met.
+- [PAT-009 — Recovery Strategy](https://santismm.com/patterns/PAT-009-recovery-strategy): A reliability pattern that detects when an agent step has failed and applies a graded response — retry, fallback, or compensation — to return the system to a consistent state instead of crashing or corrupting it.
+- [PAT-010 — Reflection](https://santismm.com/patterns/PAT-010-reflection): A reliability pattern in which an agent critiques its own draft output against explicit criteria and revises it across one or more iterations before returning a result.
+- [PAT-011 — Human Approval Gate](https://santismm.com/patterns/PAT-011-human-approval-gate): A safety pattern that gates consequential agent actions behind explicit human sign-off, converting irreversible automation into a reviewable, accountable step before execution.
+- [PAT-012 — Human Escalation](https://santismm.com/patterns/PAT-012-human-escalation): A safety pattern that dynamically hands a task to a human when the agent's confidence is low, risk is high, or it detects it is out of its depth — preserving safe outcomes.
+- [PAT-013 — Long-Term Memory](https://santismm.com/patterns/PAT-013-long-term-memory): A retrieval pattern that gives agents durable, cross-session recall by writing salient facts to external storage and retrieving relevant ones back into context on demand.
+- [PAT-014 — Context Compression](https://santismm.com/patterns/PAT-014-context-compression): A cost-and-performance pattern that compacts conversation history and retrieved context into a smaller, information-dense form so an agent stays within its window without losing what matters.
+- [PAT-015 — Semantic Caching](https://santismm.com/patterns/PAT-015-semantic-caching): A cost-and-performance pattern that caches responses keyed by semantic similarity of requests — embedding match above a threshold — to cut latency and spend, with explicit invalidation and correctness controls.

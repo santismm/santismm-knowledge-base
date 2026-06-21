@@ -1,11 +1,11 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "@id": "https://santismm.com/patterns/PAT-005-multi-agent-delegation",
-  "headline": "Multi-Agent Delegation",
-  "name": "Multi-Agent Delegation",
-  "description": "An orchestration pattern for decomposing a goal into scoped sub-tasks and delegating each to the most suitable agent, then composing the results into a unified outcome.",
-  "url": "https://santismm.com/patterns/PAT-005-multi-agent-delegation",
+  "@id": "https://santismm.com/patterns/PAT-005-routing",
+  "headline": "Routing",
+  "name": "Routing",
+  "description": "An orchestration pattern that classifies an input and dispatches it to the best-fit specialist prompt, model, or tool — including safe arbitration when many tools could apply.",
+  "url": "https://santismm.com/patterns/PAT-005-routing",
   "identifier": "PAT-005",
   "author": {
     "@type": "Person",
@@ -19,10 +19,10 @@
   "dateModified": "2026-06-21",
   "keywords": [
     "orchestration",
-    "delegation",
-    "multi-agent",
-    "decomposition",
-    "handoff"
+    "routing",
+    "classification",
+    "tool-selection",
+    "arbitration"
   ],
   "about": "Patterns",
   "inLanguage": "en",

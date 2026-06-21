@@ -14,8 +14,8 @@ source_type:
   - industry_observation
 related:
   - GOV-001
-  - PAT-001
-  - PAT-008
+  - PAT-011
+  - PAT-012
 tags:
   - governance
   - policy
@@ -27,7 +27,7 @@ tags:
 # Human Oversight and Accountability Policy
 
 ## Executive Summary
-This policy defines what **meaningful human oversight** of agentic AI means and assigns **accountability** for AI behavior to named humans. It exists to prevent the two dominant oversight failures: the absent human (full autonomy with no one watching) and the **token** human (someone nominally "in the loop" who cannot actually understand, override, or be answerable for the agent's actions). It specifies oversight models, override and stop mechanisms, escalation thresholds, and accountability mapping. It applies to every production agent and binds system owners, approvers, and operators. It operationalizes the human-oversight control family of GOV-001 and GOV-005, and the patterns PAT-001 (approval) and PAT-008 (escalation).
+This policy defines what **meaningful human oversight** of agentic AI means and assigns **accountability** for AI behavior to named humans. It exists to prevent the two dominant oversight failures: the absent human (full autonomy with no one watching) and the **token** human (someone nominally "in the loop" who cannot actually understand, override, or be answerable for the agent's actions). It specifies oversight models, override and stop mechanisms, escalation thresholds, and accountability mapping. It applies to every production agent and binds system owners, approvers, and operators. It operationalizes the human-oversight control family of GOV-001 and GOV-005, and the patterns PAT-011 (approval gate) and PAT-012 (escalation).
 
 ## Key Concepts
 - **Meaningful human oversight:** oversight by a competent person who can understand the agent's output, has authority and means to override or stop it, and is not subject to automation bias.
@@ -41,7 +41,7 @@ Meaningful human oversight is the assured capability of a designated, competent 
 
 ## Detailed Explanation
 **Oversight models.** The required model depends on risk tier and action impact:
-- *Human-in-the-loop (HITL):* the agent proposes; a human must approve before the action executes (PAT-001). Required for high-impact/irreversible actions.
+- *Human-in-the-loop (HITL):* the agent proposes; a human must approve before the action executes (PAT-011). Required for high-impact/irreversible actions.
 - *Human-on-the-loop (HOTL):* the agent acts autonomously while a human monitors in real time and can intervene/stop. Suitable for medium-impact, reversible, high-volume actions.
 - *Human-in-command:* a human sets the agent's scope, mandate, and limits and can disable it; appropriate as the standing posture over all autonomous operation.
 
@@ -53,12 +53,12 @@ Meaningful human oversight is the assured capability of a designated, competent 
 
 | Threshold | Trigger | Route |
 |-----------|---------|-------|
-| Financial impact | Action exceeds a defined value/spend cap | HITL approval (PAT-001) |
+| Financial impact | Action exceeds a defined value/spend cap | HITL approval (PAT-011) |
 | Irreversibility | Action cannot be undone (e.g., external send, deletion) | HITL approval |
 | Rights/safety impact | Affects an individual's rights, access, or safety | HITL + senior review |
-| Confidence | Agent confidence below threshold or conflicting signals | Escalate (PAT-008) |
-| Novelty | Out-of-distribution request or unseen tool combination | Escalate (PAT-008) |
-| Policy edge | Request near a policy boundary or prior incident pattern | Escalate (PAT-008) |
+| Confidence | Agent confidence below threshold or conflicting signals | Escalate (PAT-012) |
+| Novelty | Out-of-distribution request or unseen tool combination | Escalate (PAT-012) |
+| Policy edge | Request near a policy boundary or prior incident pattern | Escalate (PAT-012) |
 
 **Accountability mapping.** Accountability is never transferred to the agent. The **system owner** is accountable for the agent's behavior and outcomes. **Approvers** are accountable for the specific actions they approve. **Operators** are accountable for monitoring and timely intervention. Automation is a tool, not a defense: "the model decided" is not an acceptable account.
 
@@ -68,7 +68,7 @@ Meaningful human oversight is the assured capability of a designated, competent 
 - [ ] Overseeing humans are trained on the agent's domain and limitations.
 - [ ] The agent surfaces intelligible context for every decision needing oversight.
 - [ ] Reject, modify, and stop (kill switch) capabilities exist and are tested.
-- [ ] Escalation thresholds are defined, configured, and enforced (PAT-001/PAT-008).
+- [ ] Escalation thresholds are defined, configured, and enforced (PAT-011/PAT-012).
 - [ ] All approvals and overrides are logged with actor, reason, and time.
 - [ ] Automation-bias safeguards exist (e.g., approval throttling, justification prompts).
 - [ ] Accountability for approvers and operators is documented.
@@ -98,8 +98,8 @@ Meaningful human oversight is the assured capability of a designated, competent 
 
 ## Related Content
 - GOV-001 Enterprise AI Governance Framework
-- PAT-001 Human Approval
-- PAT-008 Human Escalation
+- PAT-011 Human Approval Gate
+- PAT-012 Human Escalation
 
 ## References
 - EU AI Act human-oversight obligations for high-risk AI.

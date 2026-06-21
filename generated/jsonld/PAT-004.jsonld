@@ -1,11 +1,11 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "@id": "https://santismm.com/patterns/PAT-004-long-term-memory",
-  "headline": "Long-Term Memory",
-  "name": "Long-Term Memory",
-  "description": "A memory pattern that gives agents durable, cross-session recall by writing salient facts to external storage and retrieving relevant ones back into context on demand.",
-  "url": "https://santismm.com/patterns/PAT-004-long-term-memory",
+  "@id": "https://santismm.com/patterns/PAT-004-prompt-chaining",
+  "headline": "Prompt Chaining",
+  "name": "Prompt Chaining",
+  "description": "An orchestration pattern that decomposes a task into a fixed sequence of LLM steps, each step's output feeding the next, with programmatic gates and checks between steps.",
+  "url": "https://santismm.com/patterns/PAT-004-prompt-chaining",
   "identifier": "PAT-004",
   "author": {
     "@type": "Person",
@@ -18,11 +18,11 @@
   "dateCreated": "2026-06-21",
   "dateModified": "2026-06-21",
   "keywords": [
-    "memory",
-    "retrieval",
-    "persistence",
-    "personalization",
-    "rag"
+    "orchestration",
+    "prompt-chaining",
+    "pipeline",
+    "gating",
+    "decomposition"
   ],
   "about": "Patterns",
   "inLanguage": "en",

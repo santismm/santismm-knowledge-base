@@ -1,20 +1,20 @@
 ---
-id: PAT-004
+id: PAT-013
 title: Long-Term Memory
 domain: Patterns
-category: Memory
+category: Retrieval & knowledge
 status: Draft
 author: Santiago Santa María
 created: 2026-06-21
 updated: 2026-06-21
-summary: A memory pattern that gives agents durable, cross-session recall by writing salient facts to external storage and retrieving relevant ones back into context on demand.
+summary: A retrieval pattern that gives agents durable, cross-session recall by writing salient facts to external storage and retrieving relevant ones back into context on demand.
 evidence_level: theoretical
 confidence_level: medium
 source_type:
   - personal_experience
   - industry_observation
 related:
-  - PAT-006
+  - PAT-014
   - HRN-005
 tags:
   - memory
@@ -64,7 +64,7 @@ flowchart LR
 
 **Participants.** A *salience filter*, an *extractor/summariser*, the *memory store*, a *retriever*, and a *decay/pruning* process that keeps the store from growing unbounded and stale.
 
-**Trade-offs.** Memory adds retrieval latency and the risk of injecting *wrong* or *stale* memories — which is worse than no memory, because the agent confidently acts on bad recall. Write-everything strategies bloat the store and degrade retrieval precision; write-nothing strategies lose value. Privacy and compliance enter the moment you persist user data. Pair with Context Compression (PAT-006) so retrieved memories don't blow the window.
+**Trade-offs.** Memory adds retrieval latency and the risk of injecting *wrong* or *stale* memories — which is worse than no memory, because the agent confidently acts on bad recall. Write-everything strategies bloat the store and degrade retrieval precision; write-nothing strategies lose value. Privacy and compliance enter the moment you persist user data. Pair with Context Compression (PAT-014) so retrieved memories don't blow the window.
 
 **When to use:** personal assistants, multi-session projects, customer accounts with history, and any agent whose value compounds with what it has learned. **When not to use:** one-shot stateless tasks, or contexts where persisting data raises privacy risk that outweighs the benefit.
 
@@ -80,7 +80,6 @@ flowchart LR
 - **Results:** Representative outcomes show fewer repeated clarifying questions and faster task starts, offset by occasional stale-memory errors that motivated explicit decay and supersession handling.
 
 ## Observed Failure Modes
-### Observed Failure Modes
 - **Stale memory:** A superseded fact (old address, changed preference) is retrieved and acted upon as current.
 - **Memory pollution:** Low-value or noisy writes dilute the store and crowd out relevant recall.
 - **Retrieval miss:** The right memory exists but isn't retrieved because the query embedding doesn't match.
@@ -88,7 +87,7 @@ flowchart LR
 - **Privacy leakage:** Persisted personal data is retrieved into the wrong session or surfaced inappropriately.
 
 ### Lessons Learned
-Be miserly about what you write — salience filtering matters more than store size. Stamp every memory with provenance and recency, and implement explicit supersession so new facts retire old ones. Cap retrieved memories and compress them (PAT-006) before injection. Treat the memory store as regulated data from day one.
+Be miserly about what you write — salience filtering matters more than store size. Stamp every memory with provenance and recency, and implement explicit supersession so new facts retire old ones. Cap retrieved memories and compress them (PAT-014) before injection. Treat the memory store as regulated data from day one.
 
 ## KPIs
 | Metric | Target | Notes |
@@ -106,7 +105,7 @@ Costs split across storage (cheap, but grows with write rate), retrieval (embedd
 Storage scales linearly with retained memories per user times user count; vector search stays sub-linear with proper indexing (ANN). The real scaling risk is *precision decay* — as a user's store grows, retrieval quality drops unless decay, supersession, and tighter filtering keep the effective candidate set small. Per-user isolation makes the pattern horizontally scalable across users with no cross-user contention.
 
 ## Related Content
-- **PAT-006 Context Compression** — compress retrieved memories to fit the window.
+- **PAT-014 Context Compression** — compress retrieved memories to fit the window.
 - **HRN-005 Memory** — the harness subsystem implementing stores and retrieval.
 
 ## References

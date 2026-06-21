@@ -1,11 +1,11 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "@id": "https://santismm.com/patterns/PAT-001-human-approval",
-  "headline": "Human Approval",
-  "name": "Human Approval",
-  "description": "A governance pattern that gates consequential agent actions behind explicit human sign-off, converting irreversible automation into a reviewable, accountable step before execution.",
-  "url": "https://santismm.com/patterns/PAT-001-human-approval",
+  "@id": "https://santismm.com/patterns/PAT-001-goal-decomposition",
+  "headline": "Goal Decomposition",
+  "name": "Goal Decomposition",
+  "description": "An orchestration pattern in which an agent breaks a high-level goal into an ordered, dependency-aware set of executable subtasks before any of them is attempted.",
+  "url": "https://santismm.com/patterns/PAT-001-goal-decomposition",
   "identifier": "PAT-001",
   "author": {
     "@type": "Person",
@@ -18,11 +18,11 @@
   "dateCreated": "2026-06-21",
   "dateModified": "2026-06-21",
   "keywords": [
-    "human-in-the-loop",
-    "governance",
-    "approval",
-    "safety",
-    "control-plane"
+    "orchestration",
+    "planning",
+    "decomposition",
+    "subtasks",
+    "dependencies"
   ],
   "about": "Patterns",
   "inLanguage": "en",

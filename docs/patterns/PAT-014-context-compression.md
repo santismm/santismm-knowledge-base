@@ -1,20 +1,20 @@
 ---
-id: PAT-006
+id: PAT-014
 title: Context Compression
 domain: Patterns
-category: Memory
+category: Cost & performance
 status: Draft
 author: Santiago Santa María
 created: 2026-06-21
 updated: 2026-06-21
-summary: A memory pattern that compacts conversation history and retrieved context into a smaller, information-dense form so an agent stays within its window without losing what matters.
+summary: A cost-and-performance pattern that compacts conversation history and retrieved context into a smaller, information-dense form so an agent stays within its window without losing what matters.
 evidence_level: theoretical
 confidence_level: medium
 source_type:
   - personal_experience
   - industry_observation
 related:
-  - PAT-004
+  - PAT-013
   - HRN-005
 tags:
   - memory
@@ -37,7 +37,7 @@ Context Compression keeps an agent inside its finite context window by compactin
 - **Recovery path:** The ability to fetch dropped detail back if it turns out to be needed.
 
 ## Definition
-Context Compression is a memory pattern in which an agent transforms accumulated context — history, observations, retrieved data — into a more compact form, through summarisation, selection, or offloading, in order to stay within its context window while retaining the information necessary to continue the task faithfully.
+Context Compression is a cost-and-performance pattern in which an agent transforms accumulated context — history, observations, retrieved data — into a more compact form, through summarisation, selection, or offloading, in order to stay within its context window while retaining the information necessary to continue the task faithfully.
 
 ## Architecture Diagram
 ```mermaid
@@ -62,7 +62,7 @@ flowchart TD
 
 **Participants.** A *trigger*, a *selector* (salience scoring), a *summariser* (the model itself, or a cheaper one), an optional *offload store* with a *recovery path*, and *pinned context* that compression must never touch.
 
-**Trade-offs.** Compression is usually *lossy* — and the failure mode is losing the one detail that mattered. Summarisation costs an extra model call and adds latency at compaction time. Over-aggressive compression degrades task fidelity; under-aggressive compression wastes the savings. Pinning protects critical context but, over-used, defeats the purpose. Pairs naturally with Long-Term Memory (PAT-004), which provides the offload store and recovery path.
+**Trade-offs.** Compression is usually *lossy* — and the failure mode is losing the one detail that mattered. Summarisation costs an extra model call and adds latency at compaction time. Over-aggressive compression degrades task fidelity; under-aggressive compression wastes the savings. Pinning protects critical context but, over-used, defeats the purpose. Pairs naturally with Long-Term Memory (PAT-013), which provides the offload store and recovery path.
 
 **When to use:** long agentic sessions, large/verbose tool outputs, multi-hop retrieval, and cost-sensitive high-volume workloads. **When not to use:** short sessions that comfortably fit the window, or tasks where every detail is load-bearing and cannot be safely summarised.
 
@@ -78,7 +78,6 @@ flowchart TD
 - **Results:** Representative outcomes show sessions running materially longer before overflow and lower per-turn token cost, with occasional fidelity loss that pinning the goal and key constraints largely eliminated.
 
 ## Observed Failure Modes
-### Observed Failure Modes
 - **Lost critical detail:** Compression drops the one fact that later turned out to be essential.
 - **Goal drift:** The original objective gets summarised away, and the agent slowly wanders off-task.
 - **Summary hallucination:** The summariser invents or distorts facts not in the source spans.
@@ -104,7 +103,7 @@ Compression has a *cost-to-save-cost* shape: each compaction is an extra (often 
 Per-session, compression bounds context growth from linear to roughly constant, which is what makes long-horizon agents viable at all. Across a fleet, it scales linearly with session count and is fully parallel (each session compresses independently). Offload stores scale like any retrieval system. The serial constraint is that compaction must complete before the next turn — keep it fast with a cheap summariser and a sensible threshold.
 
 ## Related Content
-- **PAT-004 Long-Term Memory** — provides the offload store and recovery path.
+- **PAT-013 Long-Term Memory** — provides the offload store and recovery path.
 - **HRN-005 Memory** — the harness subsystem implementing compaction and stores.
 
 ## References

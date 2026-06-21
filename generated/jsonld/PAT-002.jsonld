@@ -1,11 +1,11 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "@id": "https://santismm.com/patterns/PAT-002-supervisor-agent",
-  "headline": "Supervisor Agent",
-  "name": "Supervisor Agent",
-  "description": "An orchestration pattern in which a single supervising agent plans, routes, and monitors the work of specialised worker agents, owning the goal while delegating the doing.",
-  "url": "https://santismm.com/patterns/PAT-002-supervisor-agent",
+  "@id": "https://santismm.com/patterns/PAT-002-orchestrator-workers",
+  "headline": "Orchestrator–Workers",
+  "name": "Orchestrator–Workers",
+  "description": "An orchestration pattern in which a central orchestrator decomposes a task at runtime, delegates subtasks to worker agents or calls, and synthesises their outputs into one coherent result.",
+  "url": "https://santismm.com/patterns/PAT-002-orchestrator-workers",
   "identifier": "PAT-002",
   "author": {
     "@type": "Person",
@@ -19,10 +19,10 @@
   "dateModified": "2026-06-21",
   "keywords": [
     "orchestration",
-    "supervisor",
-    "multi-agent",
-    "routing",
-    "coordination"
+    "orchestrator-workers",
+    "dynamic-decomposition",
+    "delegation",
+    "synthesis"
   ],
   "about": "Patterns",
   "inLanguage": "en",

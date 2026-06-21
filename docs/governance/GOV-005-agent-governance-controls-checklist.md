@@ -14,7 +14,7 @@ source_type:
   - industry_observation
 related:
   - GOV-001
-  - PAT-001
+  - PAT-011
   - HRN-011
 tags:
   - governance
@@ -27,7 +27,7 @@ tags:
 # Agent Governance Controls Checklist
 
 ## Executive Summary
-This is the concrete, implementable controls checklist that an enterprise applies before and during the operation of an agentic AI system. It expands the eight control families defined in GOV-001 into actionable items an engineering and governance team can verify line by line. The checklist is **tier-aware**: minimal-risk agents satisfy the baseline items; high-risk agents satisfy everything. It is for system owners, platform/MLOps engineers, security teams, and auditors using GOV-006. Where a control depends on runtime enforcement, it points to harness security (HRN-011) and the human-approval pattern (PAT-001).
+This is the concrete, implementable controls checklist that an enterprise applies before and during the operation of an agentic AI system. It expands the eight control families defined in GOV-001 into actionable items an engineering and governance team can verify line by line. The checklist is **tier-aware**: minimal-risk agents satisfy the baseline items; high-risk agents satisfy everything. It is for system owners, platform/MLOps engineers, security teams, and auditors using GOV-006. Where a control depends on runtime enforcement, it points to harness security (HRN-011) and the human-approval-gate pattern (PAT-011).
 
 ## Key Concepts
 - **Agent identity:** a distinct, attributable machine identity per agent (not a shared human credential).
@@ -46,7 +46,7 @@ Each family below states the intent and the controls. Controls marked **(baselin
 
 **2. Least privilege & tool scoping.** Tools are explicitly allow-listed; destructive or high-impact tools require additional scoping and approval. Parameters are constrained (e.g., spend caps, row limits). Network and data egress are restricted.
 
-**3. Approvals & human-in-the-loop.** Consequential actions route through PAT-001 human approval; approval thresholds are defined per action class and tier. Approval chains escalate for higher-impact actions.
+**3. Approvals & human-in-the-loop.** Consequential actions route through PAT-011 human approval gates; approval thresholds are defined per action class and tier. Approval chains escalate for higher-impact actions.
 
 **4. Logging & traceability.** Every prompt, tool call, parameter, result, and decision is logged with the agent identity, timestamp, and correlation/trace ID, in tamper-evident, retained storage sufficient for audit (GOV-006).
 
@@ -73,7 +73,7 @@ Each family below states the intent and the controls. Controls marked **(baselin
 
 **Approvals**
 - [ ] Consequential action classes are defined with approval thresholds.
-- [ ] Human approval (PAT-001) is enforced before consequential actions.
+- [ ] Human approval (PAT-011) is enforced before consequential actions.
 - [ ] Approval chains escalate by impact and tier.
 
 **Logging & traceability**
@@ -126,7 +126,7 @@ Each family below states the intent and the controls. Controls marked **(baselin
 
 ## Related Content
 - GOV-001 Enterprise AI Governance Framework
-- PAT-001 Human Approval
+- PAT-011 Human Approval Gate
 - HRN-011 Security
 
 ## References
@@ -141,4 +141,4 @@ Each family below states the intent and the controls. Controls marked **(baselin
 **A:** An unmet control requires a documented, time-bound exception approved by the system owner, with a remediation date.
 
 **Q:** Where is runtime enforcement?
-**A:** In the harness—see HRN-011 for security enforcement and PAT-001 for approval gating.
+**A:** In the harness—see HRN-011 for security enforcement and PAT-011 for approval gating.
