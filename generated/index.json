@@ -1,0 +1,1148 @@
+{
+  "generated_at": "2026-06-21T06:03:33.876340+00:00",
+  "count": 41,
+  "documents": [
+    {
+      "id": "ARCH-001",
+      "title": "Customer Service Agent",
+      "domain": "Architectures",
+      "category": "Reference Architecture",
+      "status": "Draft",
+      "summary": "A RAG-grounded support agent that answers customer questions from knowledge bases, executes account tools under approval, and escalates to humans when confidence or policy thresholds are breached.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "reference-architecture",
+        "customer-service",
+        "rag",
+        "escalation",
+        "tool-use"
+      ],
+      "path": "docs/architectures/ARCH-001-customer-service-agent.md",
+      "url": "/architectures/ARCH-001-customer-service-agent",
+      "related": [
+        "ARCH-002",
+        "PAT-001",
+        "PAT-004",
+        "PAT-007",
+        "PAT-008",
+        "GOV-005",
+        "GOV-007"
+      ]
+    },
+    {
+      "id": "ARCH-002",
+      "title": "Enterprise Knowledge Assistant",
+      "domain": "Architectures",
+      "category": "Reference Architecture",
+      "status": "Draft",
+      "summary": "A permission-aware internal RAG assistant that answers employee questions over enterprise knowledge sources, enforcing per-document access control, compressing context, and validating answers against authoritative material.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "reference-architecture",
+        "enterprise-rag",
+        "access-control",
+        "knowledge-management",
+        "context-compression"
+      ],
+      "path": "docs/architectures/ARCH-002-enterprise-knowledge-assistant.md",
+      "url": "/architectures/ARCH-002-enterprise-knowledge-assistant",
+      "related": [
+        "ARCH-001",
+        "PAT-004",
+        "PAT-006",
+        "PAT-015",
+        "HRN-005",
+        "GOV-005"
+      ]
+    },
+    {
+      "id": "ARCH-003",
+      "title": "Sales Copilot",
+      "domain": "Architectures",
+      "category": "Reference Architecture",
+      "status": "Draft",
+      "summary": "An agent that augments sales reps by reading CRM context, drafting outreach, and recommending prioritized next-best-actions, with self-evaluation on drafts and human-in-the-loop control over every customer-facing send.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "reference-architecture",
+        "sales",
+        "crm",
+        "next-best-action",
+        "copilot"
+      ],
+      "path": "docs/architectures/ARCH-003-sales-copilot.md",
+      "url": "/architectures/ARCH-003-sales-copilot",
+      "related": [
+        "ARCH-004",
+        "PAT-007",
+        "PAT-009",
+        "PAT-014",
+        "GOV-001"
+      ]
+    },
+    {
+      "id": "ARCH-004",
+      "title": "AI Workforce",
+      "domain": "Architectures",
+      "category": "Reference Architecture",
+      "status": "Draft",
+      "summary": "A supervised fleet of specialized agents that execute back-office work, coordinated by a supervisor through an agent registry and delegation, with recovery strategies and human oversight on exceptions and high-impact outcomes.",
+      "evidence_level": "simulation",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "reference-architecture",
+        "ai-workforce",
+        "multi-agent",
+        "back-office",
+        "supervisor"
+      ],
+      "path": "docs/architectures/ARCH-004-ai-workforce.md",
+      "url": "/architectures/ARCH-004-ai-workforce",
+      "related": [
+        "ARCH-003",
+        "ARCH-005",
+        "PAT-002",
+        "PAT-005",
+        "PAT-011",
+        "PAT-013",
+        "GOV-001",
+        "GOV-007"
+      ]
+    },
+    {
+      "id": "ARCH-005",
+      "title": "Operations Center",
+      "domain": "Architectures",
+      "category": "Reference Architecture",
+      "status": "Draft",
+      "summary": "A human-supervised command center where a supervisor agent monitors telemetry across automated systems, triages and prioritizes incidents, proposes recovery actions, and keeps humans in control of high-stakes response decisions.",
+      "evidence_level": "simulation",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "reference-architecture",
+        "operations",
+        "monitoring",
+        "incident-response",
+        "human-oversight"
+      ],
+      "path": "docs/architectures/ARCH-005-operations-center.md",
+      "url": "/architectures/ARCH-005-operations-center",
+      "related": [
+        "ARCH-004",
+        "PAT-002",
+        "PAT-013",
+        "PAT-014",
+        "HRN-006",
+        "GOV-007"
+      ]
+    },
+    {
+      "id": "GOV-001",
+      "title": "Enterprise AI Governance Framework",
+      "domain": "Governance",
+      "category": "Framework",
+      "status": "Draft",
+      "summary": "An umbrella operating model for governing agentic AI in the enterprise—principles, RACI roles, lifecycle stages, risk tiers, and control families—aligned to the EU AI Act, ISO/IEC 42001, and the NIST AI RMF.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation"
+      ],
+      "tags": [
+        "governance",
+        "framework",
+        "operating-model",
+        "raci",
+        "risk-tiers"
+      ],
+      "path": "docs/governance/GOV-001-enterprise-ai-governance-framework.md",
+      "url": "/governance/GOV-001-enterprise-ai-governance-framework",
+      "related": [
+        "GOV-002",
+        "GOV-003",
+        "GOV-004",
+        "GOV-005",
+        "HRN-008"
+      ]
+    },
+    {
+      "id": "GOV-002",
+      "title": "EU AI Act — Practitioner's Guide",
+      "domain": "Governance",
+      "category": "Regulation",
+      "status": "Draft",
+      "summary": "A practitioner's guide to the EU AI Act—risk classification, obligations for high-risk and general-purpose AI, what enterprises must actually do, and the phased application timeline—framed as professional interpretation, not legal advice.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation"
+      ],
+      "tags": [
+        "governance",
+        "regulation",
+        "eu-ai-act",
+        "gpai",
+        "high-risk"
+      ],
+      "path": "docs/governance/GOV-002-eu-ai-act-practitioners-guide.md",
+      "url": "/governance/GOV-002-eu-ai-act-practitioners-guide",
+      "related": [
+        "GOV-001",
+        "GOV-005"
+      ]
+    },
+    {
+      "id": "GOV-003",
+      "title": "ISO/IEC 42001 Implementation Guide",
+      "domain": "Governance",
+      "category": "Standard",
+      "status": "Draft",
+      "summary": "A practical guide to implementing an AI management system (AIMS) under ISO/IEC 42001—its PDCA structure, Annex A control themes, and the path to certification—for enterprises operating agentic AI.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation"
+      ],
+      "tags": [
+        "governance",
+        "standard",
+        "iso-42001",
+        "aims",
+        "certification"
+      ],
+      "path": "docs/governance/GOV-003-iso-iec-42001-implementation-guide.md",
+      "url": "/governance/GOV-003-iso-iec-42001-implementation-guide",
+      "related": [
+        "GOV-001",
+        "GOV-006"
+      ]
+    },
+    {
+      "id": "GOV-004",
+      "title": "NIST AI RMF Mapping",
+      "domain": "Governance",
+      "category": "Standard",
+      "status": "Draft",
+      "summary": "Maps the four NIST AI RMF functions—GOVERN, MAP, MEASURE, MANAGE—to concrete agent controls, showing how a voluntary risk-management framework operationalizes trustworthy agentic AI in the enterprise.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation"
+      ],
+      "tags": [
+        "governance",
+        "standard",
+        "nist-ai-rmf",
+        "trustworthy-ai",
+        "risk-management"
+      ],
+      "path": "docs/governance/GOV-004-nist-ai-rmf-mapping.md",
+      "url": "/governance/GOV-004-nist-ai-rmf-mapping",
+      "related": [
+        "GOV-001",
+        "GOV-005"
+      ]
+    },
+    {
+      "id": "GOV-005",
+      "title": "Agent Governance Controls Checklist",
+      "domain": "Governance",
+      "category": "Control",
+      "status": "Draft",
+      "summary": "A concrete, exhaustive controls checklist for deploying enterprise agents—covering identity, least privilege, approvals, logging, evaluation gates, human oversight, data handling, and incident response—with risk-tier guidance.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation"
+      ],
+      "tags": [
+        "governance",
+        "control",
+        "checklist",
+        "least-privilege",
+        "incident-response"
+      ],
+      "path": "docs/governance/GOV-005-agent-governance-controls-checklist.md",
+      "url": "/governance/GOV-005-agent-governance-controls-checklist",
+      "related": [
+        "GOV-001",
+        "PAT-001",
+        "HRN-011"
+      ]
+    },
+    {
+      "id": "GOV-006",
+      "title": "Audit Framework for Agentic Systems",
+      "domain": "Governance",
+      "category": "Audit",
+      "status": "Draft",
+      "summary": "A framework for auditing agentic AI systems—what evidence to collect, the trace and log requirements, sampling strategies, and attestations—so an independent reviewer can verify that an agent behaved within its governed bounds.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation"
+      ],
+      "tags": [
+        "governance",
+        "audit",
+        "assurance",
+        "traceability",
+        "attestation"
+      ],
+      "path": "docs/governance/GOV-006-audit-framework-for-agentic-systems.md",
+      "url": "/governance/GOV-006-audit-framework-for-agentic-systems",
+      "related": [
+        "GOV-001",
+        "HRN-007"
+      ]
+    },
+    {
+      "id": "GOV-007",
+      "title": "Human Oversight and Accountability Policy",
+      "domain": "Governance",
+      "category": "Policy",
+      "status": "Draft",
+      "summary": "A policy defining meaningful human oversight and accountability for agentic AI—what real oversight means, who is accountable, how override works, and the escalation thresholds that route consequential decisions to humans.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation"
+      ],
+      "tags": [
+        "governance",
+        "policy",
+        "human-oversight",
+        "accountability",
+        "escalation"
+      ],
+      "path": "docs/governance/GOV-007-human-oversight-and-accountability-policy.md",
+      "url": "/governance/GOV-007-human-oversight-and-accountability-policy",
+      "related": [
+        "GOV-001",
+        "PAT-001",
+        "PAT-008"
+      ]
+    },
+    {
+      "id": "HRN-001",
+      "title": "Harness Engineering: Definition and Overview",
+      "domain": "Harness",
+      "category": "Foundations",
+      "status": "Draft",
+      "summary": "Harness Engineering is the discipline of building reliable agentic systems for enterprise environments — the engineered scaffolding of memory, tools, orchestration, observability, evaluation, governance, and security that surrounds the model.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "harness-engineering",
+        "agentic-systems",
+        "foundations",
+        "reliability",
+        "enterprise-ai"
+      ],
+      "path": "docs/harness/HRN-001-definition-and-overview.md",
+      "url": "/harness/HRN-001-definition-and-overview",
+      "related": [
+        "HRN-002",
+        "HRN-003",
+        "HRN-004"
+      ]
+    },
+    {
+      "id": "HRN-002",
+      "title": "A Brief History of Harness Engineering",
+      "domain": "Harness",
+      "category": "Foundations",
+      "status": "Draft",
+      "summary": "How the field moved from prompt engineering to tool use to agents to harnesses, and why the engineered scaffolding around the model became its own discipline.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "history",
+        "harness-engineering",
+        "foundations",
+        "agentic-systems"
+      ],
+      "path": "docs/harness/HRN-002-a-brief-history-of-harness-engineering.md",
+      "url": "/harness/HRN-002-a-brief-history-of-harness-engineering",
+      "related": [
+        "HRN-001",
+        "HRN-003"
+      ]
+    },
+    {
+      "id": "HRN-003",
+      "title": "The Harness Taxonomy",
+      "domain": "Harness",
+      "category": "Foundations",
+      "status": "Draft",
+      "summary": "A structured taxonomy of the harness — memory, tools, planning, orchestration, observability, evaluation, governance, and security — naming each component, its responsibility, and how the parts compose into a reliable agentic system.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "taxonomy",
+        "harness-engineering",
+        "foundations",
+        "architecture",
+        "agentic-systems"
+      ],
+      "path": "docs/harness/HRN-003-the-harness-taxonomy.md",
+      "url": "/harness/HRN-003-the-harness-taxonomy",
+      "related": [
+        "HRN-001",
+        "HRN-005",
+        "HRN-006",
+        "HRN-009",
+        "HRN-010"
+      ]
+    },
+    {
+      "id": "HRN-004",
+      "title": "Harness Engineering Principles",
+      "domain": "Harness",
+      "category": "Foundations",
+      "status": "Draft",
+      "summary": "The core engineering principles of the harness — reliability over capability, determinism boundaries, observability-first, evidence-first, defense in depth, least authority, graceful degradation, and idempotent actuation — that hold across every component.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "principles",
+        "harness-engineering",
+        "foundations",
+        "reliability",
+        "design"
+      ],
+      "path": "docs/harness/HRN-004-harness-engineering-principles.md",
+      "url": "/harness/HRN-004-harness-engineering-principles",
+      "related": [
+        "HRN-001",
+        "HRN-003"
+      ]
+    },
+    {
+      "id": "HRN-005",
+      "title": "Memory in Agentic Systems",
+      "domain": "Harness",
+      "category": "Memory",
+      "status": "Draft",
+      "summary": "How the harness governs what the model sees and remembers — working, short-term, and long-term memory; the context window as a budget; retrieval, compression, and deliberate forgetting.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "memory",
+        "context-window",
+        "retrieval",
+        "compression",
+        "agentic-systems"
+      ],
+      "path": "docs/harness/HRN-005-memory-in-agentic-systems.md",
+      "url": "/harness/HRN-005-memory-in-agentic-systems",
+      "related": [
+        "HRN-003",
+        "PAT-004",
+        "PAT-006"
+      ]
+    },
+    {
+      "id": "HRN-006",
+      "title": "Observability for Agentic Systems",
+      "domain": "Harness",
+      "category": "Observability",
+      "status": "Draft",
+      "summary": "How to make a non-deterministic, multi-step agent inspectable — traces and spans, token and cost accounting, evaluation hooks, and deterministic replay — so the system can be debugged, measured, and trusted.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "observability",
+        "tracing",
+        "spans",
+        "replay",
+        "cost-accounting"
+      ],
+      "path": "docs/harness/HRN-006-observability-for-agentic-systems.md",
+      "url": "/harness/HRN-006-observability-for-agentic-systems",
+      "related": [
+        "HRN-003",
+        "HRN-007"
+      ]
+    },
+    {
+      "id": "HRN-007",
+      "title": "Evaluation of Agentic Systems",
+      "domain": "Harness",
+      "category": "Evaluation",
+      "status": "Draft",
+      "summary": "How to measure whether an agent is actually good and getting better — offline and online evaluation, golden sets, LLM-as-judge, regression suites, and task-completion metrics — turning agent development from craft into engineering.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "evaluation",
+        "llm-as-judge",
+        "golden-set",
+        "regression",
+        "task-completion"
+      ],
+      "path": "docs/harness/HRN-007-evaluation-of-agentic-systems.md",
+      "url": "/harness/HRN-007-evaluation-of-agentic-systems",
+      "related": [
+        "HRN-006",
+        "PAT-009",
+        "PAT-015"
+      ]
+    },
+    {
+      "id": "HRN-008",
+      "title": "Governance within the Harness",
+      "domain": "Harness",
+      "category": "Governance",
+      "status": "Draft",
+      "summary": "Governance is an engineered harness layer that enforces policy, approvals, and guardrails at runtime, turning enterprise AI obligations into executable controls that gate every agent action.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "governance",
+        "guardrails",
+        "policy-enforcement",
+        "approvals",
+        "compliance"
+      ],
+      "path": "docs/harness/HRN-008-governance-within-the-harness.md",
+      "url": "/harness/HRN-008-governance-within-the-harness",
+      "related": [
+        "HRN-003",
+        "GOV-001",
+        "PAT-001"
+      ]
+    },
+    {
+      "id": "HRN-009",
+      "title": "Planning and Goal Management",
+      "domain": "Harness",
+      "category": "Planning",
+      "status": "Draft",
+      "summary": "Planning and goal management is the harness layer that decomposes goals into executable plans, represents and tracks plan state, and replans under failure, making agent autonomy directed rather than reactive.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "planning",
+        "goal-decomposition",
+        "replanning",
+        "task-management",
+        "plan-representation"
+      ],
+      "path": "docs/harness/HRN-009-planning-and-goal-management.md",
+      "url": "/harness/HRN-009-planning-and-goal-management",
+      "related": [
+        "HRN-003",
+        "HRN-010",
+        "PAT-010"
+      ]
+    },
+    {
+      "id": "HRN-010",
+      "title": "Orchestration",
+      "domain": "Harness",
+      "category": "Orchestration",
+      "status": "Draft",
+      "summary": "Orchestration is the harness layer that drives execution—single vs multi-agent topologies, supervisor/worker delegation, routing, state machines, and durable workflows—turning a plan into reliable, resumable action.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "orchestration",
+        "multi-agent",
+        "supervisor-worker",
+        "state-machine",
+        "durable-execution"
+      ],
+      "path": "docs/harness/HRN-010-orchestration.md",
+      "url": "/harness/HRN-010-orchestration",
+      "related": [
+        "HRN-003",
+        "HRN-009",
+        "PAT-002",
+        "PAT-005"
+      ]
+    },
+    {
+      "id": "HRN-011",
+      "title": "Security for Agentic Systems",
+      "domain": "Harness",
+      "category": "Security",
+      "status": "Draft",
+      "summary": "Security for agentic systems is the harness layer that defends against prompt injection, sandboxes tools and permissions, prevents data exfiltration, and enforces agent identity and least privilege across every action.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "security",
+        "prompt-injection",
+        "least-privilege",
+        "sandboxing",
+        "data-exfiltration",
+        "agent-identity"
+      ],
+      "path": "docs/harness/HRN-011-security-for-agentic-systems.md",
+      "url": "/harness/HRN-011-security-for-agentic-systems",
+      "related": [
+        "HRN-003",
+        "GOV-001",
+        "PAT-007"
+      ]
+    },
+    {
+      "id": "HRN-012",
+      "title": "Case Studies in Harness Engineering",
+      "domain": "Harness",
+      "category": "Case Studies",
+      "status": "Draft",
+      "summary": "Three representative, anonymized composite case studies showing how harness layers—memory, planning, orchestration, governance, security, observability—combine end-to-end to make enterprise agents reliable.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation",
+        "personal_experience"
+      ],
+      "tags": [
+        "case-studies",
+        "end-to-end",
+        "reliability",
+        "enterprise-agents"
+      ],
+      "path": "docs/harness/HRN-012-case-studies-in-harness-engineering.md",
+      "url": "/harness/HRN-012-case-studies-in-harness-engineering",
+      "related": [
+        "ARCH-001",
+        "ARCH-002",
+        "HRN-001"
+      ]
+    },
+    {
+      "id": "HRN-013",
+      "title": "Glossary",
+      "domain": "Harness",
+      "category": "Reference",
+      "status": "Draft",
+      "summary": "A canonical glossary of Harness Engineering and agentic-systems terminology—harness, agent, tool, orchestration, evaluation, span, RAG, MCP, guardrail, and more—with crisp, citable definitions.",
+      "evidence_level": "theoretical",
+      "confidence_level": "high",
+      "source_type": [
+        "industry_observation"
+      ],
+      "tags": [
+        "glossary",
+        "reference",
+        "terminology"
+      ],
+      "path": "docs/harness/HRN-013-glossary.md",
+      "url": "/harness/HRN-013-glossary",
+      "related": [
+        "HRN-001"
+      ]
+    },
+    {
+      "id": "HRN-014",
+      "title": "Bibliography",
+      "domain": "Harness",
+      "category": "Reference",
+      "status": "Draft",
+      "summary": "A curated, themed reading list for Harness Engineering—agents and orchestration, evaluation, security, governance and standards, and protocols—covering foundational papers, industry writeups, and regulatory frameworks.",
+      "evidence_level": "theoretical",
+      "confidence_level": "high",
+      "source_type": [
+        "industry_observation",
+        "paper"
+      ],
+      "tags": [
+        "bibliography",
+        "reference",
+        "reading-list",
+        "standards"
+      ],
+      "path": "docs/harness/HRN-014-bibliography.md",
+      "url": "/harness/HRN-014-bibliography",
+      "related": [
+        "HRN-001",
+        "GOV-001"
+      ]
+    },
+    {
+      "id": "PAT-001",
+      "title": "Human Approval",
+      "domain": "Patterns",
+      "category": "Governance",
+      "status": "Draft",
+      "summary": "A governance pattern that gates consequential agent actions behind explicit human sign-off, converting irreversible automation into a reviewable, accountable step before execution.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "human-in-the-loop",
+        "governance",
+        "approval",
+        "safety",
+        "control-plane"
+      ],
+      "path": "docs/patterns/PAT-001-human-approval.md",
+      "url": "/patterns/PAT-001-human-approval",
+      "related": [
+        "PAT-008",
+        "PAT-012",
+        "GOV-001",
+        "HRN-008"
+      ]
+    },
+    {
+      "id": "PAT-002",
+      "title": "Supervisor Agent",
+      "domain": "Patterns",
+      "category": "Orchestration",
+      "status": "Draft",
+      "summary": "An orchestration pattern in which a single supervising agent plans, routes, and monitors the work of specialised worker agents, owning the goal while delegating the doing.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "orchestration",
+        "supervisor",
+        "multi-agent",
+        "routing",
+        "coordination"
+      ],
+      "path": "docs/patterns/PAT-002-supervisor-agent.md",
+      "url": "/patterns/PAT-002-supervisor-agent",
+      "related": [
+        "PAT-005",
+        "HRN-010",
+        "PAT-013"
+      ]
+    },
+    {
+      "id": "PAT-003",
+      "title": "Reflection Loop",
+      "domain": "Patterns",
+      "category": "Reliability",
+      "status": "Draft",
+      "summary": "A reliability pattern in which an agent critiques its own draft output against explicit criteria and revises it across one or more iterations before returning a result.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "reliability",
+        "reflection",
+        "self-critique",
+        "revision",
+        "quality"
+      ],
+      "path": "docs/patterns/PAT-003-reflection-loop.md",
+      "url": "/patterns/PAT-003-reflection-loop",
+      "related": [
+        "PAT-009",
+        "HRN-007"
+      ]
+    },
+    {
+      "id": "PAT-004",
+      "title": "Long-Term Memory",
+      "domain": "Patterns",
+      "category": "Memory",
+      "status": "Draft",
+      "summary": "A memory pattern that gives agents durable, cross-session recall by writing salient facts to external storage and retrieving relevant ones back into context on demand.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "memory",
+        "retrieval",
+        "persistence",
+        "personalization",
+        "rag"
+      ],
+      "path": "docs/patterns/PAT-004-long-term-memory.md",
+      "url": "/patterns/PAT-004-long-term-memory",
+      "related": [
+        "PAT-006",
+        "HRN-005"
+      ]
+    },
+    {
+      "id": "PAT-005",
+      "title": "Multi-Agent Delegation",
+      "domain": "Patterns",
+      "category": "Orchestration",
+      "status": "Draft",
+      "summary": "An orchestration pattern for decomposing a goal into scoped sub-tasks and delegating each to the most suitable agent, then composing the results into a unified outcome.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "orchestration",
+        "delegation",
+        "multi-agent",
+        "decomposition",
+        "handoff"
+      ],
+      "path": "docs/patterns/PAT-005-multi-agent-delegation.md",
+      "url": "/patterns/PAT-005-multi-agent-delegation",
+      "related": [
+        "PAT-002",
+        "PAT-010",
+        "HRN-010"
+      ]
+    },
+    {
+      "id": "PAT-006",
+      "title": "Context Compression",
+      "domain": "Patterns",
+      "category": "Memory",
+      "status": "Draft",
+      "summary": "A memory pattern that compacts conversation history and retrieved context into a smaller, information-dense form so an agent stays within its window without losing what matters.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "memory",
+        "compression",
+        "summarization",
+        "context-window",
+        "efficiency"
+      ],
+      "path": "docs/patterns/PAT-006-context-compression.md",
+      "url": "/patterns/PAT-006-context-compression",
+      "related": [
+        "PAT-004",
+        "HRN-005"
+      ]
+    },
+    {
+      "id": "PAT-007",
+      "title": "Tool Arbitration",
+      "domain": "Patterns",
+      "category": "Orchestration",
+      "status": "Draft",
+      "summary": "An orchestration pattern for safely selecting, ordering, and guarding tool calls when an agent has many tools, balancing capability against risk, cost, and correctness.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "orchestration",
+        "tools",
+        "arbitration",
+        "security",
+        "routing"
+      ],
+      "path": "docs/patterns/PAT-007-tool-arbitration.md",
+      "url": "/patterns/PAT-007-tool-arbitration",
+      "related": [
+        "HRN-011",
+        "PAT-002"
+      ]
+    },
+    {
+      "id": "PAT-008",
+      "title": "Human Escalation",
+      "domain": "Patterns",
+      "category": "Governance",
+      "status": "Draft",
+      "summary": "A governance pattern that dynamically hands a task to a human when the agent's confidence is low, risk is high, or it detects it is out of its depth — preserving safe outcomes.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "governance",
+        "escalation",
+        "human-in-the-loop",
+        "confidence",
+        "fallback"
+      ],
+      "path": "docs/patterns/PAT-008-human-escalation.md",
+      "url": "/patterns/PAT-008-human-escalation",
+      "related": [
+        "PAT-001",
+        "GOV-007",
+        "ARCH-001"
+      ]
+    },
+    {
+      "id": "PAT-009",
+      "title": "Self Evaluation",
+      "domain": "Patterns",
+      "category": "Reliability",
+      "status": "Draft",
+      "summary": "A reliability pattern in which an agent scores its own output against an explicit rubric or criteria set, emitting a quality signal that gates acceptance, triggers revision, or routes to a human.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "reliability",
+        "self-evaluation",
+        "rubric",
+        "scoring",
+        "quality-gate"
+      ],
+      "path": "docs/patterns/PAT-009-self-evaluation.md",
+      "url": "/patterns/PAT-009-self-evaluation",
+      "related": [
+        "PAT-003",
+        "HRN-007",
+        "PAT-015"
+      ]
+    },
+    {
+      "id": "PAT-010",
+      "title": "Goal Decomposition",
+      "domain": "Patterns",
+      "category": "Orchestration",
+      "status": "Draft",
+      "summary": "An orchestration pattern in which an agent breaks a high-level goal into an ordered, dependency-aware set of executable subtasks before any of them is attempted.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "orchestration",
+        "planning",
+        "decomposition",
+        "subtasks",
+        "dependencies"
+      ],
+      "path": "docs/patterns/PAT-010-goal-decomposition.md",
+      "url": "/patterns/PAT-010-goal-decomposition",
+      "related": [
+        "PAT-005",
+        "HRN-009"
+      ]
+    },
+    {
+      "id": "PAT-011",
+      "title": "Agent Registry",
+      "domain": "Patterns",
+      "category": "Orchestration",
+      "status": "Draft",
+      "summary": "An orchestration pattern providing a discoverable, authoritative catalog of agents and their capabilities, so orchestrators can find and bind to the right agent at runtime instead of hardcoding references.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "orchestration",
+        "registry",
+        "discovery",
+        "capabilities",
+        "service-directory"
+      ],
+      "path": "docs/patterns/PAT-011-agent-registry.md",
+      "url": "/patterns/PAT-011-agent-registry",
+      "related": [
+        "PAT-002",
+        "PAT-005",
+        "HRN-010"
+      ]
+    },
+    {
+      "id": "PAT-012",
+      "title": "Approval Chain",
+      "domain": "Patterns",
+      "category": "Governance",
+      "status": "Draft",
+      "summary": "A governance pattern in which an agent action requires sequential or parallel sign-off from multiple parties, each gating the next, before the action is allowed to execute.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "governance",
+        "approval",
+        "workflow",
+        "sign-off",
+        "segregation-of-duties"
+      ],
+      "path": "docs/patterns/PAT-012-approval-chain.md",
+      "url": "/patterns/PAT-012-approval-chain",
+      "related": [
+        "PAT-001",
+        "GOV-001",
+        "PAT-008"
+      ]
+    },
+    {
+      "id": "PAT-013",
+      "title": "Recovery Strategy",
+      "domain": "Patterns",
+      "category": "Reliability",
+      "status": "Draft",
+      "summary": "A reliability pattern that detects when an agent step has failed and applies a graded response — retry, fallback, or compensation — to return the system to a consistent state instead of crashing or corrupting it.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "reliability",
+        "recovery",
+        "retry",
+        "fallback",
+        "compensation"
+      ],
+      "path": "docs/patterns/PAT-013-recovery-strategy.md",
+      "url": "/patterns/PAT-013-recovery-strategy",
+      "related": [
+        "PAT-002",
+        "HRN-010"
+      ]
+    },
+    {
+      "id": "PAT-014",
+      "title": "Task Prioritization",
+      "domain": "Patterns",
+      "category": "Orchestration",
+      "status": "Draft",
+      "summary": "An orchestration pattern that ranks and schedules competing tasks by a scoring policy over value, urgency, cost, and dependencies, so finite agent capacity is spent on the highest-leverage work first.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "orchestration",
+        "prioritization",
+        "scheduling",
+        "queue",
+        "resource-allocation"
+      ],
+      "path": "docs/patterns/PAT-014-task-prioritization.md",
+      "url": "/patterns/PAT-014-task-prioritization",
+      "related": [
+        "PAT-005",
+        "PAT-010"
+      ]
+    },
+    {
+      "id": "PAT-015",
+      "title": "Knowledge Validation",
+      "domain": "Patterns",
+      "category": "Governance",
+      "status": "Draft",
+      "summary": "A governance pattern that verifies facts and their sources against trusted ground truth before an agent acts on or emits them, gating unverifiable claims out of the agent's outputs and actions.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "governance",
+        "validation",
+        "grounding",
+        "fact-checking",
+        "provenance"
+      ],
+      "path": "docs/patterns/PAT-015-knowledge-validation.md",
+      "url": "/patterns/PAT-015-knowledge-validation",
+      "related": [
+        "PAT-009",
+        "HRN-007",
+        "GOV-001"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Santismm Knowledge Platform</title>
+    <link>https://santismm.com/</link>
+    <description>The canonical, evidence-first knowledge base for Harness Engineering, Enterprise Agent Patterns, and Enterprise AI Governance.</description>
+    <language>en</language>
+    <item>
+      <title>Customer Service Agent</title>
+      <link>https://santismm.com/architectures/ARCH-001-customer-service-agent</link>
+      <guid isPermaLink="false">ARCH-001</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A RAG-grounded support agent that answers customer questions from knowledge bases, executes account tools under approval, and escalates to humans when confidence or policy thresholds are breached.</description>
+    </item>
+    <item>
+      <title>Enterprise Knowledge Assistant</title>
+      <link>https://santismm.com/architectures/ARCH-002-enterprise-knowledge-assistant</link>
+      <guid isPermaLink="false">ARCH-002</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A permission-aware internal RAG assistant that answers employee questions over enterprise knowledge sources, enforcing per-document access control, compressing context, and validating answers against authoritative material.</description>
+    </item>
+    <item>
+      <title>Sales Copilot</title>
+      <link>https://santismm.com/architectures/ARCH-003-sales-copilot</link>
+      <guid isPermaLink="false">ARCH-003</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>An agent that augments sales reps by reading CRM context, drafting outreach, and recommending prioritized next-best-actions, with self-evaluation on drafts and human-in-the-loop control over every customer-facing send.</description>
+    </item>
+    <item>
+      <title>AI Workforce</title>
+      <link>https://santismm.com/architectures/ARCH-004-ai-workforce</link>
+      <guid isPermaLink="false">ARCH-004</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A supervised fleet of specialized agents that execute back-office work, coordinated by a supervisor through an agent registry and delegation, with recovery strategies and human oversight on exceptions and high-impact outcomes.</description>
+    </item>
+    <item>
+      <title>Operations Center</title>
+      <link>https://santismm.com/architectures/ARCH-005-operations-center</link>
+      <guid isPermaLink="false">ARCH-005</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A human-supervised command center where a supervisor agent monitors telemetry across automated systems, triages and prioritizes incidents, proposes recovery actions, and keeps humans in control of high-stakes response decisions.</description>
+    </item>
+    <item>
+      <title>Enterprise AI Governance Framework</title>
+      <link>https://santismm.com/governance/GOV-001-enterprise-ai-governance-framework</link>
+      <guid isPermaLink="false">GOV-001</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>An umbrella operating model for governing agentic AI in the enterprise—principles, RACI roles, lifecycle stages, risk tiers, and control families—aligned to the EU AI Act, ISO/IEC 42001, and the NIST AI RMF.</description>
+    </item>
+    <item>
+      <title>EU AI Act — Practitioner's Guide</title>
+      <link>https://santismm.com/governance/GOV-002-eu-ai-act-practitioners-guide</link>
+      <guid isPermaLink="false">GOV-002</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A practitioner's guide to the EU AI Act—risk classification, obligations for high-risk and general-purpose AI, what enterprises must actually do, and the phased application timeline—framed as professional interpretation, not legal advice.</description>
+    </item>
+    <item>
+      <title>ISO/IEC 42001 Implementation Guide</title>
+      <link>https://santismm.com/governance/GOV-003-iso-iec-42001-implementation-guide</link>
+      <guid isPermaLink="false">GOV-003</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A practical guide to implementing an AI management system (AIMS) under ISO/IEC 42001—its PDCA structure, Annex A control themes, and the path to certification—for enterprises operating agentic AI.</description>
+    </item>
+    <item>
+      <title>NIST AI RMF Mapping</title>
+      <link>https://santismm.com/governance/GOV-004-nist-ai-rmf-mapping</link>
+      <guid isPermaLink="false">GOV-004</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>Maps the four NIST AI RMF functions—GOVERN, MAP, MEASURE, MANAGE—to concrete agent controls, showing how a voluntary risk-management framework operationalizes trustworthy agentic AI in the enterprise.</description>
+    </item>
+    <item>
+      <title>Agent Governance Controls Checklist</title>
+      <link>https://santismm.com/governance/GOV-005-agent-governance-controls-checklist</link>
+      <guid isPermaLink="false">GOV-005</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A concrete, exhaustive controls checklist for deploying enterprise agents—covering identity, least privilege, approvals, logging, evaluation gates, human oversight, data handling, and incident response—with risk-tier guidance.</description>
+    </item>
+    <item>
+      <title>Audit Framework for Agentic Systems</title>
+      <link>https://santismm.com/governance/GOV-006-audit-framework-for-agentic-systems</link>
+      <guid isPermaLink="false">GOV-006</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A framework for auditing agentic AI systems—what evidence to collect, the trace and log requirements, sampling strategies, and attestations—so an independent reviewer can verify that an agent behaved within its governed bounds.</description>
+    </item>
+    <item>
+      <title>Human Oversight and Accountability Policy</title>
+      <link>https://santismm.com/governance/GOV-007-human-oversight-and-accountability-policy</link>
+      <guid isPermaLink="false">GOV-007</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A policy defining meaningful human oversight and accountability for agentic AI—what real oversight means, who is accountable, how override works, and the escalation thresholds that route consequential decisions to humans.</description>
+    </item>
+    <item>
+      <title>Harness Engineering: Definition and Overview</title>
+      <link>https://santismm.com/harness/HRN-001-definition-and-overview</link>
+      <guid isPermaLink="false">HRN-001</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>Harness Engineering is the discipline of building reliable agentic systems for enterprise environments — the engineered scaffolding of memory, tools, orchestration, observability, evaluation, governance, and security that surrounds the model.</description>
+    </item>
+    <item>
+      <title>A Brief History of Harness Engineering</title>
+      <link>https://santismm.com/harness/HRN-002-a-brief-history-of-harness-engineering</link>
+      <guid isPermaLink="false">HRN-002</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>How the field moved from prompt engineering to tool use to agents to harnesses, and why the engineered scaffolding around the model became its own discipline.</description>
+    </item>
+    <item>
+      <title>The Harness Taxonomy</title>
+      <link>https://santismm.com/harness/HRN-003-the-harness-taxonomy</link>
+      <guid isPermaLink="false">HRN-003</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A structured taxonomy of the harness — memory, tools, planning, orchestration, observability, evaluation, governance, and security — naming each component, its responsibility, and how the parts compose into a reliable agentic system.</description>
+    </item>
+    <item>
+      <title>Harness Engineering Principles</title>
+      <link>https://santismm.com/harness/HRN-004-harness-engineering-principles</link>
+      <guid isPermaLink="false">HRN-004</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>The core engineering principles of the harness — reliability over capability, determinism boundaries, observability-first, evidence-first, defense in depth, least authority, graceful degradation, and idempotent actuation — that hold across every component.</description>
+    </item>
+    <item>
+      <title>Memory in Agentic Systems</title>
+      <link>https://santismm.com/harness/HRN-005-memory-in-agentic-systems</link>
+      <guid isPermaLink="false">HRN-005</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>How the harness governs what the model sees and remembers — working, short-term, and long-term memory; the context window as a budget; retrieval, compression, and deliberate forgetting.</description>
+    </item>
+    <item>
+      <title>Observability for Agentic Systems</title>
+      <link>https://santismm.com/harness/HRN-006-observability-for-agentic-systems</link>
+      <guid isPermaLink="false">HRN-006</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>How to make a non-deterministic, multi-step agent inspectable — traces and spans, token and cost accounting, evaluation hooks, and deterministic replay — so the system can be debugged, measured, and trusted.</description>
+    </item>
+    <item>
+      <title>Evaluation of Agentic Systems</title>
+      <link>https://santismm.com/harness/HRN-007-evaluation-of-agentic-systems</link>
+      <guid isPermaLink="false">HRN-007</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>How to measure whether an agent is actually good and getting better — offline and online evaluation, golden sets, LLM-as-judge, regression suites, and task-completion metrics — turning agent development from craft into engineering.</description>
+    </item>
+    <item>
+      <title>Governance within the Harness</title>
+      <link>https://santismm.com/harness/HRN-008-governance-within-the-harness</link>
+      <guid isPermaLink="false">HRN-008</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>Governance is an engineered harness layer that enforces policy, approvals, and guardrails at runtime, turning enterprise AI obligations into executable controls that gate every agent action.</description>
+    </item>
+    <item>
+      <title>Planning and Goal Management</title>
+      <link>https://santismm.com/harness/HRN-009-planning-and-goal-management</link>
+      <guid isPermaLink="false">HRN-009</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>Planning and goal management is the harness layer that decomposes goals into executable plans, represents and tracks plan state, and replans under failure, making agent autonomy directed rather than reactive.</description>
+    </item>
+    <item>
+      <title>Orchestration</title>
+      <link>https://santismm.com/harness/HRN-010-orchestration</link>
+      <guid isPermaLink="false">HRN-010</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>Orchestration is the harness layer that drives execution—single vs multi-agent topologies, supervisor/worker delegation, routing, state machines, and durable workflows—turning a plan into reliable, resumable action.</description>
+    </item>
+    <item>
+      <title>Security for Agentic Systems</title>
+      <link>https://santismm.com/harness/HRN-011-security-for-agentic-systems</link>
+      <guid isPermaLink="false">HRN-011</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>Security for agentic systems is the harness layer that defends against prompt injection, sandboxes tools and permissions, prevents data exfiltration, and enforces agent identity and least privilege across every action.</description>
+    </item>
+    <item>
+      <title>Case Studies in Harness Engineering</title>
+      <link>https://santismm.com/harness/HRN-012-case-studies-in-harness-engineering</link>
+      <guid isPermaLink="false">HRN-012</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>Three representative, anonymized composite case studies showing how harness layers—memory, planning, orchestration, governance, security, observability—combine end-to-end to make enterprise agents reliable.</description>
+    </item>
+    <item>
+      <title>Glossary</title>
+      <link>https://santismm.com/harness/HRN-013-glossary</link>
+      <guid isPermaLink="false">HRN-013</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A canonical glossary of Harness Engineering and agentic-systems terminology—harness, agent, tool, orchestration, evaluation, span, RAG, MCP, guardrail, and more—with crisp, citable definitions.</description>
+    </item>
+    <item>
+      <title>Bibliography</title>
+      <link>https://santismm.com/harness/HRN-014-bibliography</link>
+      <guid isPermaLink="false">HRN-014</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A curated, themed reading list for Harness Engineering—agents and orchestration, evaluation, security, governance and standards, and protocols—covering foundational papers, industry writeups, and regulatory frameworks.</description>
+    </item>
+    <item>
+      <title>Human Approval</title>
+      <link>https://santismm.com/patterns/PAT-001-human-approval</link>
+      <guid isPermaLink="false">PAT-001</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A governance pattern that gates consequential agent actions behind explicit human sign-off, converting irreversible automation into a reviewable, accountable step before execution.</description>
+    </item>
+    <item>
+      <title>Supervisor Agent</title>
+      <link>https://santismm.com/patterns/PAT-002-supervisor-agent</link>
+      <guid isPermaLink="false">PAT-002</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>An orchestration pattern in which a single supervising agent plans, routes, and monitors the work of specialised worker agents, owning the goal while delegating the doing.</description>
+    </item>
+    <item>
+      <title>Reflection Loop</title>
+      <link>https://santismm.com/patterns/PAT-003-reflection-loop</link>
+      <guid isPermaLink="false">PAT-003</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A reliability pattern in which an agent critiques its own draft output against explicit criteria and revises it across one or more iterations before returning a result.</description>
+    </item>
+    <item>
+      <title>Long-Term Memory</title>
+      <link>https://santismm.com/patterns/PAT-004-long-term-memory</link>
+      <guid isPermaLink="false">PAT-004</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A memory pattern that gives agents durable, cross-session recall by writing salient facts to external storage and retrieving relevant ones back into context on demand.</description>
+    </item>
+    <item>
+      <title>Multi-Agent Delegation</title>
+      <link>https://santismm.com/patterns/PAT-005-multi-agent-delegation</link>
+      <guid isPermaLink="false">PAT-005</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>An orchestration pattern for decomposing a goal into scoped sub-tasks and delegating each to the most suitable agent, then composing the results into a unified outcome.</description>
+    </item>
+    <item>
+      <title>Context Compression</title>
+      <link>https://santismm.com/patterns/PAT-006-context-compression</link>
+      <guid isPermaLink="false">PAT-006</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A memory pattern that compacts conversation history and retrieved context into a smaller, information-dense form so an agent stays within its window without losing what matters.</description>
+    </item>
+    <item>
+      <title>Tool Arbitration</title>
+      <link>https://santismm.com/patterns/PAT-007-tool-arbitration</link>
+      <guid isPermaLink="false">PAT-007</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>An orchestration pattern for safely selecting, ordering, and guarding tool calls when an agent has many tools, balancing capability against risk, cost, and correctness.</description>
+    </item>
+    <item>
+      <title>Human Escalation</title>
+      <link>https://santismm.com/patterns/PAT-008-human-escalation</link>
+      <guid isPermaLink="false">PAT-008</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A governance pattern that dynamically hands a task to a human when the agent's confidence is low, risk is high, or it detects it is out of its depth — preserving safe outcomes.</description>
+    </item>
+    <item>
+      <title>Self Evaluation</title>
+      <link>https://santismm.com/patterns/PAT-009-self-evaluation</link>
+      <guid isPermaLink="false">PAT-009</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A reliability pattern in which an agent scores its own output against an explicit rubric or criteria set, emitting a quality signal that gates acceptance, triggers revision, or routes to a human.</description>
+    </item>
+    <item>
+      <title>Goal Decomposition</title>
+      <link>https://santismm.com/patterns/PAT-010-goal-decomposition</link>
+      <guid isPermaLink="false">PAT-010</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>An orchestration pattern in which an agent breaks a high-level goal into an ordered, dependency-aware set of executable subtasks before any of them is attempted.</description>
+    </item>
+    <item>
+      <title>Agent Registry</title>
+      <link>https://santismm.com/patterns/PAT-011-agent-registry</link>
+      <guid isPermaLink="false">PAT-011</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>An orchestration pattern providing a discoverable, authoritative catalog of agents and their capabilities, so orchestrators can find and bind to the right agent at runtime instead of hardcoding references.</description>
+    </item>
+    <item>
+      <title>Approval Chain</title>
+      <link>https://santismm.com/patterns/PAT-012-approval-chain</link>
+      <guid isPermaLink="false">PAT-012</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A governance pattern in which an agent action requires sequential or parallel sign-off from multiple parties, each gating the next, before the action is allowed to execute.</description>
+    </item>
+    <item>
+      <title>Recovery Strategy</title>
+      <link>https://santismm.com/patterns/PAT-013-recovery-strategy</link>
+      <guid isPermaLink="false">PAT-013</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A reliability pattern that detects when an agent step has failed and applies a graded response — retry, fallback, or compensation — to return the system to a consistent state instead of crashing or corrupting it.</description>
+    </item>
+    <item>
+      <title>Task Prioritization</title>
+      <link>https://santismm.com/patterns/PAT-014-task-prioritization</link>
+      <guid isPermaLink="false">PAT-014</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>An orchestration pattern that ranks and schedules competing tasks by a scoring policy over value, urgency, cost, and dependencies, so finite agent capacity is spent on the highest-leverage work first.</description>
+    </item>
+    <item>
+      <title>Knowledge Validation</title>
+      <link>https://santismm.com/patterns/PAT-015-knowledge-validation</link>
+      <guid isPermaLink="false">PAT-015</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A governance pattern that verifies facts and their sources against trusted ground truth before an agent acts on or emits them, gating unverifiable claims out of the agent's outputs and actions.</description>
+    </item>
+  </channel>
+</rss>

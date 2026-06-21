@@ -1,0 +1,62 @@
+{
+  "$comment": "Machine-readable contract for the knowledge base. Mirrors docs/CONVENTIONS.md. Consumed by scripts/validate.py and scripts/generate.py.",
+  "version": "5.0",
+  "id_prefixes": {
+    "HRN": "Harness",
+    "PAT": "Patterns",
+    "GOV": "Governance",
+    "ARCH": "Architectures",
+    "BEN": "Benchmarks",
+    "EVAL": "Evaluation"
+  },
+  "domain_directories": {
+    "Harness": "docs/harness",
+    "Patterns": "docs/patterns",
+    "Governance": "docs/governance",
+    "Architectures": "docs/architectures",
+    "Benchmarks": "docs/benchmarks",
+    "Evaluation": "docs/evaluation"
+  },
+  "required_fields": [
+    "id",
+    "title",
+    "domain",
+    "category",
+    "status",
+    "author",
+    "created",
+    "updated",
+    "summary",
+    "evidence_level",
+    "confidence_level",
+    "source_type"
+  ],
+  "optional_fields": [
+    "related",
+    "tags",
+    "aliases"
+  ],
+  "enums": {
+    "domain": ["Harness", "Patterns", "Governance", "Architectures", "Benchmarks", "Evaluation"],
+    "status": ["Draft", "Review", "Stable", "Production"],
+    "evidence_level": ["production", "simulation", "benchmark", "theoretical"],
+    "confidence_level": ["high", "medium", "low"],
+    "source_type": ["personal_experience", "production_system", "benchmark", "paper", "industry_observation"]
+  },
+  "limits": {
+    "summary_max_chars": 280,
+    "id_pad_width": 3
+  },
+  "pillars": [
+    "Harness Engineering",
+    "Enterprise Agent Patterns",
+    "Enterprise AI Governance"
+  ],
+  "site": {
+    "base_url": "https://santismm.com",
+    "title": "Santismm Knowledge Platform",
+    "description": "The canonical, evidence-first knowledge base for Harness Engineering, Enterprise Agent Patterns, and Enterprise AI Governance.",
+    "author": "Santiago Santa María",
+    "language": "en"
+  }
+}

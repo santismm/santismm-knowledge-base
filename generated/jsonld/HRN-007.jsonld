@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/harness/HRN-007-evaluation-of-agentic-systems",
+  "headline": "Evaluation of Agentic Systems",
+  "name": "Evaluation of Agentic Systems",
+  "description": "How to measure whether an agent is actually good and getting better — offline and online evaluation, golden sets, LLM-as-judge, regression suites, and task-completion metrics — turning agent development from craft into engineering.",
+  "url": "https://santismm.com/harness/HRN-007-evaluation-of-agentic-systems",
+  "identifier": "HRN-007",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "evaluation",
+    "llm-as-judge",
+    "golden-set",
+    "regression",
+    "task-completion"
+  ],
+  "about": "Harness",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}

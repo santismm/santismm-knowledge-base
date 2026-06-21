@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/architectures/ARCH-001-customer-service-agent",
+  "headline": "Customer Service Agent",
+  "name": "Customer Service Agent",
+  "description": "A RAG-grounded support agent that answers customer questions from knowledge bases, executes account tools under approval, and escalates to humans when confidence or policy thresholds are breached.",
+  "url": "https://santismm.com/architectures/ARCH-001-customer-service-agent",
+  "identifier": "ARCH-001",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "reference-architecture",
+    "customer-service",
+    "rag",
+    "escalation",
+    "tool-use"
+  ],
+  "about": "Architectures",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}

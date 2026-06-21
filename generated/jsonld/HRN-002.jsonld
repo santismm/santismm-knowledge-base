@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/harness/HRN-002-a-brief-history-of-harness-engineering",
+  "headline": "A Brief History of Harness Engineering",
+  "name": "A Brief History of Harness Engineering",
+  "description": "How the field moved from prompt engineering to tool use to agents to harnesses, and why the engineered scaffolding around the model became its own discipline.",
+  "url": "https://santismm.com/harness/HRN-002-a-brief-history-of-harness-engineering",
+  "identifier": "HRN-002",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "history",
+    "harness-engineering",
+    "foundations",
+    "agentic-systems"
+  ],
+  "about": "Harness",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}

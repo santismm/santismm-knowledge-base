@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/harness/HRN-011-security-for-agentic-systems",
+  "headline": "Security for Agentic Systems",
+  "name": "Security for Agentic Systems",
+  "description": "Security for agentic systems is the harness layer that defends against prompt injection, sandboxes tools and permissions, prevents data exfiltration, and enforces agent identity and least privilege across every action.",
+  "url": "https://santismm.com/harness/HRN-011-security-for-agentic-systems",
+  "identifier": "HRN-011",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "security",
+    "prompt-injection",
+    "least-privilege",
+    "sandboxing",
+    "data-exfiltration",
+    "agent-identity"
+  ],
+  "about": "Harness",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}

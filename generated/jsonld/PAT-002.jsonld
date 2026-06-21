@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/patterns/PAT-002-supervisor-agent",
+  "headline": "Supervisor Agent",
+  "name": "Supervisor Agent",
+  "description": "An orchestration pattern in which a single supervising agent plans, routes, and monitors the work of specialised worker agents, owning the goal while delegating the doing.",
+  "url": "https://santismm.com/patterns/PAT-002-supervisor-agent",
+  "identifier": "PAT-002",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "orchestration",
+    "supervisor",
+    "multi-agent",
+    "routing",
+    "coordination"
+  ],
+  "about": "Patterns",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}

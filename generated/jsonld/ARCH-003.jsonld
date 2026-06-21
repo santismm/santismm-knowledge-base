@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/architectures/ARCH-003-sales-copilot",
+  "headline": "Sales Copilot",
+  "name": "Sales Copilot",
+  "description": "An agent that augments sales reps by reading CRM context, drafting outreach, and recommending prioritized next-best-actions, with self-evaluation on drafts and human-in-the-loop control over every customer-facing send.",
+  "url": "https://santismm.com/architectures/ARCH-003-sales-copilot",
+  "identifier": "ARCH-003",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "reference-architecture",
+    "sales",
+    "crm",
+    "next-best-action",
+    "copilot"
+  ],
+  "about": "Architectures",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}

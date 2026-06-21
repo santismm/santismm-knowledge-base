@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/governance/GOV-002-eu-ai-act-practitioners-guide",
+  "headline": "EU AI Act — Practitioner's Guide",
+  "name": "EU AI Act — Practitioner's Guide",
+  "description": "A practitioner's guide to the EU AI Act—risk classification, obligations for high-risk and general-purpose AI, what enterprises must actually do, and the phased application timeline—framed as professional interpretation, not legal advice.",
+  "url": "https://santismm.com/governance/GOV-002-eu-ai-act-practitioners-guide",
+  "identifier": "GOV-002",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "governance",
+    "regulation",
+    "eu-ai-act",
+    "gpai",
+    "high-risk"
+  ],
+  "about": "Governance",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}

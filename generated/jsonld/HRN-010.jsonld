@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/harness/HRN-010-orchestration",
+  "headline": "Orchestration",
+  "name": "Orchestration",
+  "description": "Orchestration is the harness layer that drives execution—single vs multi-agent topologies, supervisor/worker delegation, routing, state machines, and durable workflows—turning a plan into reliable, resumable action.",
+  "url": "https://santismm.com/harness/HRN-010-orchestration",
+  "identifier": "HRN-010",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "orchestration",
+    "multi-agent",
+    "supervisor-worker",
+    "state-machine",
+    "durable-execution"
+  ],
+  "about": "Harness",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}

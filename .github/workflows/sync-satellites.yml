@@ -1,0 +1,40 @@
+name: Sync Satellite Repositories
+
+# Mirrors curated slices of this monorepo into the public satellite repos.
+# Satellites are READ-ONLY mirrors — never edit knowledge content there.
+#
+#   harness-engineering                  <- docs/harness/**
+#   agentic-ai-reference-architectures   <- docs/architectures/** + docs/patterns/**
+#   responsible-ai-governance-toolkit    <- docs/governance/**
+#
+# Requires a SATELLITE_SYNC_TOKEN secret with push access to the satellites.
+# Disabled until the satellite repositories and token exist.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - "docs/**"
+
+jobs:
+  sync:
+    if: ${{ vars.SATELLITES_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - satellite: harness-engineering
+            source: docs/harness
+          - satellite: agentic-ai-reference-architectures
+            source: docs/architectures
+          - satellite: responsible-ai-governance-toolkit
+            source: docs/governance
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mirror ${{ matrix.source }} -> ${{ matrix.satellite }}
+        env:
+          TOKEN: ${{ secrets.SATELLITE_SYNC_TOKEN }}
+        run: |
+          echo "Sync ${{ matrix.source }} into ${{ matrix.satellite }}."
+          echo "Implementation pending satellite repo creation."
