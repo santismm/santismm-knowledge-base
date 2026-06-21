@@ -15,10 +15,10 @@ source_type:
   - personal_experience
 related:
   - ARCH-002
-  - PAT-001
-  - PAT-004
-  - PAT-007
-  - PAT-008
+  - PAT-005
+  - PAT-011
+  - PAT-012
+  - PAT-013
   - GOV-005
   - GOV-007
 tags:
@@ -100,7 +100,7 @@ flowchart TB
 
 **Control flow.** The orchestrator gates on confidence: high-confidence, grounded, read-only answers go straight to the customer; any side-effecting action passes through the tool arbiter and — for irreversible or high-value operations (refunds above threshold, cancellations, address changes) — a human approval gate. Low retrieval confidence, repeated failed turns, detected frustration, or policy categories (legal, fraud, complaints) trigger escalation.
 
-**Patterns composed.** This architecture composes **PAT-007 Tool Arbitration** (choosing and authorizing operational tools), **PAT-001 Human Approval** (approval gate for sensitive actions), **PAT-008 Human Escalation** (context-preserving hand-off to support agents), and **PAT-004 Long-Term Memory** (durable per-customer context across sessions). Retrieval and self-checking behavior align with knowledge-grounded answering.
+**Patterns composed.** This architecture composes **PAT-005 Routing** (selecting and authorizing the right operational tool), **PAT-011 Human Approval Gate** (approval gate for sensitive actions), **PAT-012 Human Escalation** (context-preserving hand-off to support agents), and **PAT-013 Long-Term Memory** (durable per-customer context across sessions). Retrieval and self-checking behavior align with **PAT-010 Reflection** for knowledge-grounded answering.
 
 **Governance controls.** **GOV-005 Agent Governance Controls Checklist** applies to tool registration, action allow-lists, audit logging, and the PII redaction guardrails. **GOV-007 Human Oversight Policy** defines the approval thresholds, the escalation triggers, and the requirement that high-impact actions remain human-confirmable. Every action and escalation is written to an immutable audit log.
 
@@ -146,12 +146,12 @@ Primary cost drivers are LLM tokens (inflated by retrieved context and multi-tur
 Conversations are largely independent, so throughput scales horizontally across stateless orchestrator workers; session and long-term memory live in shared stores. The vector index and tool APIs are the shared bottlenecks under burst load and benefit from read replicas, caching, and rate-limiting. Statefulness is concentrated in memory stores, which must be partitioned per customer for isolation and cleanly evicted to honor retention policy.
 
 ## Related Content
-- Patterns: PAT-007 Tool Arbitration, PAT-001 Human Approval, PAT-008 Human Escalation, PAT-004 Long-Term Memory.
+- Patterns: PAT-005 Routing, PAT-011 Human Approval Gate, PAT-012 Human Escalation, PAT-013 Long-Term Memory.
 - Governance: GOV-005 Agent Governance Controls Checklist, GOV-007 Human Oversight Policy.
 - Related architecture: ARCH-002 Enterprise Knowledge Assistant (shared RAG foundation).
 
 ## References
-- Internal pattern library: PAT-001, PAT-004, PAT-007, PAT-008.
+- Internal pattern library: PAT-005, PAT-011, PAT-012, PAT-013.
 - Governance: GOV-005, GOV-007.
 - Industry practice on RAG-grounded support agents and deflection metrics (industry observation).
 

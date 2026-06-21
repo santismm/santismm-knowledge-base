@@ -63,7 +63,7 @@ The following are the canonical definitions of terms used throughout this corpus
 
 - **Goal:** the desired end-state with explicit success criteria.
 - **Plan:** an ordered or partially-ordered set of tasks expected to achieve a goal.
-- **Decomposition:** breaking a goal into sub-tasks (see PAT-010, HRN-009).
+- **Decomposition:** breaking a goal into sub-tasks (see PAT-001, HRN-009).
 - **DAG (Directed Acyclic Graph):** a plan representation that captures task dependencies and exposes parallelism.
 - **Replanning:** revising a plan in response to failure, new information, or changed constraints.
 - **Termination criteria:** the budgets and conditions (steps, time, cost) that stop an agent safely.
@@ -72,8 +72,8 @@ The following are the canonical definitions of terms used throughout this corpus
 
 - **Orchestration:** the harness layer that drives execution across agents and tools (see HRN-010).
 - **Topology:** the arrangement of agents — single, pipeline, supervisor/worker, or network.
-- **Supervisor (orchestrator) agent:** an agent that plans and delegates to worker agents (see PAT-002).
-- **Worker agent:** a specialized agent that executes a delegated sub-task (see PAT-005).
+- **Supervisor (orchestrator) agent:** an agent that plans and delegates to worker agents (see PAT-006).
+- **Worker agent:** a specialized agent that executes a delegated sub-task (see PAT-002).
 - **Routing:** selecting the next agent, tool, or branch based on state.
 - **Handoff:** transfer of control and context from one agent to another.
 - **State machine:** an explicit graph of states and governed transitions controlling execution.
@@ -86,7 +86,7 @@ The following are the canonical definitions of terms used throughout this corpus
 - **Policy-as-code:** governance rules expressed in a declarative, versioned, testable format.
 - **PEP / PDP:** Policy Enforcement Point (intercepts actions) and Policy Decision Point (evaluates policy).
 - **Guardrail:** a runtime check on inputs or outputs that constrains agent behavior.
-- **Approval gate:** a control that suspends execution pending a human or higher-authority decision (see PAT-001).
+- **Approval gate:** a control that suspends execution pending a human or higher-authority decision (see PAT-011).
 - **Least privilege:** granting each agent the minimum permissions required for its task.
 - **Agent identity:** a distinct, attributable, scoped, revocable principal for each agent.
 - **Prompt injection:** untrusted content that hijacks an agent's instructions or goals.

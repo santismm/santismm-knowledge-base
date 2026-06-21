@@ -16,7 +16,7 @@ source_type:
 related:
   - HRN-003
   - GOV-001
-  - PAT-001
+  - PAT-011
 tags:
   - governance
   - guardrails
@@ -36,7 +36,7 @@ Governance is not a document that lives in a wiki — in a reliable agentic syst
 - **Policy Enforcement Point (PEP):** the harness component that intercepts an agent action and queries a decision.
 - **Policy Decision Point (PDP):** the engine that evaluates policy against the action's context and returns allow/deny/transform.
 - **Guardrail:** a runtime check on inputs or outputs (content, schema, PII, jurisdiction) that constrains behavior.
-- **Approval gate:** a control that suspends execution pending a human or higher-authority decision (see PAT-001).
+- **Approval gate:** a control that suspends execution pending a human or higher-authority decision (see PAT-011).
 - **Policy-as-code:** governance rules expressed in a declarative, version-controlled, testable format.
 - **Audit trail:** the immutable record of what was attempted, what was decided, and why.
 
@@ -67,7 +67,7 @@ flowchart LR
 
 The governance layer is structured around the classic **PEP/PDP split** borrowed from authorization architecture (XACML, OPA), adapted for non-deterministic agents. The enforcement point is woven into the harness's tool-invocation path so that *no* effectful action — sending an email, writing to a database, transferring funds, calling an external API — reaches an effector without first being evaluated. The decision point evaluates the action against a **policy bundle**: a versioned, testable set of rules covering who the agent acts for, what data classes it touches, which jurisdictions apply, and what spend or blast-radius limits are in force.
 
-Three enforcement outcomes matter beyond simple allow/deny. **Transform** lets the harness permit an action while neutralizing risk — redacting PII before an outbound call, downscoping a query, or capping a transaction amount. **Escalate** routes the action to an approval gate (PAT-001), suspending the agent's plan durably until a human or supervisor agent decides. **Deny-with-explanation** returns a structured rationale into the agent's context so the reasoning loop can replan rather than blindly retry.
+Three enforcement outcomes matter beyond simple allow/deny. **Transform** lets the harness permit an action while neutralizing risk — redacting PII before an outbound call, downscoping a query, or capping a transaction amount. **Escalate** routes the action to an approval gate (PAT-011), suspending the agent's plan durably until a human or supervisor agent decides. **Deny-with-explanation** returns a structured rationale into the agent's context so the reasoning loop can replan rather than blindly retry.
 
 Guardrails operate at two boundaries. *Input guardrails* screen retrieved content and user instructions for injection, jailbreak patterns, and out-of-scope requests before they influence the plan. *Output guardrails* validate generated content and structured tool arguments against schema, content policy, and data-loss rules before they leave the trust boundary. Crucially, guardrails are **layered, not singular**: a single classifier is a single point of failure, so defense-in-depth combines deterministic checks (regex, schema, allowlists), statistical checks (classifiers), and model-based checks (LLM-as-judge) with conservative fail-closed defaults for high-risk actions.
 
@@ -125,7 +125,7 @@ Deterministic enforcement scales horizontally and statelessly with the orchestra
 
 - HRN-003 — Taxonomy of harness layers and control modes.
 - GOV-001 — Enterprise AI Governance Framework (the obligations this layer enforces).
-- PAT-001 — Human Approval pattern (the approval-gate mechanism).
+- PAT-011 — Human Approval Gate pattern.
 
 ## References
 

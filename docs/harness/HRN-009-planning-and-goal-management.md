@@ -16,7 +16,7 @@ source_type:
 related:
   - HRN-003
   - HRN-010
-  - PAT-010
+  - PAT-001
 tags:
   - planning
   - goal-decomposition
@@ -36,7 +36,7 @@ A reliable agent does not merely react token-by-token — it pursues a goal thro
 - **Goal:** the desired end-state the agent is commissioned to achieve, with success criteria.
 - **Plan:** an ordered or partially-ordered set of tasks expected to achieve the goal.
 - **Task / step:** an atomic unit of work mapped to one or more tool calls.
-- **Decomposition:** the act of breaking a goal into tasks (see PAT-010).
+- **Decomposition:** the act of breaking a goal into tasks (see PAT-001).
 - **Plan representation:** the explicit structure (list, tree, DAG, state machine) the plan is stored in.
 - **Replanning:** revising the plan in response to failure, new information, or changed constraints.
 - **Plan state:** the durable record of which steps are pending, in-progress, done, or failed.
@@ -65,7 +65,7 @@ flowchart TD
 
 ## Detailed Explanation
 
-Planning begins with **decomposition**: converting a goal into tasks whose completion, in aggregate, satisfies the goal's success criteria (PAT-010 names this pattern). Decomposition strategies trade off cost against adaptivity. *Plan-then-execute* commits a full plan up front — cheap, predictable, and easy to govern, but brittle when the world surprises it. *Interleaved planning* (the ReAct family) plans one step at a time from observations — adaptive and robust, but more expensive and harder to bound. *Hierarchical planning* combines them: a coarse plan of phases, each expanded just-in-time into concrete steps. Mature harnesses choose per-task: deterministic, well-understood workflows favor plan-then-execute; open-ended research favors interleaving.
+Planning begins with **decomposition**: converting a goal into tasks whose completion, in aggregate, satisfies the goal's success criteria (PAT-001 names this pattern). Decomposition strategies trade off cost against adaptivity. *Plan-then-execute* commits a full plan up front — cheap, predictable, and easy to govern, but brittle when the world surprises it. *Interleaved planning* (the ReAct family) plans one step at a time from observations — adaptive and robust, but more expensive and harder to bound. *Hierarchical planning* combines them: a coarse plan of phases, each expanded just-in-time into concrete steps. Mature harnesses choose per-task: deterministic, well-understood workflows favor plan-then-execute; open-ended research favors interleaving.
 
 The **plan representation** is the load-bearing decision. A flat task list suffices for linear work; a **DAG** captures dependencies and unlocks parallelism (the orchestrator, HRN-010, can dispatch independent branches concurrently); a **state machine** is right when transitions are governed and must be exhaustively enumerable. Whatever the shape, the plan must be *externalized and persisted*. A plan living only inside the model's context is lost on a crash, invisible to observability, and impossible to govern. Externalizing it lets the harness resume from the last durable state, lets humans inspect and edit it, and lets the governance layer (HRN-008) reason about what the agent intends to do *before* it does it.
 
@@ -122,7 +122,7 @@ DAG plans scale execution throughput by exposing parallelizable branches to the 
 
 - HRN-003 — Where planning sits in the harness taxonomy.
 - HRN-010 — Orchestration executes the plan and dispatches parallel branches.
-- PAT-010 — Goal Decomposition pattern.
+- PAT-001 — Goal Decomposition pattern.
 
 ## References
 

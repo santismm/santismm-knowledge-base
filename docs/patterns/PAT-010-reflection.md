@@ -1,6 +1,6 @@
 ---
-id: PAT-003
-title: Reflection Loop
+id: PAT-010
+title: Reflection
 domain: Patterns
 category: Reliability
 status: Draft
@@ -14,7 +14,7 @@ source_type:
   - personal_experience
   - industry_observation
 related:
-  - PAT-009
+  - PAT-008
   - HRN-007
 tags:
   - reliability
@@ -24,10 +24,10 @@ tags:
   - quality
 ---
 
-# Reflection Loop
+# Reflection
 
 ## Executive Summary
-The Reflection Loop has an agent produce a draft, critique that draft against explicit criteria, and revise — repeating until the critique is satisfied or a budget is exhausted. It trades extra compute for higher quality and fewer errors on tasks where a first pass is unreliable. Reach for it when correctness matters more than latency and the failure modes are detectable by inspection.
+Reflection has an agent produce a draft, critique that draft against explicit criteria, and revise — repeating until the critique is satisfied or a budget is exhausted. It trades extra compute for higher quality and fewer errors on tasks where a first pass is unreliable. Reach for it when correctness matters more than latency and the failure modes are detectable by inspection.
 
 ## Key Concepts
 - **Generator:** The role that produces the draft answer.
@@ -37,7 +37,7 @@ The Reflection Loop has an agent produce a draft, critique that draft against ex
 - **Critique grounding:** Anchoring the critic to concrete rubrics, tests, or tool outputs rather than vague self-assessment.
 
 ## Definition
-A Reflection Loop is a reliability pattern in which an agent alternates between a generation step and a critique step — using the critique to drive a revision — over one or more iterations, terminating when the output meets an explicit quality bar or a bounded iteration budget is reached.
+Reflection is a reliability pattern in which an agent alternates between a generation step and a critique step — using the critique to drive a revision — over one or more iterations, terminating when the output meets an explicit quality bar or a bounded iteration budget is reached.
 
 ## Architecture Diagram
 ```mermaid
@@ -57,6 +57,8 @@ flowchart TD
 
 **Structure.** Two logical roles, generator and critic, loop. They may be the same model with different prompts or two distinct models (a separate critic reduces self-confirmation bias). The critic must be *grounded* — given a rubric, executable tests, retrieved facts, or tool output — so its feedback is verifiable, not vibes. Each iteration applies feedback and re-critiques.
 
+This pattern is **single-agent self-critique**: the same agent generates and critiques within one loop, and it absorbs part of the legacy **self evaluation** case (scoring a draft against criteria to drive revision). When the evaluator is a *separate* agent that scores a generator's output and the two are optimised against each other, that is the distinct PAT-008 Evaluator–Optimizer variant.
+
 **Participants.** *Generator*, *critic*, a *rubric or oracle* that grounds the critique, and a *budget controller* that caps iterations.
 
 **Trade-offs.** Quality improves but with diminishing returns — most of the gain comes in the first one or two revisions; further loops mostly burn tokens. Latency and cost multiply by the iteration count. Without grounding, reflection can *degrade* output (the critic invents problems and the generator "fixes" correct text). It works best where errors are detectable: code (run tests), math (check), structured output (validate schema), and writing against a rubric.
@@ -75,7 +77,6 @@ flowchart TD
 - **Results:** Representative outcomes show a meaningful reduction in incorrect queries reaching users after 1–2 grounded revisions, with most of the benefit captured in the first revision and cost rising roughly with iteration count.
 
 ## Observed Failure Modes
-### Observed Failure Modes
 - **Sycophantic critique:** An ungrounded critic praises wrong answers; the loop adds cost without quality.
 - **Thrashing:** The critic flip-flops between two answers across iterations, never converging.
 - **Over-correction:** The critic invents flaws in a correct draft, and revision makes it worse.
@@ -101,7 +102,7 @@ Cost scales linearly with iterations: each loop is a generate + critique pair, s
 Reflection scales per-task, not per-fleet: it multiplies the cost of *each* task by the iteration count, so its footprint grows linearly with traffic. It parallelises trivially across independent tasks. The serial dependency within a task (generate → critique → revise) means it cannot be sped up by adding machines — only by reducing iterations through better grounding and stopping criteria.
 
 ## Related Content
-- **PAT-009 Self Evaluation** — the scoring mechanism a reflection critic often uses.
+- **PAT-008 Evaluator–Optimizer** — the separate-evaluator variant, where a distinct agent scores the generator's output.
 - **HRN-007 Evaluation** — the harness layer providing rubrics and graders.
 
 ## References
@@ -113,7 +114,7 @@ Reflection scales per-task, not per-fleet: it multiplies the cost of *each* task
 **A:** Usually two to three. Most quality gain lands in the first revision; beyond three it is mostly wasted tokens.
 
 **Q:** Can the same model be both generator and critic?
-**A:** Yes, but it shares blind spots. A distinct critic model or a sharply different critic prompt catches more.
+**A:** Yes, but it shares blind spots. A distinct critic model or a sharply different critic prompt catches more — and a fully separate evaluator is PAT-008 Evaluator–Optimizer.
 
 **Q:** What stops reflection from making good output worse?
 **A:** Grounding the critic in objective signals (tests, schemas, facts) and keeping the best-scoring draft rather than the last one.

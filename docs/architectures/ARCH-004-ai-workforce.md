@@ -17,9 +17,8 @@ related:
   - ARCH-003
   - ARCH-005
   - PAT-002
-  - PAT-005
-  - PAT-011
-  - PAT-013
+  - PAT-006
+  - PAT-009
   - GOV-001
   - GOV-007
 tags:
@@ -98,7 +97,14 @@ flowchart TB
 
 **Control flow.** Failures route to the recovery controller, which decides among bounded retry, rerouting to an alternate specialist, compensating a partial side effect, or escalating. The supervisor enforces concurrency limits and per-agent budgets. High-impact actions (large financial postings, irreversible writes) are gated for human confirmation regardless of agent confidence.
 
-**Patterns composed.** The architecture composes **PAT-002 Supervisor Agent** (central coordination), **PAT-005 Multi-Agent Delegation** (capability-based task assignment), **PAT-011 Agent Registry** (discovery and health-aware routing), and **PAT-013 Recovery Strategy** (structured failure handling). Goal decomposition by the supervisor is intrinsic to its operation.
+**Patterns composed.** The architecture composes **PAT-006 Supervisor Agent** (central coordination), **PAT-002 Orchestrator–Workers** (capability-based delegation of sub-tasks to specialists), and **PAT-009 Recovery Strategy** (structured failure handling). Goal decomposition by the supervisor is intrinsic to its operation. Discovery and health-aware routing are provided by the agent registry component described below, which is no longer a standalone pattern.
+
+### Agent Registry (component)
+The *agent registry* is an architectural component of the AI Workforce — an authoritative, queryable catalog of the specialist agents in the fleet, what each can do, how to reach it, and whether it is healthy. It lets the supervisor *discover* the right specialist for a sub-task at runtime rather than hardcoding who-calls-whom, so agents can be added, retired, or versioned without rewiring the supervisor.
+
+Agents *register* a machine-readable *capability descriptor* — a typed contract of what they accept and return — and emit *heartbeats* so the registry knows they are alive. The supervisor issues a *discovery query* by required capability; the registry returns matching, healthy specialists; the supervisor *binds* to one and delegates. Routing is health- and cost-aware: degraded agents are evicted on missed heartbeats and a deterministic tie-break (by version, current load, or locality) resolves the case where several agents claim the same capability.
+
+The registry decouples the fleet but becomes a critical dependency, so it is replicated and its discovery results are cached at the supervisor to degrade gracefully through a brief registry outage. Descriptors are validated against real behaviour to prevent drift, and contract versions are made explicit so the supervisor never binds to an incompatible specialist.
 
 **Governance controls.** **GOV-001 Enterprise AI Governance Framework** governs agent registration, change control, data-access scoping, and audit of every delegated action. **GOV-007 Human Oversight Policy** defines exception-routing rules, the human review queue, and mandatory human confirmation for high-impact outcomes. Every delegation, recovery action, and human decision is logged for traceability.
 
@@ -144,12 +150,12 @@ Cost drivers are per-agent LLM/inference cost across the fleet, tool/ERP API cal
 The fleet scales horizontally by adding specialist replicas; the supervisor can be sharded by work domain to avoid a coordination bottleneck. The agent registry and the shared ERP/DB are the contention points and need health checks, rate-limiting, and connection pooling. State lives in the work-item queue and the systems of record, so the agent tier is largely stateless aside from in-flight task context. Concurrency is bounded by ERP throughput more often than by agent compute.
 
 ## Related Content
-- Patterns: PAT-002 Supervisor Agent, PAT-005 Multi-Agent Delegation, PAT-011 Agent Registry, PAT-013 Recovery Strategy.
+- Patterns: PAT-006 Supervisor Agent, PAT-002 Orchestrator–Workers, PAT-009 Recovery Strategy. (The agent registry is a component of this architecture, not a standalone pattern.)
 - Governance: GOV-001 Enterprise AI Governance Framework, GOV-007 Human Oversight Policy.
 - Related architectures: ARCH-005 Operations Center (oversight surface for fleets), ARCH-003 Sales Copilot (governed tool use).
 
 ## References
-- Internal pattern library: PAT-002, PAT-005, PAT-011, PAT-013.
+- Internal pattern library: PAT-002, PAT-006, PAT-009.
 - Governance: GOV-001, GOV-007.
 - Industry practice on supervised multi-agent back-office automation (industry observation).
 

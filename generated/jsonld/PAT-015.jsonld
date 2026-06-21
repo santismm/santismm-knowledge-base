@@ -1,11 +1,11 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "@id": "https://santismm.com/patterns/PAT-015-knowledge-validation",
-  "headline": "Knowledge Validation",
-  "name": "Knowledge Validation",
-  "description": "A governance pattern that verifies facts and their sources against trusted ground truth before an agent acts on or emits them, gating unverifiable claims out of the agent's outputs and actions.",
-  "url": "https://santismm.com/patterns/PAT-015-knowledge-validation",
+  "@id": "https://santismm.com/patterns/PAT-015-semantic-caching",
+  "headline": "Semantic Caching",
+  "name": "Semantic Caching",
+  "description": "A cost-and-performance pattern that caches responses keyed by semantic similarity of requests — embedding match above a threshold — to cut latency and spend, with explicit invalidation and correctness controls.",
+  "url": "https://santismm.com/patterns/PAT-015-semantic-caching",
   "identifier": "PAT-015",
   "author": {
     "@type": "Person",
@@ -18,11 +18,11 @@
   "dateCreated": "2026-06-21",
   "dateModified": "2026-06-21",
   "keywords": [
-    "governance",
-    "validation",
-    "grounding",
-    "fact-checking",
-    "provenance"
+    "cost-performance",
+    "semantic-caching",
+    "embeddings",
+    "similarity-threshold",
+    "invalidation"
   ],
   "about": "Patterns",
   "inLanguage": "en",

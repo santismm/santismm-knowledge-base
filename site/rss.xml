@@ -90,6 +90,13 @@
       <description>A policy defining meaningful human oversight and accountability for agentic AI—what real oversight means, who is accountable, how override works, and the escalation thresholds that route consequential decisions to humans.</description>
     </item>
     <item>
+      <title>Knowledge Validation</title>
+      <link>https://santismm.com/governance/GOV-008-knowledge-validation</link>
+      <guid isPermaLink="false">GOV-008</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A governance control that verifies factual claims and their sources against trusted ground truth before an agent acts on or emits them, gating unverifiable claims out of the agent's outputs and actions.</description>
+    </item>
+    <item>
       <title>Harness Engineering: Definition and Overview</title>
       <link>https://santismm.com/harness/HRN-001-definition-and-overview</link>
       <guid isPermaLink="false">HRN-001</guid>
@@ -188,109 +195,109 @@
       <description>A curated, themed reading list for Harness Engineering—agents and orchestration, evaluation, security, governance and standards, and protocols—covering foundational papers, industry writeups, and regulatory frameworks.</description>
     </item>
     <item>
-      <title>Human Approval</title>
-      <link>https://santismm.com/patterns/PAT-001-human-approval</link>
-      <guid isPermaLink="false">PAT-001</guid>
-      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
-      <description>A governance pattern that gates consequential agent actions behind explicit human sign-off, converting irreversible automation into a reviewable, accountable step before execution.</description>
-    </item>
-    <item>
-      <title>Supervisor Agent</title>
-      <link>https://santismm.com/patterns/PAT-002-supervisor-agent</link>
-      <guid isPermaLink="false">PAT-002</guid>
-      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
-      <description>An orchestration pattern in which a single supervising agent plans, routes, and monitors the work of specialised worker agents, owning the goal while delegating the doing.</description>
-    </item>
-    <item>
-      <title>Reflection Loop</title>
-      <link>https://santismm.com/patterns/PAT-003-reflection-loop</link>
-      <guid isPermaLink="false">PAT-003</guid>
-      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
-      <description>A reliability pattern in which an agent critiques its own draft output against explicit criteria and revises it across one or more iterations before returning a result.</description>
-    </item>
-    <item>
-      <title>Long-Term Memory</title>
-      <link>https://santismm.com/patterns/PAT-004-long-term-memory</link>
-      <guid isPermaLink="false">PAT-004</guid>
-      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
-      <description>A memory pattern that gives agents durable, cross-session recall by writing salient facts to external storage and retrieving relevant ones back into context on demand.</description>
-    </item>
-    <item>
-      <title>Multi-Agent Delegation</title>
-      <link>https://santismm.com/patterns/PAT-005-multi-agent-delegation</link>
-      <guid isPermaLink="false">PAT-005</guid>
-      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
-      <description>An orchestration pattern for decomposing a goal into scoped sub-tasks and delegating each to the most suitable agent, then composing the results into a unified outcome.</description>
-    </item>
-    <item>
-      <title>Context Compression</title>
-      <link>https://santismm.com/patterns/PAT-006-context-compression</link>
-      <guid isPermaLink="false">PAT-006</guid>
-      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
-      <description>A memory pattern that compacts conversation history and retrieved context into a smaller, information-dense form so an agent stays within its window without losing what matters.</description>
-    </item>
-    <item>
-      <title>Tool Arbitration</title>
-      <link>https://santismm.com/patterns/PAT-007-tool-arbitration</link>
-      <guid isPermaLink="false">PAT-007</guid>
-      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
-      <description>An orchestration pattern for safely selecting, ordering, and guarding tool calls when an agent has many tools, balancing capability against risk, cost, and correctness.</description>
-    </item>
-    <item>
-      <title>Human Escalation</title>
-      <link>https://santismm.com/patterns/PAT-008-human-escalation</link>
-      <guid isPermaLink="false">PAT-008</guid>
-      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
-      <description>A governance pattern that dynamically hands a task to a human when the agent's confidence is low, risk is high, or it detects it is out of its depth — preserving safe outcomes.</description>
-    </item>
-    <item>
-      <title>Self Evaluation</title>
-      <link>https://santismm.com/patterns/PAT-009-self-evaluation</link>
-      <guid isPermaLink="false">PAT-009</guid>
-      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
-      <description>A reliability pattern in which an agent scores its own output against an explicit rubric or criteria set, emitting a quality signal that gates acceptance, triggers revision, or routes to a human.</description>
-    </item>
-    <item>
       <title>Goal Decomposition</title>
-      <link>https://santismm.com/patterns/PAT-010-goal-decomposition</link>
-      <guid isPermaLink="false">PAT-010</guid>
+      <link>https://santismm.com/patterns/PAT-001-goal-decomposition</link>
+      <guid isPermaLink="false">PAT-001</guid>
       <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
       <description>An orchestration pattern in which an agent breaks a high-level goal into an ordered, dependency-aware set of executable subtasks before any of them is attempted.</description>
     </item>
     <item>
-      <title>Agent Registry</title>
-      <link>https://santismm.com/patterns/PAT-011-agent-registry</link>
-      <guid isPermaLink="false">PAT-011</guid>
+      <title>Orchestrator–Workers</title>
+      <link>https://santismm.com/patterns/PAT-002-orchestrator-workers</link>
+      <guid isPermaLink="false">PAT-002</guid>
       <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
-      <description>An orchestration pattern providing a discoverable, authoritative catalog of agents and their capabilities, so orchestrators can find and bind to the right agent at runtime instead of hardcoding references.</description>
+      <description>An orchestration pattern in which a central orchestrator decomposes a task at runtime, delegates subtasks to worker agents or calls, and synthesises their outputs into one coherent result.</description>
     </item>
     <item>
-      <title>Approval Chain</title>
-      <link>https://santismm.com/patterns/PAT-012-approval-chain</link>
-      <guid isPermaLink="false">PAT-012</guid>
+      <title>Parallelization</title>
+      <link>https://santismm.com/patterns/PAT-003-parallelization</link>
+      <guid isPermaLink="false">PAT-003</guid>
       <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
-      <description>A governance pattern in which an agent action requires sequential or parallel sign-off from multiple parties, each gating the next, before the action is allowed to execute.</description>
+      <description>An orchestration pattern that runs independent subtasks concurrently — sectioning splits distinct work, voting runs the same task N times for reliability — then aggregates the results.</description>
     </item>
     <item>
-      <title>Recovery Strategy</title>
-      <link>https://santismm.com/patterns/PAT-013-recovery-strategy</link>
-      <guid isPermaLink="false">PAT-013</guid>
+      <title>Prompt Chaining</title>
+      <link>https://santismm.com/patterns/PAT-004-prompt-chaining</link>
+      <guid isPermaLink="false">PAT-004</guid>
       <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
-      <description>A reliability pattern that detects when an agent step has failed and applies a graded response — retry, fallback, or compensation — to return the system to a consistent state instead of crashing or corrupting it.</description>
+      <description>An orchestration pattern that decomposes a task into a fixed sequence of LLM steps, each step's output feeding the next, with programmatic gates and checks between steps.</description>
+    </item>
+    <item>
+      <title>Routing</title>
+      <link>https://santismm.com/patterns/PAT-005-routing</link>
+      <guid isPermaLink="false">PAT-005</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>An orchestration pattern that classifies an input and dispatches it to the best-fit specialist prompt, model, or tool — including safe arbitration when many tools could apply.</description>
+    </item>
+    <item>
+      <title>Supervisor Agent</title>
+      <link>https://santismm.com/patterns/PAT-006-supervisor-agent</link>
+      <guid isPermaLink="false">PAT-006</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>An orchestration pattern in which a single supervising agent plans, routes, and monitors the work of specialised worker agents, owning the goal while delegating the doing.</description>
     </item>
     <item>
       <title>Task Prioritization</title>
-      <link>https://santismm.com/patterns/PAT-014-task-prioritization</link>
-      <guid isPermaLink="false">PAT-014</guid>
+      <link>https://santismm.com/patterns/PAT-007-task-prioritization</link>
+      <guid isPermaLink="false">PAT-007</guid>
       <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
       <description>An orchestration pattern that ranks and schedules competing tasks by a scoring policy over value, urgency, cost, and dependencies, so finite agent capacity is spent on the highest-leverage work first.</description>
     </item>
     <item>
-      <title>Knowledge Validation</title>
-      <link>https://santismm.com/patterns/PAT-015-knowledge-validation</link>
+      <title>Evaluator–Optimizer</title>
+      <link>https://santismm.com/patterns/PAT-008-evaluator-optimizer</link>
+      <guid isPermaLink="false">PAT-008</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A reliability pattern in which a generator produces output and a separate evaluator scores it against criteria, driving iterative optimisation until a quality bar is met.</description>
+    </item>
+    <item>
+      <title>Recovery Strategy</title>
+      <link>https://santismm.com/patterns/PAT-009-recovery-strategy</link>
+      <guid isPermaLink="false">PAT-009</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A reliability pattern that detects when an agent step has failed and applies a graded response — retry, fallback, or compensation — to return the system to a consistent state instead of crashing or corrupting it.</description>
+    </item>
+    <item>
+      <title>Reflection</title>
+      <link>https://santismm.com/patterns/PAT-010-reflection</link>
+      <guid isPermaLink="false">PAT-010</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A reliability pattern in which an agent critiques its own draft output against explicit criteria and revises it across one or more iterations before returning a result.</description>
+    </item>
+    <item>
+      <title>Human Approval Gate</title>
+      <link>https://santismm.com/patterns/PAT-011-human-approval-gate</link>
+      <guid isPermaLink="false">PAT-011</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A safety pattern that gates consequential agent actions behind explicit human sign-off, converting irreversible automation into a reviewable, accountable step before execution.</description>
+    </item>
+    <item>
+      <title>Human Escalation</title>
+      <link>https://santismm.com/patterns/PAT-012-human-escalation</link>
+      <guid isPermaLink="false">PAT-012</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A safety pattern that dynamically hands a task to a human when the agent's confidence is low, risk is high, or it detects it is out of its depth — preserving safe outcomes.</description>
+    </item>
+    <item>
+      <title>Long-Term Memory</title>
+      <link>https://santismm.com/patterns/PAT-013-long-term-memory</link>
+      <guid isPermaLink="false">PAT-013</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A retrieval pattern that gives agents durable, cross-session recall by writing salient facts to external storage and retrieving relevant ones back into context on demand.</description>
+    </item>
+    <item>
+      <title>Context Compression</title>
+      <link>https://santismm.com/patterns/PAT-014-context-compression</link>
+      <guid isPermaLink="false">PAT-014</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A cost-and-performance pattern that compacts conversation history and retrieved context into a smaller, information-dense form so an agent stays within its window without losing what matters.</description>
+    </item>
+    <item>
+      <title>Semantic Caching</title>
+      <link>https://santismm.com/patterns/PAT-015-semantic-caching</link>
       <guid isPermaLink="false">PAT-015</guid>
       <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
-      <description>A governance pattern that verifies facts and their sources against trusted ground truth before an agent acts on or emits them, gating unverifiable claims out of the agent's outputs and actions.</description>
+      <description>A cost-and-performance pattern that caches responses keyed by semantic similarity of requests — embedding match above a threshold — to cut latency and spend, with explicit invalidation and correctness controls.</description>
     </item>
   </channel>
 </rss>

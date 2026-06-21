@@ -15,8 +15,8 @@ source_type:
   - personal_experience
 related:
   - HRN-006
-  - PAT-009
-  - PAT-015
+  - PAT-008
+  - GOV-008
 tags:
   - evaluation
   - llm-as-judge
@@ -75,7 +75,7 @@ flowchart TB
 Three properties make this harder than traditional software testing. First, **non-determinism**: the same input can yield different outputs and even different *paths*, so a single pass/fail assertion is meaningless — you measure rates over runs. Second, **open-endedness**: many correct answers exist, so exact-match scoring fails and you need rubric-based or semantic judgment. Third, **multi-step trajectories**: an agent can reach a right answer via a wrong (unsafe, expensive) path, so evaluating only the final output is insufficient. Evaluation design is the art of turning these properties into measurable signals.
 
 ### Offline evaluation and golden sets
-Offline evaluation runs the agent over a fixed **golden set** — curated inputs paired with expected outputs or acceptance criteria — before anything ships. The golden set is the most valuable asset evaluation produces; it encodes what "good" means for your domain and compounds over time. Build it from real (anonymized) production cases, known failure cases, and edge cases, and *grow it from every incident*: when the agent fails in production, the fix is not just a code change but a new golden case so the failure can never silently return. This is the regression discipline (PAT-015-class knowledge validation) that makes the system improvable.
+Offline evaluation runs the agent over a fixed **golden set** — curated inputs paired with expected outputs or acceptance criteria — before anything ships. The golden set is the most valuable asset evaluation produces; it encodes what "good" means for your domain and compounds over time. Build it from real (anonymized) production cases, known failure cases, and edge cases, and *grow it from every incident*: when the agent fails in production, the fix is not just a code change but a new golden case so the failure can never silently return. This is the regression discipline (the GOV-008 knowledge-validation control) that makes the system improvable.
 
 ### Scorer types — matching the method to the task
 - **Exact / rule-based scorers** for tasks with verifiable outputs (a correct SQL result, a valid JSON schema, a passing unit test). Cheap, deterministic, trustworthy — use them wherever possible.
@@ -126,8 +126,8 @@ Evaluation cost scales with golden-set size × scorer cost × change frequency. 
 
 ## Related Content
 - HRN-006 — Observability for Agentic Systems
-- PAT-009 — (evaluation / judging pattern)
-- PAT-015 — Knowledge Validation
+- PAT-008 — Evaluator–Optimizer pattern.
+- GOV-008 — Knowledge Validation (governance control)
 
 ## References
 - Practitioner literature on LLM evaluation, LLM-as-judge calibration, and golden datasets.

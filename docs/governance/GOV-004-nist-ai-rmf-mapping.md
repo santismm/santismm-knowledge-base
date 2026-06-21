@@ -57,7 +57,7 @@ The NIST AI RMF is a flexible, rights-preserving, outcome-based framework that h
 | MAP | Capabilities, limitations, and impacts mapped | Least-privilege tool scoping; impact assessment |
 | MEASURE | Trustworthiness evaluated and tracked | Eval gates; red-team; drift monitoring (HRN-007, GOV-005) |
 | MEASURE | Mechanisms for tracking identified risks | Logging & traceability; KPI dashboards |
-| MANAGE | Risks prioritized and treated | Human approval; escalation thresholds (PAT-001, GOV-007) |
+| MANAGE | Risks prioritized and treated | Human approval; escalation thresholds (PAT-011, GOV-007) |
 | MANAGE | Incidents and residual risk handled | Incident response; kill switch (GOV-005, GOV-006) |
 
 **How to use it.** Build a **profile** for each agent class (e.g., customer-service agent, internal AI workforce) that selects the RMF subcategories that matter most and prioritizes them by risk tier from GOV-001. The RMF is non-certifiable; pair it with ISO/IEC 42001 (GOV-003) when you need certifiable evidence.

@@ -15,9 +15,9 @@ source_type:
   - personal_experience
 related:
   - ARCH-004
-  - PAT-002
-  - PAT-013
-  - PAT-014
+  - PAT-006
+  - PAT-007
+  - PAT-009
   - HRN-006
   - GOV-007
 tags:
@@ -90,7 +90,7 @@ flowchart TB
 
 **Control flow.** Authority is explicitly bounded: the executor will only act autonomously within a pre-authorized, low-blast-radius set; everything else waits for human approval, and operators can override or reject any proposal. Prioritization continuously reorders the queue as conditions change, and recovery proposals carry confidence and predicted impact so operators decide quickly.
 
-**Patterns composed.** The architecture composes **PAT-002 Supervisor Agent** (the monitoring/triage coordinator), **PAT-013 Recovery Strategy** (mapping incidents to bounded remediations with escalation), and **PAT-014 Task Prioritization** (ranking incidents and operator attention). It is built on the **HRN-006 Observability** harness substrate, which provides the telemetry, tracing, and audit foundations.
+**Patterns composed.** The architecture composes **PAT-006 Supervisor Agent** (the monitoring/triage coordinator), **PAT-009 Recovery Strategy** (mapping incidents to bounded remediations with escalation), and **PAT-007 Task Prioritization** (ranking incidents and operator attention). It is built on the **HRN-006 Observability** harness substrate, which provides the telemetry, tracing, and audit foundations.
 
 **Governance controls.** **GOV-007 Human Oversight Policy** is central: it defines which actions may execute autonomously, which require human approval, the operator override authority, and the audit requirements. Every proposed and executed action — and every human decision — is logged with its triggering telemetry for post-incident review.
 
@@ -136,13 +136,13 @@ Cost drivers are telemetry ingestion and storage (often the largest line item), 
 Ingestion and correlation scale with telemetry volume, not user count, so the observability tier (HRN-006) and the correlation/prioritization stage are the primary scaling axes — both benefit from streaming, sharding by system domain, and sampling. The supervisor can be partitioned per environment to avoid a global bottleneck. State concentrates in the observability store and the incident/action log; the planner and executor are comparatively light. Operator capacity, not compute, is usually the binding constraint, which is exactly why prioritization matters.
 
 ## Related Content
-- Patterns: PAT-002 Supervisor Agent, PAT-013 Recovery Strategy, PAT-014 Task Prioritization.
+- Patterns: PAT-006 Supervisor Agent, PAT-009 Recovery Strategy, PAT-007 Task Prioritization.
 - Harness: HRN-006 Observability.
 - Governance: GOV-007 Human Oversight Policy.
 - Related architecture: ARCH-004 AI Workforce (the fleets this center oversees).
 
 ## References
-- Internal pattern library: PAT-002, PAT-013, PAT-014.
+- Internal pattern library: PAT-006, PAT-007, PAT-009.
 - Harness: HRN-006 Observability.
 - Governance: GOV-007.
 - Industry practice on AIOps and human-in-command operations centers (industry observation).

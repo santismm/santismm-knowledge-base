@@ -1,11 +1,11 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "@id": "https://santismm.com/patterns/PAT-014-task-prioritization",
-  "headline": "Task Prioritization",
-  "name": "Task Prioritization",
-  "description": "An orchestration pattern that ranks and schedules competing tasks by a scoring policy over value, urgency, cost, and dependencies, so finite agent capacity is spent on the highest-leverage work first.",
-  "url": "https://santismm.com/patterns/PAT-014-task-prioritization",
+  "@id": "https://santismm.com/patterns/PAT-014-context-compression",
+  "headline": "Context Compression",
+  "name": "Context Compression",
+  "description": "A cost-and-performance pattern that compacts conversation history and retrieved context into a smaller, information-dense form so an agent stays within its window without losing what matters.",
+  "url": "https://santismm.com/patterns/PAT-014-context-compression",
   "identifier": "PAT-014",
   "author": {
     "@type": "Person",
@@ -18,11 +18,11 @@
   "dateCreated": "2026-06-21",
   "dateModified": "2026-06-21",
   "keywords": [
-    "orchestration",
-    "prioritization",
-    "scheduling",
-    "queue",
-    "resource-allocation"
+    "memory",
+    "compression",
+    "summarization",
+    "context-window",
+    "efficiency"
   ],
   "about": "Patterns",
   "inLanguage": "en",

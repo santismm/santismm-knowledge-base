@@ -1,20 +1,20 @@
 ---
-id: PAT-008
+id: PAT-012
 title: Human Escalation
 domain: Patterns
-category: Governance
+category: Safety & oversight
 status: Draft
 author: Santiago Santa María
 created: 2026-06-21
 updated: 2026-06-21
-summary: A governance pattern that dynamically hands a task to a human when the agent's confidence is low, risk is high, or it detects it is out of its depth — preserving safe outcomes.
+summary: A safety pattern that dynamically hands a task to a human when the agent's confidence is low, risk is high, or it detects it is out of its depth — preserving safe outcomes.
 evidence_level: theoretical
 confidence_level: medium
 source_type:
   - personal_experience
   - industry_observation
 related:
-  - PAT-001
+  - PAT-011
   - GOV-007
   - ARCH-001
 tags:
@@ -38,7 +38,7 @@ Human Escalation is the dynamic counterpart to a static approval gate: instead o
 - **Re-entry:** How control returns to the agent (or not) after the human acts.
 
 ## Definition
-Human Escalation is a governance pattern in which an autonomous agent continuously evaluates confidence and risk signals during execution and, when a configured threshold is crossed, transfers the task to a human — supplying enough context for a fast takeover and applying a safe default if escalation cannot be served.
+Human Escalation is a safety pattern in which an autonomous agent continuously evaluates confidence and risk signals during execution and, when a configured threshold is crossed, transfers the task to a human — supplying enough context for a fast takeover and applying a safe default if escalation cannot be served.
 
 ## Architecture Diagram
 ```mermaid
@@ -67,7 +67,7 @@ flowchart TD
 
 **Participants.** The *agent*, a *trigger/confidence estimator*, a *router* (to person, role, or queue), the *human*, a *fallback policy*, and an *audit log*.
 
-**Trade-offs.** Good escalation dramatically improves safety and trust with modest human cost — but only if confidence is calibrated. Miscalibration is the central risk. Escalation also adds latency on escalated cases and requires a staffed human queue. Distinct from Human Approval (PAT-001): approval gates *known-consequential* actions statically; escalation defers *uncertain or risky* situations dynamically. They compose — escalation can route into an approval chain.
+**Trade-offs.** Good escalation dramatically improves safety and trust with modest human cost — but only if confidence is calibrated. Miscalibration is the central risk. Escalation also adds latency on escalated cases and requires a staffed human queue. Distinct from the Human Approval Gate (PAT-011): approval gates *known-consequential* actions statically; escalation defers *uncertain or risky* situations dynamically. They compose — escalation can route into an approval chain.
 
 **When to use:** customer-facing agents (ARCH-001), high-variance domains, regulated decisions, and any system where a wrong autonomous answer is costly. **When not to use:** low-stakes tasks where a wrong answer is cheap and human time is the scarce resource.
 
@@ -83,7 +83,6 @@ flowchart TD
 - **Results:** Representative outcomes show most tickets handled autonomously while genuinely hard cases reached humans, with customer-satisfaction protected by escalating *before* the agent gave a wrong confident answer.
 
 ## Observed Failure Modes
-### Observed Failure Modes
 - **Overconfidence:** The agent doesn't escalate cases it should, giving confident wrong answers — the most dangerous mode.
 - **Escalation flood:** Miscalibration low-balls confidence; everything escalates and humans are overwhelmed.
 - **Thin handoff:** The human receives no context and must restart from scratch, erasing the agent's value.
@@ -109,7 +108,7 @@ Two cost layers: cheap runtime signal evaluation (confidence, risk, counters) an
 Escalation scales with traffic, but the *human* load scales with the escalation rate — so the staffed queue, not the agent, is the capacity constraint. As the agent improves and edge cases convert into automation or rules, the escalation rate should trend down, improving the human-leverage ratio over time. Routing and queueing scale horizontally; calibration quality is the per-decision quality lever.
 
 ## Related Content
-- **PAT-001 Human Approval** — the static-gate sibling; escalation can route into an approval flow.
+- **PAT-011 Human Approval Gate** — the static-gate sibling; escalation can route into an approval flow.
 - **GOV-007 Human Oversight Policy** — the policy defining when human oversight is mandatory.
 - **ARCH-001 Customer Service Agent** — a reference architecture built around escalation.
 
@@ -118,7 +117,7 @@ Escalation scales with traffic, but the *human* load scales with the escalation 
 - Industry practice on confidence-based deferral and human handoff in agentic systems.
 
 ## FAQs
-**Q:** How is escalation different from approval (PAT-001)?
+**Q:** How is escalation different from approval (PAT-011)?
 **A:** Approval statically gates known-consequential actions; escalation dynamically defers uncertain or risky situations based on runtime signals. They compose.
 
 **Q:** What if confidence scores are unreliable?

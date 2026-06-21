@@ -16,8 +16,8 @@ source_type:
 related:
   - HRN-003
   - HRN-009
+  - PAT-006
   - PAT-002
-  - PAT-005
 tags:
   - orchestration
   - multi-agent
@@ -35,8 +35,8 @@ Orchestration is the engine room of the harness: the layer that decides *who act
 ## Key Concepts
 
 - **Topology:** the arrangement of agents — single, pipeline, supervisor/worker, or network.
-- **Supervisor / orchestrator agent:** an agent that plans and delegates to workers (see PAT-002).
-- **Worker agent:** a specialized agent that executes a delegated sub-task (see PAT-005).
+- **Supervisor / orchestrator agent:** an agent that plans and delegates to workers (see PAT-006).
+- **Worker agent:** a specialized agent that executes a delegated sub-task (see PAT-002).
 - **Routing:** selecting the next agent, tool, or branch based on state.
 - **State machine:** an explicit graph of states and transitions governing execution.
 - **Durable execution:** workflow semantics where progress is checkpointed and resumable.
@@ -67,13 +67,13 @@ flowchart TD
 
 ## Detailed Explanation
 
-**Topology selection** is the first and most consequential decision. A *single agent* with tools is the correct default for most tasks: it is cheapest, easiest to observe, and has the fewest coordination failure modes. Reach for multi-agent only when the task genuinely benefits — when sub-tasks need *different* tool permissions, *different* context windows, or *parallel* independent execution. The common topologies are: **pipeline** (fixed sequence of stages), **supervisor/worker** (PAT-002 + PAT-005: a planner delegates to specialists and aggregates), and **network/peer** (agents hand off freely). Coordination cost rises sharply with topology freedom; peer networks are powerful but hardest to make reliable, govern, and debug.
+**Topology selection** is the first and most consequential decision. A *single agent* with tools is the correct default for most tasks: it is cheapest, easiest to observe, and has the fewest coordination failure modes. Reach for multi-agent only when the task genuinely benefits — when sub-tasks need *different* tool permissions, *different* context windows, or *parallel* independent execution. The common topologies are: **pipeline** (fixed sequence of stages), **supervisor/worker** (PAT-006 + PAT-002: a supervisor delegates to specialists and aggregates), and **network/peer** (agents hand off freely). Coordination cost rises sharply with topology freedom; peer networks are powerful but hardest to make reliable, govern, and debug.
 
 **Routing** is how control moves through the system. Routing can be *model-driven* (the supervisor chooses the next worker via tool-calling), *rule-driven* (deterministic transitions in a state machine), or *hybrid*. Deterministic routing is preferred wherever the path is known, because it is governable and testable; model-driven routing is reserved for genuinely open-ended branching. Encoding the workflow as an explicit **state machine** — states, allowed transitions, and guards — is the single highest-leverage reliability technique in orchestration: it bounds the space of behaviors, makes the system inspectable, and lets governance (HRN-008) attach controls to transitions.
 
 **Durability** is the property that separates a demo from a production system. Agentic workflows are long-running (seconds to hours), call flaky external tools, and may crash mid-flight. A durable execution engine checkpoints progress after each step so that on failure the workflow *resumes* from the last completed step rather than restarting. This demands careful effect semantics: tool calls with side effects must be **idempotent** or guarded by dedup keys so a resume does not double-charge a card or re-send an email. The hard cases are the *non-idempotent external effects*; the harness handles them with the saga pattern — record intent, execute, confirm, and provide compensating actions for partial failure.
 
-**State and context management** across agents is where multi-agent systems leak reliability. Each handoff (PAT-005) must transfer *exactly* the context the worker needs — too little and it fails, too much and it is expensive and prone to distraction. Shared state belongs in a durable store with clear ownership, not in a free-floating shared context window. Aggregation of worker outputs needs an explicit reducer with conflict resolution, because parallel workers will produce overlapping or contradictory results.
+**State and context management** across agents is where multi-agent systems leak reliability. Each handoff (PAT-002) must transfer *exactly* the context the worker needs — too little and it fails, too much and it is expensive and prone to distraction. Shared state belongs in a durable store with clear ownership, not in a free-floating shared context window. Aggregation of worker outputs needs an explicit reducer with conflict resolution, because parallel workers will produce overlapping or contradictory results.
 
 Finally, orchestration owns **concurrency and failure isolation**. Parallel branches (exposed by the DAG plan from HRN-009) improve latency but require backpressure, rate-limit coordination across shared tools, and bulkheading so one failing worker cannot exhaust the budget or block siblings. Timeouts, circuit breakers, and per-worker budgets are orchestration concerns, not application concerns.
 
@@ -128,8 +128,8 @@ Single-agent throughput scales horizontally and statelessly. Supervisor/worker s
 
 - HRN-003 — Orchestration's place in the harness taxonomy.
 - HRN-009 — The plan that orchestration executes.
-- PAT-002 — Supervisor Agent pattern.
-- PAT-005 — Multi-Agent Delegation pattern.
+- PAT-006 — Supervisor Agent pattern.
+- PAT-002 — Orchestrator–Workers pattern (dynamic decomposition + delegation; tool selection/arbitration is PAT-005 Routing).
 
 ## References
 

@@ -1,11 +1,11 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "@id": "https://santismm.com/patterns/PAT-006-context-compression",
-  "headline": "Context Compression",
-  "name": "Context Compression",
-  "description": "A memory pattern that compacts conversation history and retrieved context into a smaller, information-dense form so an agent stays within its window without losing what matters.",
-  "url": "https://santismm.com/patterns/PAT-006-context-compression",
+  "@id": "https://santismm.com/patterns/PAT-006-supervisor-agent",
+  "headline": "Supervisor Agent",
+  "name": "Supervisor Agent",
+  "description": "An orchestration pattern in which a single supervising agent plans, routes, and monitors the work of specialised worker agents, owning the goal while delegating the doing.",
+  "url": "https://santismm.com/patterns/PAT-006-supervisor-agent",
   "identifier": "PAT-006",
   "author": {
     "@type": "Person",
@@ -18,11 +18,11 @@
   "dateCreated": "2026-06-21",
   "dateModified": "2026-06-21",
   "keywords": [
-    "memory",
-    "compression",
-    "summarization",
-    "context-window",
-    "efficiency"
+    "orchestration",
+    "supervisor",
+    "multi-agent",
+    "routing",
+    "coordination"
   ],
   "about": "Patterns",
   "inLanguage": "en",

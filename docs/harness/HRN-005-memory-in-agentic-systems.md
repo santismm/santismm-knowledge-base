@@ -15,8 +15,8 @@ source_type:
   - personal_experience
 related:
   - HRN-003
-  - PAT-004
-  - PAT-006
+  - PAT-013
+  - PAT-014
 tags:
   - memory
   - context-window
@@ -78,7 +78,7 @@ The single most important fact about memory is that the context window is *finit
 - **Long-term memory** persists across tasks and sessions: semantic stores (often vector-indexed for similarity retrieval), structured profiles and facts (key-value or relational), and episodic records of past task outcomes the agent can learn from. Long-term memory is what lets an agent be *consistent* across sessions and *improve* over time.
 
 ### Retrieval — choosing what to surface
-Retrieval selects relevant items from long-term (and sometimes short-term) memory to inject into working memory. The dominant approach is semantic similarity over embeddings, frequently augmented with keyword/lexical search (hybrid retrieval) and re-ranking. Retrieval quality dominates downstream answer quality: irrelevant or missing context cannot be fixed by a better prompt. Common refinements include query rewriting, metadata filtering, and recency/authority weighting. Patterns such as PAT-006 (knowledge retrieval) formalize these choices.
+Retrieval selects relevant items from long-term (and sometimes short-term) memory to inject into working memory. The dominant approach is semantic similarity over embeddings, frequently augmented with keyword/lexical search (hybrid retrieval) and re-ranking. Retrieval quality dominates downstream answer quality: irrelevant or missing context cannot be fixed by a better prompt. Common refinements include query rewriting, metadata filtering, and recency/authority weighting. Patterns such as PAT-014 (context compression) and PAT-013 (long-term memory) formalize these choices.
 
 ### Compression — fitting more into the budget
 When short-term memory outgrows the budget, the harness compresses it. Techniques range from simple truncation (drop oldest turns), to rolling summarization (replace old turns with a running summary), to hierarchical/semantic compression (summarize at multiple granularities and keep pointers to detail). Compression is lossy by definition, so the engineering question is *what is safe to lose* — and that is task-specific. A coding agent must keep exact identifiers; a support agent can summarize chit-chat aggressively.
@@ -126,8 +126,8 @@ Memory scales along two axes: session length (drives short-term memory and compr
 
 ## Related Content
 - HRN-003 — The Harness Taxonomy
-- PAT-004 — (memory / context pattern)
-- PAT-006 — (knowledge retrieval pattern)
+- PAT-013 — Long-Term Memory pattern.
+- PAT-014 — Context Compression pattern.
 
 ## References
 - Research on context-length effects in LLMs ("lost in the middle").

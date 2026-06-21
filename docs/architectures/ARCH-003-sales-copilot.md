@@ -15,9 +15,9 @@ source_type:
   - personal_experience
 related:
   - ARCH-004
+  - PAT-005
   - PAT-007
-  - PAT-009
-  - PAT-014
+  - PAT-008
   - GOV-001
 tags:
   - reference-architecture
@@ -91,7 +91,7 @@ flowchart TB
 
 **Control flow.** Writes are strictly post-approval. The arbiter enforces which CRM objects the agent may touch and validates arguments. Self-evaluation can loop the draft generator until quality and compliance thresholds are met or it flags the draft for mandatory human revision. Prioritization is advisory — it orders, but never auto-executes.
 
-**Patterns composed.** The architecture composes **PAT-007 Tool Arbitration** (governed CRM/enrichment/calendar access), **PAT-009 Self Evaluation** (draft and recommendation quality gating), and **PAT-014 Task Prioritization** (ranking the rep's action queue). Read-context grounding and write-back-on-approval are core to its safety posture.
+**Patterns composed.** The architecture composes **PAT-005 Routing** (governed CRM/enrichment/calendar tool access), **PAT-008 Evaluator–Optimizer** (draft and recommendation quality gating), and **PAT-007 Task Prioritization** (ranking the rep's action queue). Read-context grounding and write-back-on-approval are core to its safety posture.
 
 **Governance controls.** **GOV-001 Enterprise AI Governance Framework** applies: data-use boundaries on customer PII and CRM data, model-output review for accuracy and compliant claims, communication-compliance checks (no unverified commitments, regulated-language handling), and full audit logging of recommendations, drafts, and writes. The human-approval requirement for outbound communication is a framework control, not an optional setting.
 
@@ -136,12 +136,12 @@ Cost drivers are LLM tokens for drafting and self-evaluation (the critique pass 
 The system scales per rep and per account; orchestrator workers are stateless and scale horizontally. The shared constraints are CRM API rate limits and enrichment-vendor quotas, which favor batching and caching. NBA scoring can run as a scheduled batch for the whole book plus on-demand recompute, smoothing load. State lives mainly in the CRM (system of record) and short-lived session context, keeping the copilot tier light.
 
 ## Related Content
-- Patterns: PAT-007 Tool Arbitration, PAT-009 Self Evaluation, PAT-014 Task Prioritization.
+- Patterns: PAT-005 Routing, PAT-008 Evaluator–Optimizer, PAT-007 Task Prioritization.
 - Governance: GOV-001 Enterprise AI Governance Framework.
 - Related architecture: ARCH-004 AI Workforce (back-office automation; shares governed tool-use posture).
 
 ## References
-- Internal pattern library: PAT-007, PAT-009, PAT-014.
+- Internal pattern library: PAT-005, PAT-007, PAT-008.
 - Governance: GOV-001.
 - Industry practice on sales copilots and next-best-action systems (industry observation).
 

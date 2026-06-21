@@ -1,5 +1,5 @@
 ---
-id: PAT-014
+id: PAT-007
 title: Task Prioritization
 domain: Patterns
 category: Orchestration
@@ -14,8 +14,8 @@ source_type:
   - personal_experience
   - industry_observation
 related:
-  - PAT-005
-  - PAT-010
+  - PAT-002
+  - PAT-001
 tags:
   - orchestration
   - prioritization
@@ -59,7 +59,7 @@ flowchart TD
 ## Detailed Explanation
 **Forces.** Agent capacity is finite and often costly (model tokens, rate limits, human-in-the-loop slots). When ready work exceeds capacity, *order matters*: running a low-value task ahead of an urgent, high-value one wastes the scarcest resource. Naive FIFO ignores value and deadlines; pure greedy-by-value starves everything else.
 
-**Structure.** Tasks become eligible only when *ready* (dependencies satisfied — often emitted by PAT-010 Goal Decomposition). A *scoring policy* combines **value**, **urgency / deadline**, **cost**, and **risk** into a *priority score*. A *scheduler* pulls the top-scored ready tasks onto available capacity. *Aging* boosts long-waiting tasks to prevent **starvation**. *Preemption* — optional and costly — can pause a running task for a sufficiently higher-priority arrival.
+**Structure.** Tasks become eligible only when *ready* (dependencies satisfied — often emitted by PAT-001 Goal Decomposition). A *scoring policy* combines **value**, **urgency / deadline**, **cost**, and **risk** into a *priority score*. A *scheduler* pulls the top-scored ready tasks onto available capacity. *Aging* boosts long-waiting tasks to prevent **starvation**. *Preemption* — optional and costly — can pause a running task for a sufficiently higher-priority arrival.
 
 **Participants.** *Scorer* (policy), *priority queue*, *scheduler*, *capacity provider* (the agent pool), and an *aging / fairness controller*.
 
@@ -104,8 +104,8 @@ The scheduler itself is cheap — scoring and queue operations are negligible ag
 The priority queue scales well — insertion and selection are near-logarithmic — so the bottleneck is capacity, not scheduling. As load grows, prioritisation becomes *more* valuable: under heavier contention the gap between good and arbitrary ordering widens. Distributing the queue (sharding by priority band or domain) preserves low scheduling latency at scale. Fairness and aging must scale too, or the long tail starves harder as volume rises.
 
 ## Related Content
-- **PAT-010 Goal Decomposition** — emits the ready subtasks that prioritisation orders.
-- **PAT-005 Multi-Agent Delegation** — the capacity pool the scheduler dispatches onto.
+- **PAT-001 Goal Decomposition** — emits the ready subtasks that prioritisation orders.
+- **PAT-002 Orchestrator–Workers** — the capacity pool the scheduler dispatches onto.
 
 ## References
 - Internal pattern catalogue, Santismm Knowledge Platform.

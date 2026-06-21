@@ -1,5 +1,5 @@
 ---
-id: PAT-013
+id: PAT-009
 title: Recovery Strategy
 domain: Patterns
 category: Reliability
@@ -14,7 +14,7 @@ source_type:
   - personal_experience
   - industry_observation
 related:
-  - PAT-002
+  - PAT-006
   - HRN-010
 tags:
   - reliability
@@ -62,7 +62,7 @@ flowchart TD
 
 **Structure.** *Detection* flags the failure. *Classification* sorts it: **transient** (retry with backoff and idempotency), **persistent** (retry won't help — take a **fallback** path or return a degraded result), or **partial** (side effects already happened — **compensate** by reversing them, Saga-style). Each response is *bounded*: retries have a budget, fallbacks have a floor, compensation has a defined undo. If recovery itself fails, the system aborts *safely* or escalates.
 
-**Participants.** *Executor*, *failure detector*, *classifier*, *retry/backoff controller*, *fallback provider*, *compensator* (undo logic), and an *escalation handler* (often a supervisor, PAT-002).
+**Participants.** *Executor*, *failure detector*, *classifier*, *retry/backoff controller*, *fallback provider*, *compensator* (undo logic), and an *escalation handler* (often a supervisor, PAT-006).
 
 **Trade-offs.** Recovery adds complexity and demands idempotency and compensation logic that is real engineering, not prompt text. Naive retries amplify load and can duplicate side effects; unbounded retries cause storms. Fallbacks trade quality for availability. Compensation requires that every side-effecting step have a defined inverse, which not all do. The pattern is essential where actions have side effects; it is overkill for pure, read-only, repeatable calls where a simple retry suffices.
 
@@ -105,7 +105,7 @@ Recovery cost is the extra work of retries, fallbacks, and compensations — inc
 Recovery overhead tracks the dependency failure rate, so the strategy must degrade gracefully under correlated outages — backoff, jitter, and circuit-breaking prevent a fleet-wide retry storm from converting a partial outage into a total one. It parallelises per-step, but the global concern is *aggregate* retry load: as traffic grows, uncoordinated recovery can self-amplify, making rate limiting and circuit breakers fleet-level necessities rather than per-task niceties.
 
 ## Related Content
-- **PAT-002 Supervisor Agent** — receives escalations when recovery is exhausted.
+- **PAT-006 Supervisor Agent** — receives escalations when recovery is exhausted.
 - **HRN-010 Orchestration** — the harness layer that coordinates retries, fallbacks, and compensation.
 
 ## References

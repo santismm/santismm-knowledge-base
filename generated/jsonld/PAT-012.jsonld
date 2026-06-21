@@ -1,11 +1,11 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "@id": "https://santismm.com/patterns/PAT-012-approval-chain",
-  "headline": "Approval Chain",
-  "name": "Approval Chain",
-  "description": "A governance pattern in which an agent action requires sequential or parallel sign-off from multiple parties, each gating the next, before the action is allowed to execute.",
-  "url": "https://santismm.com/patterns/PAT-012-approval-chain",
+  "@id": "https://santismm.com/patterns/PAT-012-human-escalation",
+  "headline": "Human Escalation",
+  "name": "Human Escalation",
+  "description": "A safety pattern that dynamically hands a task to a human when the agent's confidence is low, risk is high, or it detects it is out of its depth — preserving safe outcomes.",
+  "url": "https://santismm.com/patterns/PAT-012-human-escalation",
   "identifier": "PAT-012",
   "author": {
     "@type": "Person",
@@ -19,10 +19,10 @@
   "dateModified": "2026-06-21",
   "keywords": [
     "governance",
-    "approval",
-    "workflow",
-    "sign-off",
-    "segregation-of-duties"
+    "escalation",
+    "human-in-the-loop",
+    "confidence",
+    "fallback"
   ],
   "about": "Patterns",
   "inLanguage": "en",

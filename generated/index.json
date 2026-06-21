@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-06-21T06:08:59.212500+00:00",
-  "count": 41,
+  "generated_at": "2026-06-21T12:15:18.703504+00:00",
+  "count": 42,
   "documents": [
     {
       "id": "ARCH-001",
@@ -26,10 +26,10 @@
       "url": "/architectures/ARCH-001-customer-service-agent",
       "related": [
         "ARCH-002",
-        "PAT-001",
-        "PAT-004",
-        "PAT-007",
-        "PAT-008",
+        "PAT-005",
+        "PAT-011",
+        "PAT-012",
+        "PAT-013",
         "GOV-005",
         "GOV-007"
       ]
@@ -58,9 +58,9 @@
       "url": "/architectures/ARCH-002-enterprise-knowledge-assistant",
       "related": [
         "ARCH-001",
-        "PAT-004",
-        "PAT-006",
-        "PAT-015",
+        "PAT-013",
+        "PAT-014",
+        "GOV-008",
         "HRN-005",
         "GOV-005"
       ]
@@ -89,9 +89,9 @@
       "url": "/architectures/ARCH-003-sales-copilot",
       "related": [
         "ARCH-004",
+        "PAT-005",
         "PAT-007",
-        "PAT-009",
-        "PAT-014",
+        "PAT-008",
         "GOV-001"
       ]
     },
@@ -121,9 +121,8 @@
         "ARCH-003",
         "ARCH-005",
         "PAT-002",
-        "PAT-005",
-        "PAT-011",
-        "PAT-013",
+        "PAT-006",
+        "PAT-009",
         "GOV-001",
         "GOV-007"
       ]
@@ -152,9 +151,9 @@
       "url": "/architectures/ARCH-005-operations-center",
       "related": [
         "ARCH-004",
-        "PAT-002",
-        "PAT-013",
-        "PAT-014",
+        "PAT-006",
+        "PAT-007",
+        "PAT-009",
         "HRN-006",
         "GOV-007"
       ]
@@ -289,7 +288,7 @@
       "url": "/governance/GOV-005-agent-governance-controls-checklist",
       "related": [
         "GOV-001",
-        "PAT-001",
+        "PAT-011",
         "HRN-011"
       ]
     },
@@ -342,8 +341,35 @@
       "url": "/governance/GOV-007-human-oversight-and-accountability-policy",
       "related": [
         "GOV-001",
-        "PAT-001",
-        "PAT-008"
+        "PAT-011",
+        "PAT-012"
+      ]
+    },
+    {
+      "id": "GOV-008",
+      "title": "Knowledge Validation",
+      "domain": "Governance",
+      "category": "Control",
+      "status": "Draft",
+      "summary": "A governance control that verifies factual claims and their sources against trusted ground truth before an agent acts on or emits them, gating unverifiable claims out of the agent's outputs and actions.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "industry_observation"
+      ],
+      "tags": [
+        "governance",
+        "knowledge-validation",
+        "grounding",
+        "verification"
+      ],
+      "path": "docs/governance/GOV-008-knowledge-validation.md",
+      "url": "/governance/GOV-008-knowledge-validation",
+      "related": [
+        "GOV-001",
+        "HRN-007",
+        "PAT-008",
+        "ARCH-002"
       ]
     },
     {
@@ -481,8 +507,8 @@
       "url": "/harness/HRN-005-memory-in-agentic-systems",
       "related": [
         "HRN-003",
-        "PAT-004",
-        "PAT-006"
+        "PAT-013",
+        "PAT-014"
       ]
     },
     {
@@ -536,8 +562,8 @@
       "url": "/harness/HRN-007-evaluation-of-agentic-systems",
       "related": [
         "HRN-006",
-        "PAT-009",
-        "PAT-015"
+        "PAT-008",
+        "GOV-008"
       ]
     },
     {
@@ -565,7 +591,7 @@
       "related": [
         "HRN-003",
         "GOV-001",
-        "PAT-001"
+        "PAT-011"
       ]
     },
     {
@@ -593,7 +619,7 @@
       "related": [
         "HRN-003",
         "HRN-010",
-        "PAT-010"
+        "PAT-001"
       ]
     },
     {
@@ -621,8 +647,8 @@
       "related": [
         "HRN-003",
         "HRN-009",
-        "PAT-002",
-        "PAT-005"
+        "PAT-006",
+        "PAT-002"
       ]
     },
     {
@@ -651,7 +677,7 @@
       "related": [
         "HRN-003",
         "GOV-001",
-        "PAT-007"
+        "PAT-005"
       ]
     },
     {
@@ -732,255 +758,6 @@
     },
     {
       "id": "PAT-001",
-      "title": "Human Approval",
-      "domain": "Patterns",
-      "category": "Governance",
-      "status": "Draft",
-      "summary": "A governance pattern that gates consequential agent actions behind explicit human sign-off, converting irreversible automation into a reviewable, accountable step before execution.",
-      "evidence_level": "theoretical",
-      "confidence_level": "medium",
-      "source_type": [
-        "personal_experience",
-        "industry_observation"
-      ],
-      "tags": [
-        "human-in-the-loop",
-        "governance",
-        "approval",
-        "safety",
-        "control-plane"
-      ],
-      "path": "docs/patterns/PAT-001-human-approval.md",
-      "url": "/patterns/PAT-001-human-approval",
-      "related": [
-        "PAT-008",
-        "PAT-012",
-        "GOV-001",
-        "HRN-008"
-      ]
-    },
-    {
-      "id": "PAT-002",
-      "title": "Supervisor Agent",
-      "domain": "Patterns",
-      "category": "Orchestration",
-      "status": "Draft",
-      "summary": "An orchestration pattern in which a single supervising agent plans, routes, and monitors the work of specialised worker agents, owning the goal while delegating the doing.",
-      "evidence_level": "theoretical",
-      "confidence_level": "medium",
-      "source_type": [
-        "personal_experience",
-        "industry_observation"
-      ],
-      "tags": [
-        "orchestration",
-        "supervisor",
-        "multi-agent",
-        "routing",
-        "coordination"
-      ],
-      "path": "docs/patterns/PAT-002-supervisor-agent.md",
-      "url": "/patterns/PAT-002-supervisor-agent",
-      "related": [
-        "PAT-005",
-        "HRN-010",
-        "PAT-013"
-      ]
-    },
-    {
-      "id": "PAT-003",
-      "title": "Reflection Loop",
-      "domain": "Patterns",
-      "category": "Reliability",
-      "status": "Draft",
-      "summary": "A reliability pattern in which an agent critiques its own draft output against explicit criteria and revises it across one or more iterations before returning a result.",
-      "evidence_level": "theoretical",
-      "confidence_level": "medium",
-      "source_type": [
-        "personal_experience",
-        "industry_observation"
-      ],
-      "tags": [
-        "reliability",
-        "reflection",
-        "self-critique",
-        "revision",
-        "quality"
-      ],
-      "path": "docs/patterns/PAT-003-reflection-loop.md",
-      "url": "/patterns/PAT-003-reflection-loop",
-      "related": [
-        "PAT-009",
-        "HRN-007"
-      ]
-    },
-    {
-      "id": "PAT-004",
-      "title": "Long-Term Memory",
-      "domain": "Patterns",
-      "category": "Memory",
-      "status": "Draft",
-      "summary": "A memory pattern that gives agents durable, cross-session recall by writing salient facts to external storage and retrieving relevant ones back into context on demand.",
-      "evidence_level": "theoretical",
-      "confidence_level": "medium",
-      "source_type": [
-        "personal_experience",
-        "industry_observation"
-      ],
-      "tags": [
-        "memory",
-        "retrieval",
-        "persistence",
-        "personalization",
-        "rag"
-      ],
-      "path": "docs/patterns/PAT-004-long-term-memory.md",
-      "url": "/patterns/PAT-004-long-term-memory",
-      "related": [
-        "PAT-006",
-        "HRN-005"
-      ]
-    },
-    {
-      "id": "PAT-005",
-      "title": "Multi-Agent Delegation",
-      "domain": "Patterns",
-      "category": "Orchestration",
-      "status": "Draft",
-      "summary": "An orchestration pattern for decomposing a goal into scoped sub-tasks and delegating each to the most suitable agent, then composing the results into a unified outcome.",
-      "evidence_level": "theoretical",
-      "confidence_level": "medium",
-      "source_type": [
-        "personal_experience",
-        "industry_observation"
-      ],
-      "tags": [
-        "orchestration",
-        "delegation",
-        "multi-agent",
-        "decomposition",
-        "handoff"
-      ],
-      "path": "docs/patterns/PAT-005-multi-agent-delegation.md",
-      "url": "/patterns/PAT-005-multi-agent-delegation",
-      "related": [
-        "PAT-002",
-        "PAT-010",
-        "HRN-010"
-      ]
-    },
-    {
-      "id": "PAT-006",
-      "title": "Context Compression",
-      "domain": "Patterns",
-      "category": "Memory",
-      "status": "Draft",
-      "summary": "A memory pattern that compacts conversation history and retrieved context into a smaller, information-dense form so an agent stays within its window without losing what matters.",
-      "evidence_level": "theoretical",
-      "confidence_level": "medium",
-      "source_type": [
-        "personal_experience",
-        "industry_observation"
-      ],
-      "tags": [
-        "memory",
-        "compression",
-        "summarization",
-        "context-window",
-        "efficiency"
-      ],
-      "path": "docs/patterns/PAT-006-context-compression.md",
-      "url": "/patterns/PAT-006-context-compression",
-      "related": [
-        "PAT-004",
-        "HRN-005"
-      ]
-    },
-    {
-      "id": "PAT-007",
-      "title": "Tool Arbitration",
-      "domain": "Patterns",
-      "category": "Orchestration",
-      "status": "Draft",
-      "summary": "An orchestration pattern for safely selecting, ordering, and guarding tool calls when an agent has many tools, balancing capability against risk, cost, and correctness.",
-      "evidence_level": "theoretical",
-      "confidence_level": "medium",
-      "source_type": [
-        "personal_experience",
-        "industry_observation"
-      ],
-      "tags": [
-        "orchestration",
-        "tools",
-        "arbitration",
-        "security",
-        "routing"
-      ],
-      "path": "docs/patterns/PAT-007-tool-arbitration.md",
-      "url": "/patterns/PAT-007-tool-arbitration",
-      "related": [
-        "HRN-011",
-        "PAT-002"
-      ]
-    },
-    {
-      "id": "PAT-008",
-      "title": "Human Escalation",
-      "domain": "Patterns",
-      "category": "Governance",
-      "status": "Draft",
-      "summary": "A governance pattern that dynamically hands a task to a human when the agent's confidence is low, risk is high, or it detects it is out of its depth — preserving safe outcomes.",
-      "evidence_level": "theoretical",
-      "confidence_level": "medium",
-      "source_type": [
-        "personal_experience",
-        "industry_observation"
-      ],
-      "tags": [
-        "governance",
-        "escalation",
-        "human-in-the-loop",
-        "confidence",
-        "fallback"
-      ],
-      "path": "docs/patterns/PAT-008-human-escalation.md",
-      "url": "/patterns/PAT-008-human-escalation",
-      "related": [
-        "PAT-001",
-        "GOV-007",
-        "ARCH-001"
-      ]
-    },
-    {
-      "id": "PAT-009",
-      "title": "Self Evaluation",
-      "domain": "Patterns",
-      "category": "Reliability",
-      "status": "Draft",
-      "summary": "A reliability pattern in which an agent scores its own output against an explicit rubric or criteria set, emitting a quality signal that gates acceptance, triggers revision, or routes to a human.",
-      "evidence_level": "theoretical",
-      "confidence_level": "medium",
-      "source_type": [
-        "personal_experience",
-        "industry_observation"
-      ],
-      "tags": [
-        "reliability",
-        "self-evaluation",
-        "rubric",
-        "scoring",
-        "quality-gate"
-      ],
-      "path": "docs/patterns/PAT-009-self-evaluation.md",
-      "url": "/patterns/PAT-009-self-evaluation",
-      "related": [
-        "PAT-003",
-        "HRN-007",
-        "PAT-015"
-      ]
-    },
-    {
-      "id": "PAT-010",
       "title": "Goal Decomposition",
       "domain": "Patterns",
       "category": "Orchestration",
@@ -999,20 +776,20 @@
         "subtasks",
         "dependencies"
       ],
-      "path": "docs/patterns/PAT-010-goal-decomposition.md",
-      "url": "/patterns/PAT-010-goal-decomposition",
+      "path": "docs/patterns/PAT-001-goal-decomposition.md",
+      "url": "/patterns/PAT-001-goal-decomposition",
       "related": [
-        "PAT-005",
+        "PAT-002",
         "HRN-009"
       ]
     },
     {
-      "id": "PAT-011",
-      "title": "Agent Registry",
+      "id": "PAT-002",
+      "title": "Orchestrator–Workers",
       "domain": "Patterns",
       "category": "Orchestration",
       "status": "Draft",
-      "summary": "An orchestration pattern providing a discoverable, authoritative catalog of agents and their capabilities, so orchestrators can find and bind to the right agent at runtime instead of hardcoding references.",
+      "summary": "An orchestration pattern in which a central orchestrator decomposes a task at runtime, delegates subtasks to worker agents or calls, and synthesises their outputs into one coherent result.",
       "evidence_level": "theoretical",
       "confidence_level": "medium",
       "source_type": [
@@ -1021,26 +798,27 @@
       ],
       "tags": [
         "orchestration",
-        "registry",
-        "discovery",
-        "capabilities",
-        "service-directory"
+        "orchestrator-workers",
+        "dynamic-decomposition",
+        "delegation",
+        "synthesis"
       ],
-      "path": "docs/patterns/PAT-011-agent-registry.md",
-      "url": "/patterns/PAT-011-agent-registry",
+      "path": "docs/patterns/PAT-002-orchestrator-workers.md",
+      "url": "/patterns/PAT-002-orchestrator-workers",
       "related": [
-        "PAT-002",
-        "PAT-005",
+        "PAT-006",
+        "PAT-001",
+        "PAT-003",
         "HRN-010"
       ]
     },
     {
-      "id": "PAT-012",
-      "title": "Approval Chain",
+      "id": "PAT-003",
+      "title": "Parallelization",
       "domain": "Patterns",
-      "category": "Governance",
+      "category": "Orchestration",
       "status": "Draft",
-      "summary": "A governance pattern in which an agent action requires sequential or parallel sign-off from multiple parties, each gating the next, before the action is allowed to execute.",
+      "summary": "An orchestration pattern that runs independent subtasks concurrently — sectioning splits distinct work, voting runs the same task N times for reliability — then aggregates the results.",
       "evidence_level": "theoretical",
       "confidence_level": "medium",
       "source_type": [
@@ -1048,27 +826,55 @@
         "industry_observation"
       ],
       "tags": [
-        "governance",
-        "approval",
-        "workflow",
-        "sign-off",
-        "segregation-of-duties"
+        "orchestration",
+        "parallelization",
+        "sectioning",
+        "voting",
+        "aggregation"
       ],
-      "path": "docs/patterns/PAT-012-approval-chain.md",
-      "url": "/patterns/PAT-012-approval-chain",
+      "path": "docs/patterns/PAT-003-parallelization.md",
+      "url": "/patterns/PAT-003-parallelization",
+      "related": [
+        "PAT-002",
+        "PAT-008",
+        "HRN-010"
+      ]
+    },
+    {
+      "id": "PAT-004",
+      "title": "Prompt Chaining",
+      "domain": "Patterns",
+      "category": "Orchestration",
+      "status": "Draft",
+      "summary": "An orchestration pattern that decomposes a task into a fixed sequence of LLM steps, each step's output feeding the next, with programmatic gates and checks between steps.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "orchestration",
+        "prompt-chaining",
+        "pipeline",
+        "gating",
+        "decomposition"
+      ],
+      "path": "docs/patterns/PAT-004-prompt-chaining.md",
+      "url": "/patterns/PAT-004-prompt-chaining",
       "related": [
         "PAT-001",
-        "GOV-001",
-        "PAT-008"
+        "PAT-005",
+        "HRN-009"
       ]
     },
     {
-      "id": "PAT-013",
-      "title": "Recovery Strategy",
+      "id": "PAT-005",
+      "title": "Routing",
       "domain": "Patterns",
-      "category": "Reliability",
+      "category": "Orchestration",
       "status": "Draft",
-      "summary": "A reliability pattern that detects when an agent step has failed and applies a graded response — retry, fallback, or compensation — to return the system to a consistent state instead of crashing or corrupting it.",
+      "summary": "An orchestration pattern that classifies an input and dispatches it to the best-fit specialist prompt, model, or tool — including safe arbitration when many tools could apply.",
       "evidence_level": "theoretical",
       "confidence_level": "medium",
       "source_type": [
@@ -1076,21 +882,50 @@
         "industry_observation"
       ],
       "tags": [
-        "reliability",
-        "recovery",
-        "retry",
-        "fallback",
-        "compensation"
+        "orchestration",
+        "routing",
+        "classification",
+        "tool-selection",
+        "arbitration"
       ],
-      "path": "docs/patterns/PAT-013-recovery-strategy.md",
-      "url": "/patterns/PAT-013-recovery-strategy",
+      "path": "docs/patterns/PAT-005-routing.md",
+      "url": "/patterns/PAT-005-routing",
       "related": [
         "PAT-002",
+        "HRN-011",
         "HRN-010"
       ]
     },
     {
-      "id": "PAT-014",
+      "id": "PAT-006",
+      "title": "Supervisor Agent",
+      "domain": "Patterns",
+      "category": "Orchestration",
+      "status": "Draft",
+      "summary": "An orchestration pattern in which a single supervising agent plans, routes, and monitors the work of specialised worker agents, owning the goal while delegating the doing.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "orchestration",
+        "supervisor",
+        "multi-agent",
+        "routing",
+        "coordination"
+      ],
+      "path": "docs/patterns/PAT-006-supervisor-agent.md",
+      "url": "/patterns/PAT-006-supervisor-agent",
+      "related": [
+        "PAT-002",
+        "HRN-010",
+        "PAT-009"
+      ]
+    },
+    {
+      "id": "PAT-007",
       "title": "Task Prioritization",
       "domain": "Patterns",
       "category": "Orchestration",
@@ -1109,20 +944,130 @@
         "queue",
         "resource-allocation"
       ],
-      "path": "docs/patterns/PAT-014-task-prioritization.md",
-      "url": "/patterns/PAT-014-task-prioritization",
+      "path": "docs/patterns/PAT-007-task-prioritization.md",
+      "url": "/patterns/PAT-007-task-prioritization",
       "related": [
-        "PAT-005",
-        "PAT-010"
+        "PAT-002",
+        "PAT-001"
       ]
     },
     {
-      "id": "PAT-015",
-      "title": "Knowledge Validation",
+      "id": "PAT-008",
+      "title": "Evaluator–Optimizer",
       "domain": "Patterns",
-      "category": "Governance",
+      "category": "Reliability",
       "status": "Draft",
-      "summary": "A governance pattern that verifies facts and their sources against trusted ground truth before an agent acts on or emits them, gating unverifiable claims out of the agent's outputs and actions.",
+      "summary": "A reliability pattern in which a generator produces output and a separate evaluator scores it against criteria, driving iterative optimisation until a quality bar is met.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "reliability",
+        "evaluator-optimizer",
+        "generator-critic",
+        "iterative-refinement",
+        "quality-gate"
+      ],
+      "path": "docs/patterns/PAT-008-evaluator-optimizer.md",
+      "url": "/patterns/PAT-008-evaluator-optimizer",
+      "related": [
+        "PAT-010",
+        "HRN-007",
+        "GOV-008"
+      ]
+    },
+    {
+      "id": "PAT-009",
+      "title": "Recovery Strategy",
+      "domain": "Patterns",
+      "category": "Reliability",
+      "status": "Draft",
+      "summary": "A reliability pattern that detects when an agent step has failed and applies a graded response — retry, fallback, or compensation — to return the system to a consistent state instead of crashing or corrupting it.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "reliability",
+        "recovery",
+        "retry",
+        "fallback",
+        "compensation"
+      ],
+      "path": "docs/patterns/PAT-009-recovery-strategy.md",
+      "url": "/patterns/PAT-009-recovery-strategy",
+      "related": [
+        "PAT-006",
+        "HRN-010"
+      ]
+    },
+    {
+      "id": "PAT-010",
+      "title": "Reflection",
+      "domain": "Patterns",
+      "category": "Reliability",
+      "status": "Draft",
+      "summary": "A reliability pattern in which an agent critiques its own draft output against explicit criteria and revises it across one or more iterations before returning a result.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "reliability",
+        "reflection",
+        "self-critique",
+        "revision",
+        "quality"
+      ],
+      "path": "docs/patterns/PAT-010-reflection.md",
+      "url": "/patterns/PAT-010-reflection",
+      "related": [
+        "PAT-008",
+        "HRN-007"
+      ]
+    },
+    {
+      "id": "PAT-011",
+      "title": "Human Approval Gate",
+      "domain": "Patterns",
+      "category": "Safety & oversight",
+      "status": "Draft",
+      "summary": "A safety pattern that gates consequential agent actions behind explicit human sign-off, converting irreversible automation into a reviewable, accountable step before execution.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "human-in-the-loop",
+        "governance",
+        "approval",
+        "safety",
+        "control-plane"
+      ],
+      "path": "docs/patterns/PAT-011-human-approval-gate.md",
+      "url": "/patterns/PAT-011-human-approval-gate",
+      "related": [
+        "PAT-012",
+        "GOV-001",
+        "HRN-008"
+      ]
+    },
+    {
+      "id": "PAT-012",
+      "title": "Human Escalation",
+      "domain": "Patterns",
+      "category": "Safety & oversight",
+      "status": "Draft",
+      "summary": "A safety pattern that dynamically hands a task to a human when the agent's confidence is low, risk is high, or it detects it is out of its depth — preserving safe outcomes.",
       "evidence_level": "theoretical",
       "confidence_level": "medium",
       "source_type": [
@@ -1131,17 +1076,99 @@
       ],
       "tags": [
         "governance",
-        "validation",
-        "grounding",
-        "fact-checking",
-        "provenance"
+        "escalation",
+        "human-in-the-loop",
+        "confidence",
+        "fallback"
       ],
-      "path": "docs/patterns/PAT-015-knowledge-validation.md",
-      "url": "/patterns/PAT-015-knowledge-validation",
+      "path": "docs/patterns/PAT-012-human-escalation.md",
+      "url": "/patterns/PAT-012-human-escalation",
       "related": [
-        "PAT-009",
-        "HRN-007",
-        "GOV-001"
+        "PAT-011",
+        "GOV-007",
+        "ARCH-001"
+      ]
+    },
+    {
+      "id": "PAT-013",
+      "title": "Long-Term Memory",
+      "domain": "Patterns",
+      "category": "Retrieval & knowledge",
+      "status": "Draft",
+      "summary": "A retrieval pattern that gives agents durable, cross-session recall by writing salient facts to external storage and retrieving relevant ones back into context on demand.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "memory",
+        "retrieval",
+        "persistence",
+        "personalization",
+        "rag"
+      ],
+      "path": "docs/patterns/PAT-013-long-term-memory.md",
+      "url": "/patterns/PAT-013-long-term-memory",
+      "related": [
+        "PAT-014",
+        "HRN-005"
+      ]
+    },
+    {
+      "id": "PAT-014",
+      "title": "Context Compression",
+      "domain": "Patterns",
+      "category": "Cost & performance",
+      "status": "Draft",
+      "summary": "A cost-and-performance pattern that compacts conversation history and retrieved context into a smaller, information-dense form so an agent stays within its window without losing what matters.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "memory",
+        "compression",
+        "summarization",
+        "context-window",
+        "efficiency"
+      ],
+      "path": "docs/patterns/PAT-014-context-compression.md",
+      "url": "/patterns/PAT-014-context-compression",
+      "related": [
+        "PAT-013",
+        "HRN-005"
+      ]
+    },
+    {
+      "id": "PAT-015",
+      "title": "Semantic Caching",
+      "domain": "Patterns",
+      "category": "Cost & performance",
+      "status": "Draft",
+      "summary": "A cost-and-performance pattern that caches responses keyed by semantic similarity of requests — embedding match above a threshold — to cut latency and spend, with explicit invalidation and correctness controls.",
+      "evidence_level": "theoretical",
+      "confidence_level": "medium",
+      "source_type": [
+        "personal_experience",
+        "industry_observation"
+      ],
+      "tags": [
+        "cost-performance",
+        "semantic-caching",
+        "embeddings",
+        "similarity-threshold",
+        "invalidation"
+      ],
+      "path": "docs/patterns/PAT-015-semantic-caching.md",
+      "url": "/patterns/PAT-015-semantic-caching",
+      "related": [
+        "PAT-014",
+        "PAT-013",
+        "HRN-006"
       ]
     }
   ]

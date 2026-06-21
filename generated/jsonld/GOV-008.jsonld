@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://santismm.com/governance/GOV-008-knowledge-validation",
+  "headline": "Knowledge Validation",
+  "name": "Knowledge Validation",
+  "description": "A governance control that verifies factual claims and their sources against trusted ground truth before an agent acts on or emits them, gating unverifiable claims out of the agent's outputs and actions.",
+  "url": "https://santismm.com/governance/GOV-008-knowledge-validation",
+  "identifier": "GOV-008",
+  "author": {
+    "@type": "Person",
+    "name": "Santiago Santa María"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Santismm Knowledge Platform"
+  },
+  "dateCreated": "2026-06-21",
+  "dateModified": "2026-06-21",
+  "keywords": [
+    "governance",
+    "knowledge-validation",
+    "grounding",
+    "verification"
+  ],
+  "about": "Governance",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "Collection",
+    "name": "Santismm Knowledge Platform",
+    "url": "https://santismm.com"
+  }
+}

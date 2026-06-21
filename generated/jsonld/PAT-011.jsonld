@@ -1,11 +1,11 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "@id": "https://santismm.com/patterns/PAT-011-agent-registry",
-  "headline": "Agent Registry",
-  "name": "Agent Registry",
-  "description": "An orchestration pattern providing a discoverable, authoritative catalog of agents and their capabilities, so orchestrators can find and bind to the right agent at runtime instead of hardcoding references.",
-  "url": "https://santismm.com/patterns/PAT-011-agent-registry",
+  "@id": "https://santismm.com/patterns/PAT-011-human-approval-gate",
+  "headline": "Human Approval Gate",
+  "name": "Human Approval Gate",
+  "description": "A safety pattern that gates consequential agent actions behind explicit human sign-off, converting irreversible automation into a reviewable, accountable step before execution.",
+  "url": "https://santismm.com/patterns/PAT-011-human-approval-gate",
   "identifier": "PAT-011",
   "author": {
     "@type": "Person",
@@ -18,11 +18,11 @@
   "dateCreated": "2026-06-21",
   "dateModified": "2026-06-21",
   "keywords": [
-    "orchestration",
-    "registry",
-    "discovery",
-    "capabilities",
-    "service-directory"
+    "human-in-the-loop",
+    "governance",
+    "approval",
+    "safety",
+    "control-plane"
   ],
   "about": "Patterns",
   "inLanguage": "en",

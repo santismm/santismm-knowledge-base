@@ -1,11 +1,11 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "@id": "https://santismm.com/patterns/PAT-003-reflection-loop",
-  "headline": "Reflection Loop",
-  "name": "Reflection Loop",
-  "description": "A reliability pattern in which an agent critiques its own draft output against explicit criteria and revises it across one or more iterations before returning a result.",
-  "url": "https://santismm.com/patterns/PAT-003-reflection-loop",
+  "@id": "https://santismm.com/patterns/PAT-003-parallelization",
+  "headline": "Parallelization",
+  "name": "Parallelization",
+  "description": "An orchestration pattern that runs independent subtasks concurrently — sectioning splits distinct work, voting runs the same task N times for reliability — then aggregates the results.",
+  "url": "https://santismm.com/patterns/PAT-003-parallelization",
   "identifier": "PAT-003",
   "author": {
     "@type": "Person",
@@ -18,11 +18,11 @@
   "dateCreated": "2026-06-21",
   "dateModified": "2026-06-21",
   "keywords": [
-    "reliability",
-    "reflection",
-    "self-critique",
-    "revision",
-    "quality"
+    "orchestration",
+    "parallelization",
+    "sectioning",
+    "voting",
+    "aggregation"
   ],
   "about": "Patterns",
   "inLanguage": "en",

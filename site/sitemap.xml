@@ -13,6 +13,7 @@
   <url><loc>https://santismm.com/governance/GOV-005-agent-governance-controls-checklist</loc><lastmod>2026-06-21</lastmod></url>
   <url><loc>https://santismm.com/governance/GOV-006-audit-framework-for-agentic-systems</loc><lastmod>2026-06-21</lastmod></url>
   <url><loc>https://santismm.com/governance/GOV-007-human-oversight-and-accountability-policy</loc><lastmod>2026-06-21</lastmod></url>
+  <url><loc>https://santismm.com/governance/GOV-008-knowledge-validation</loc><lastmod>2026-06-21</lastmod></url>
   <url><loc>https://santismm.com/harness/HRN-001-definition-and-overview</loc><lastmod>2026-06-21</lastmod></url>
   <url><loc>https://santismm.com/harness/HRN-002-a-brief-history-of-harness-engineering</loc><lastmod>2026-06-21</lastmod></url>
   <url><loc>https://santismm.com/harness/HRN-003-the-harness-taxonomy</loc><lastmod>2026-06-21</lastmod></url>
@@ -27,19 +28,19 @@
   <url><loc>https://santismm.com/harness/HRN-012-case-studies-in-harness-engineering</loc><lastmod>2026-06-21</lastmod></url>
   <url><loc>https://santismm.com/harness/HRN-013-glossary</loc><lastmod>2026-06-21</lastmod></url>
   <url><loc>https://santismm.com/harness/HRN-014-bibliography</loc><lastmod>2026-06-21</lastmod></url>
-  <url><loc>https://santismm.com/patterns/PAT-001-human-approval</loc><lastmod>2026-06-21</lastmod></url>
-  <url><loc>https://santismm.com/patterns/PAT-002-supervisor-agent</loc><lastmod>2026-06-21</lastmod></url>
-  <url><loc>https://santismm.com/patterns/PAT-003-reflection-loop</loc><lastmod>2026-06-21</lastmod></url>
-  <url><loc>https://santismm.com/patterns/PAT-004-long-term-memory</loc><lastmod>2026-06-21</lastmod></url>
-  <url><loc>https://santismm.com/patterns/PAT-005-multi-agent-delegation</loc><lastmod>2026-06-21</lastmod></url>
-  <url><loc>https://santismm.com/patterns/PAT-006-context-compression</loc><lastmod>2026-06-21</lastmod></url>
-  <url><loc>https://santismm.com/patterns/PAT-007-tool-arbitration</loc><lastmod>2026-06-21</lastmod></url>
-  <url><loc>https://santismm.com/patterns/PAT-008-human-escalation</loc><lastmod>2026-06-21</lastmod></url>
-  <url><loc>https://santismm.com/patterns/PAT-009-self-evaluation</loc><lastmod>2026-06-21</lastmod></url>
-  <url><loc>https://santismm.com/patterns/PAT-010-goal-decomposition</loc><lastmod>2026-06-21</lastmod></url>
-  <url><loc>https://santismm.com/patterns/PAT-011-agent-registry</loc><lastmod>2026-06-21</lastmod></url>
-  <url><loc>https://santismm.com/patterns/PAT-012-approval-chain</loc><lastmod>2026-06-21</lastmod></url>
-  <url><loc>https://santismm.com/patterns/PAT-013-recovery-strategy</loc><lastmod>2026-06-21</lastmod></url>
-  <url><loc>https://santismm.com/patterns/PAT-014-task-prioritization</loc><lastmod>2026-06-21</lastmod></url>
-  <url><loc>https://santismm.com/patterns/PAT-015-knowledge-validation</loc><lastmod>2026-06-21</lastmod></url>
+  <url><loc>https://santismm.com/patterns/PAT-001-goal-decomposition</loc><lastmod>2026-06-21</lastmod></url>
+  <url><loc>https://santismm.com/patterns/PAT-002-orchestrator-workers</loc><lastmod>2026-06-21</lastmod></url>
+  <url><loc>https://santismm.com/patterns/PAT-003-parallelization</loc><lastmod>2026-06-21</lastmod></url>
+  <url><loc>https://santismm.com/patterns/PAT-004-prompt-chaining</loc><lastmod>2026-06-21</lastmod></url>
+  <url><loc>https://santismm.com/patterns/PAT-005-routing</loc><lastmod>2026-06-21</lastmod></url>
+  <url><loc>https://santismm.com/patterns/PAT-006-supervisor-agent</loc><lastmod>2026-06-21</lastmod></url>
+  <url><loc>https://santismm.com/patterns/PAT-007-task-prioritization</loc><lastmod>2026-06-21</lastmod></url>
+  <url><loc>https://santismm.com/patterns/PAT-008-evaluator-optimizer</loc><lastmod>2026-06-21</lastmod></url>
+  <url><loc>https://santismm.com/patterns/PAT-009-recovery-strategy</loc><lastmod>2026-06-21</lastmod></url>
+  <url><loc>https://santismm.com/patterns/PAT-010-reflection</loc><lastmod>2026-06-21</lastmod></url>
+  <url><loc>https://santismm.com/patterns/PAT-011-human-approval-gate</loc><lastmod>2026-06-21</lastmod></url>
+  <url><loc>https://santismm.com/patterns/PAT-012-human-escalation</loc><lastmod>2026-06-21</lastmod></url>
+  <url><loc>https://santismm.com/patterns/PAT-013-long-term-memory</loc><lastmod>2026-06-21</lastmod></url>
+  <url><loc>https://santismm.com/patterns/PAT-014-context-compression</loc><lastmod>2026-06-21</lastmod></url>
+  <url><loc>https://santismm.com/patterns/PAT-015-semantic-caching</loc><lastmod>2026-06-21</lastmod></url>
 </urlset>

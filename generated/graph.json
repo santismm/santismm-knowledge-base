@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-06-21T06:08:59.214793+00:00",
+  "generated_at": "2026-06-21T12:15:18.707900+00:00",
   "nodes": [
     {
       "id": "ARCH-001",
@@ -72,6 +72,12 @@
       "title": "Human Oversight and Accountability Policy",
       "domain": "Governance",
       "url": "/governance/GOV-007-human-oversight-and-accountability-policy"
+    },
+    {
+      "id": "GOV-008",
+      "title": "Knowledge Validation",
+      "domain": "Governance",
+      "url": "/governance/GOV-008-knowledge-validation"
     },
     {
       "id": "HRN-001",
@@ -159,93 +165,93 @@
     },
     {
       "id": "PAT-001",
-      "title": "Human Approval",
+      "title": "Goal Decomposition",
       "domain": "Patterns",
-      "url": "/patterns/PAT-001-human-approval"
+      "url": "/patterns/PAT-001-goal-decomposition"
     },
     {
       "id": "PAT-002",
-      "title": "Supervisor Agent",
+      "title": "Orchestrator–Workers",
       "domain": "Patterns",
-      "url": "/patterns/PAT-002-supervisor-agent"
+      "url": "/patterns/PAT-002-orchestrator-workers"
     },
     {
       "id": "PAT-003",
-      "title": "Reflection Loop",
+      "title": "Parallelization",
       "domain": "Patterns",
-      "url": "/patterns/PAT-003-reflection-loop"
+      "url": "/patterns/PAT-003-parallelization"
     },
     {
       "id": "PAT-004",
-      "title": "Long-Term Memory",
+      "title": "Prompt Chaining",
       "domain": "Patterns",
-      "url": "/patterns/PAT-004-long-term-memory"
+      "url": "/patterns/PAT-004-prompt-chaining"
     },
     {
       "id": "PAT-005",
-      "title": "Multi-Agent Delegation",
+      "title": "Routing",
       "domain": "Patterns",
-      "url": "/patterns/PAT-005-multi-agent-delegation"
+      "url": "/patterns/PAT-005-routing"
     },
     {
       "id": "PAT-006",
-      "title": "Context Compression",
+      "title": "Supervisor Agent",
       "domain": "Patterns",
-      "url": "/patterns/PAT-006-context-compression"
+      "url": "/patterns/PAT-006-supervisor-agent"
     },
     {
       "id": "PAT-007",
-      "title": "Tool Arbitration",
+      "title": "Task Prioritization",
       "domain": "Patterns",
-      "url": "/patterns/PAT-007-tool-arbitration"
+      "url": "/patterns/PAT-007-task-prioritization"
     },
     {
       "id": "PAT-008",
-      "title": "Human Escalation",
+      "title": "Evaluator–Optimizer",
       "domain": "Patterns",
-      "url": "/patterns/PAT-008-human-escalation"
+      "url": "/patterns/PAT-008-evaluator-optimizer"
     },
     {
       "id": "PAT-009",
-      "title": "Self Evaluation",
+      "title": "Recovery Strategy",
       "domain": "Patterns",
-      "url": "/patterns/PAT-009-self-evaluation"
+      "url": "/patterns/PAT-009-recovery-strategy"
     },
     {
       "id": "PAT-010",
-      "title": "Goal Decomposition",
+      "title": "Reflection",
       "domain": "Patterns",
-      "url": "/patterns/PAT-010-goal-decomposition"
+      "url": "/patterns/PAT-010-reflection"
     },
     {
       "id": "PAT-011",
-      "title": "Agent Registry",
+      "title": "Human Approval Gate",
       "domain": "Patterns",
-      "url": "/patterns/PAT-011-agent-registry"
+      "url": "/patterns/PAT-011-human-approval-gate"
     },
     {
       "id": "PAT-012",
-      "title": "Approval Chain",
+      "title": "Human Escalation",
       "domain": "Patterns",
-      "url": "/patterns/PAT-012-approval-chain"
+      "url": "/patterns/PAT-012-human-escalation"
     },
     {
       "id": "PAT-013",
-      "title": "Recovery Strategy",
+      "title": "Long-Term Memory",
       "domain": "Patterns",
-      "url": "/patterns/PAT-013-recovery-strategy"
+      "url": "/patterns/PAT-013-long-term-memory"
     },
     {
       "id": "PAT-014",
-      "title": "Task Prioritization",
+      "title": "Context Compression",
       "domain": "Patterns",
-      "url": "/patterns/PAT-014-task-prioritization"
+      "url": "/patterns/PAT-014-context-compression"
     },
     {
       "id": "PAT-015",
-      "title": "Knowledge Validation",
+      "title": "Semantic Caching",
       "domain": "Patterns",
-      "url": "/patterns/PAT-015-knowledge-validation"
+      "url": "/patterns/PAT-015-semantic-caching"
     }
   ],
   "edges": [
@@ -267,23 +273,27 @@
     },
     {
       "source": "ARCH-001",
-      "target": "PAT-001"
+      "target": "PAT-005"
     },
     {
       "source": "ARCH-001",
-      "target": "PAT-004"
+      "target": "PAT-011"
     },
     {
       "source": "ARCH-001",
-      "target": "PAT-007"
+      "target": "PAT-012"
     },
     {
       "source": "ARCH-001",
-      "target": "PAT-008"
+      "target": "PAT-013"
     },
     {
       "source": "ARCH-002",
       "target": "GOV-005"
+    },
+    {
+      "source": "ARCH-002",
+      "target": "GOV-008"
     },
     {
       "source": "ARCH-002",
@@ -295,15 +305,11 @@
     },
     {
       "source": "ARCH-002",
-      "target": "PAT-004"
+      "target": "PAT-013"
     },
     {
       "source": "ARCH-002",
-      "target": "PAT-006"
-    },
-    {
-      "source": "ARCH-002",
-      "target": "PAT-015"
+      "target": "PAT-014"
     },
     {
       "source": "ARCH-003",
@@ -315,15 +321,15 @@
     },
     {
       "source": "ARCH-003",
+      "target": "PAT-005"
+    },
+    {
+      "source": "ARCH-003",
       "target": "PAT-007"
     },
     {
       "source": "ARCH-003",
-      "target": "PAT-009"
-    },
-    {
-      "source": "ARCH-003",
-      "target": "PAT-014"
+      "target": "PAT-008"
     },
     {
       "source": "ARCH-004",
@@ -343,15 +349,11 @@
     },
     {
       "source": "ARCH-004",
-      "target": "PAT-005"
+      "target": "PAT-006"
     },
     {
       "source": "ARCH-004",
-      "target": "PAT-011"
-    },
-    {
-      "source": "ARCH-004",
-      "target": "PAT-013"
+      "target": "PAT-009"
     },
     {
       "source": "ARCH-005",
@@ -363,15 +365,15 @@
     },
     {
       "source": "ARCH-005",
-      "target": "PAT-002"
+      "target": "PAT-006"
     },
     {
       "source": "ARCH-005",
-      "target": "PAT-013"
+      "target": "PAT-007"
     },
     {
       "source": "ARCH-005",
-      "target": "PAT-014"
+      "target": "PAT-009"
     },
     {
       "source": "GOV-001",
@@ -399,6 +401,10 @@
     },
     {
       "source": "GOV-001",
+      "target": "GOV-008"
+    },
+    {
+      "source": "GOV-001",
       "target": "HRN-008"
     },
     {
@@ -411,15 +417,7 @@
     },
     {
       "source": "GOV-001",
-      "target": "PAT-001"
-    },
-    {
-      "source": "GOV-001",
-      "target": "PAT-012"
-    },
-    {
-      "source": "GOV-001",
-      "target": "PAT-015"
+      "target": "PAT-011"
     },
     {
       "source": "GOV-002",
@@ -439,7 +437,7 @@
     },
     {
       "source": "GOV-005",
-      "target": "PAT-001"
+      "target": "PAT-011"
     },
     {
       "source": "GOV-006",
@@ -447,10 +445,18 @@
     },
     {
       "source": "GOV-007",
-      "target": "PAT-001"
+      "target": "PAT-011"
     },
     {
       "source": "GOV-007",
+      "target": "PAT-012"
+    },
+    {
+      "source": "GOV-008",
+      "target": "HRN-007"
+    },
+    {
+      "source": "GOV-008",
       "target": "PAT-008"
     },
     {
@@ -511,31 +517,31 @@
     },
     {
       "source": "HRN-005",
-      "target": "PAT-004"
+      "target": "PAT-013"
     },
     {
       "source": "HRN-005",
-      "target": "PAT-006"
+      "target": "PAT-014"
     },
     {
       "source": "HRN-006",
       "target": "HRN-007"
     },
     {
-      "source": "HRN-007",
-      "target": "PAT-003"
-    },
-    {
-      "source": "HRN-007",
-      "target": "PAT-009"
-    },
-    {
-      "source": "HRN-007",
+      "source": "HRN-006",
       "target": "PAT-015"
     },
     {
+      "source": "HRN-007",
+      "target": "PAT-008"
+    },
+    {
+      "source": "HRN-007",
+      "target": "PAT-010"
+    },
+    {
       "source": "HRN-008",
-      "target": "PAT-001"
+      "target": "PAT-011"
     },
     {
       "source": "HRN-009",
@@ -543,7 +549,11 @@
     },
     {
       "source": "HRN-009",
-      "target": "PAT-010"
+      "target": "PAT-001"
+    },
+    {
+      "source": "HRN-009",
+      "target": "PAT-004"
     },
     {
       "source": "HRN-010",
@@ -551,75 +561,83 @@
     },
     {
       "source": "HRN-010",
+      "target": "PAT-003"
+    },
+    {
+      "source": "HRN-010",
       "target": "PAT-005"
     },
     {
       "source": "HRN-010",
-      "target": "PAT-011"
-    },
-    {
-      "source": "HRN-010",
-      "target": "PAT-013"
-    },
-    {
-      "source": "HRN-011",
-      "target": "PAT-007"
-    },
-    {
-      "source": "PAT-001",
-      "target": "PAT-008"
-    },
-    {
-      "source": "PAT-001",
-      "target": "PAT-012"
-    },
-    {
-      "source": "PAT-002",
-      "target": "PAT-005"
-    },
-    {
-      "source": "PAT-002",
-      "target": "PAT-007"
-    },
-    {
-      "source": "PAT-002",
-      "target": "PAT-011"
-    },
-    {
-      "source": "PAT-002",
-      "target": "PAT-013"
-    },
-    {
-      "source": "PAT-003",
-      "target": "PAT-009"
-    },
-    {
-      "source": "PAT-004",
       "target": "PAT-006"
     },
     {
-      "source": "PAT-005",
-      "target": "PAT-010"
+      "source": "HRN-010",
+      "target": "PAT-009"
     },
     {
-      "source": "PAT-005",
-      "target": "PAT-011"
+      "source": "HRN-011",
+      "target": "PAT-005"
     },
     {
-      "source": "PAT-005",
-      "target": "PAT-014"
+      "source": "PAT-001",
+      "target": "PAT-002"
+    },
+    {
+      "source": "PAT-001",
+      "target": "PAT-004"
+    },
+    {
+      "source": "PAT-001",
+      "target": "PAT-007"
+    },
+    {
+      "source": "PAT-002",
+      "target": "PAT-003"
+    },
+    {
+      "source": "PAT-002",
+      "target": "PAT-005"
+    },
+    {
+      "source": "PAT-002",
+      "target": "PAT-006"
+    },
+    {
+      "source": "PAT-002",
+      "target": "PAT-007"
+    },
+    {
+      "source": "PAT-003",
+      "target": "PAT-008"
+    },
+    {
+      "source": "PAT-004",
+      "target": "PAT-005"
+    },
+    {
+      "source": "PAT-006",
+      "target": "PAT-009"
     },
     {
       "source": "PAT-008",
+      "target": "PAT-010"
+    },
+    {
+      "source": "PAT-011",
       "target": "PAT-012"
     },
     {
-      "source": "PAT-009",
+      "source": "PAT-013",
+      "target": "PAT-014"
+    },
+    {
+      "source": "PAT-013",
       "target": "PAT-015"
     },
     {
-      "source": "PAT-010",
-      "target": "PAT-014"
+      "source": "PAT-014",
+      "target": "PAT-015"
     }
   ]
 }

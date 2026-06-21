@@ -1,11 +1,11 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "@id": "https://santismm.com/patterns/PAT-007-tool-arbitration",
-  "headline": "Tool Arbitration",
-  "name": "Tool Arbitration",
-  "description": "An orchestration pattern for safely selecting, ordering, and guarding tool calls when an agent has many tools, balancing capability against risk, cost, and correctness.",
-  "url": "https://santismm.com/patterns/PAT-007-tool-arbitration",
+  "@id": "https://santismm.com/patterns/PAT-007-task-prioritization",
+  "headline": "Task Prioritization",
+  "name": "Task Prioritization",
+  "description": "An orchestration pattern that ranks and schedules competing tasks by a scoring policy over value, urgency, cost, and dependencies, so finite agent capacity is spent on the highest-leverage work first.",
+  "url": "https://santismm.com/patterns/PAT-007-task-prioritization",
   "identifier": "PAT-007",
   "author": {
     "@type": "Person",
@@ -19,10 +19,10 @@
   "dateModified": "2026-06-21",
   "keywords": [
     "orchestration",
-    "tools",
-    "arbitration",
-    "security",
-    "routing"
+    "prioritization",
+    "scheduling",
+    "queue",
+    "resource-allocation"
   ],
   "about": "Patterns",
   "inLanguage": "en",

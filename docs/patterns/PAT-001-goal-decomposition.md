@@ -1,5 +1,5 @@
 ---
-id: PAT-010
+id: PAT-001
 title: Goal Decomposition
 domain: Patterns
 category: Orchestration
@@ -14,7 +14,7 @@ source_type:
   - personal_experience
   - industry_observation
 related:
-  - PAT-005
+  - PAT-002
   - HRN-009
 tags:
   - orchestration
@@ -61,7 +61,7 @@ flowchart TD
 
 **Structure.** A *decomposer* produces a *dependency graph* of *subtasks*. Each subtask has a clear completion condition so progress is measurable. The graph is a partial order, not a flat list: independent subtasks can run in parallel; dependent ones are serialised. The plan is validated for feasibility before execution begins.
 
-**Participants.** *Decomposer*, *plan validator*, *scheduler* (which selects ready subtasks), *executors* (often delegated agents — see PAT-005), and a *replanner* that revises the graph when execution diverges.
+**Participants.** *Decomposer*, *plan validator*, *scheduler* (which selects ready subtasks), *executors* (often delegated agents — see PAT-002 Orchestrator–Workers), and a *replanner* that revises the graph when execution diverges.
 
 **Trade-offs.** Decomposition adds an up-front planning cost and a risk of over-planning — producing elaborate plans for trivial goals. Plans also go stale: the world changes mid-execution, so a static plan must be paired with replanning. Decomposition shines when subtasks are heterogeneous (different tools/agents), when parallelism is available, or when recoverability matters. It is wasted on small, single-step goals.
 
@@ -104,7 +104,7 @@ Cost has two parts: a fixed up-front planning call (often the cheapest part) and
 The subtask DAG is the scaling unit. Independent subtasks parallelise across executors, so wall-clock time scales with the graph's critical path rather than its node count — adding executors helps until the critical path dominates. Planning itself is per-goal and parallel across goals. As goals grow, the risk is coordination overhead and plan staleness, both mitigated by bounded depth and incremental replanning rather than full re-decomposition.
 
 ## Related Content
-- **PAT-005 Multi-Agent Delegation** — executes the subtasks the plan produces.
+- **PAT-002 Orchestrator–Workers** — executes the subtasks the plan produces.
 - **HRN-009 Planning** — the harness layer that hosts decomposition and replanning.
 
 ## References
@@ -119,4 +119,4 @@ The subtask DAG is the scaling unit. Independent subtasks parallelise across exe
 **A:** That is expected. Trigger replanning from the current state rather than discarding the whole goal; resume from the failed node where possible.
 
 **Q:** How is this different from prioritisation?
-**A:** Decomposition produces the subtasks and their dependencies; PAT-014 Task Prioritization decides the order among the ones that are ready to run.
+**A:** Decomposition produces the subtasks and their dependencies; PAT-007 Task Prioritization decides the order among the ones that are ready to run.

@@ -19,19 +19,19 @@ block delimited by `---`:
 
 ```markdown
 ---
-id: PAT-001
-title: Human Approval
+id: PAT-011
+title: Human Approval Gate
 ...
 ---
 
-# Human Approval
+# Human Approval Gate
 
 ## Executive Summary
 ...
 ```
 
 - One concept per file.
-- The filename is the lowercased `id` plus a slug, e.g. `PAT-001-human-approval.md`.
+- The filename is the lowercased `id` plus a slug, e.g. `PAT-011-human-approval-gate.md`.
 - Files live under the directory of their `domain` (see §4).
 
 ---
@@ -51,6 +51,14 @@ renumbered. The prefix encodes the domain:
 | `EVAL` | Evaluation              | `docs/evaluation/`      |
 
 IDs are zero-padded to three digits: `PAT-001`, `ARCH-005`, `GOV-012`.
+
+IDs are stable and are never renumbered. The one recorded exception is the
+pattern-canon migration in
+[`adr/ADR-0001-pattern-canon-migration.md`](adr/ADR-0001-pattern-canon-migration.md),
+which renumbered `PAT-*` once to align the repo to the canonical web set. The
+15 patterns are grouped into five categories — **Orchestration**, **Reliability**,
+**Safety & oversight**, **Retrieval & knowledge**, and **Cost & performance** —
+carried in the `category` field.
 
 ---
 
